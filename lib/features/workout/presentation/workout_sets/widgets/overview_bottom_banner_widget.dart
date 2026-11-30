@@ -1,6 +1,6 @@
 import 'dart:developer';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gap/gap.dart';
 
@@ -65,25 +65,24 @@ class OverviewBottomBanner extends StatelessWidget {
                     )),
                 //! title and reps
                 Expanded(
-                  child: Container(
-                      child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Gap(5.h),
-                      AppText(
-                        title: story.stroyType == StroyType.setType
-                            ? story.exerciseName ?? ""
-                            : "Rest",
-                        style: AppTextStyle.interWhiteW500F14,
-                      ),
-                      Gap(4.h),
-                      AppText(
-                        title: "${story.setRepCount} Reps",
-                        style: AppTextStyle.interWhiteW400F14,
-                      ),
-                    ],
-                  )),
+                  child: Column(
+                                      crossAxisAlignment: CrossAxisAlignment.start,
+                                      mainAxisAlignment: MainAxisAlignment.center,
+                                      children: [
+                  Gap(5.h),
+                  AppText(
+                    title: story.stroyType == StroyType.setType
+                        ? story.exerciseName ?? ""
+                        : "Rest",
+                    style: AppTextStyle.interWhiteW500F14,
+                  ),
+                  Gap(4.h),
+                  AppText(
+                    title: "${story.setRepCount} Reps",
+                    style: AppTextStyle.interWhiteW400F14,
+                  ),
+                                      ],
+                                    ),
                 ),
                 //! left and right arrows
                 Expanded(

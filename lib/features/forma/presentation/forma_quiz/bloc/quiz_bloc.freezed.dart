@@ -12,7 +12,8 @@ part of 'quiz_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$QuizEvent {
@@ -22,16 +23,14 @@ mixin _$QuizEvent {
     required TResult Function() nextQuestion,
     required TResult Function(int answerId, int questionId) answerQuestion,
     required TResult Function() submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function()? nextQuestion,
     TResult? Function(int answerId, int questionId)? answerQuestion,
     TResult? Function()? submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
@@ -39,24 +38,21 @@ mixin _$QuizEvent {
     TResult Function(int answerId, int questionId)? answerQuestion,
     TResult Function()? submit,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_NextQuestion value) nextQuestion,
     required TResult Function(_AnswerQuestion value) answerQuestion,
     required TResult Function(_Submit value) submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_NextQuestion value)? nextQuestion,
     TResult? Function(_AnswerQuestion value)? answerQuestion,
     TResult? Function(_Submit value)? submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
@@ -64,8 +60,7 @@ mixin _$QuizEvent {
     TResult Function(_AnswerQuestion value)? answerQuestion,
     TResult Function(_Submit value)? submit,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -91,8 +86,9 @@ class _$QuizEventCopyWithImpl<$Res, $Val extends QuizEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -100,8 +96,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$QuizEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of QuizEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -208,8 +205,9 @@ abstract class _Started implements QuizEvent {
 /// @nodoc
 abstract class _$$NextQuestionImplCopyWith<$Res> {
   factory _$$NextQuestionImplCopyWith(
-          _$NextQuestionImpl value, $Res Function(_$NextQuestionImpl) then) =
-      __$$NextQuestionImplCopyWithImpl<$Res>;
+    _$NextQuestionImpl value,
+    $Res Function(_$NextQuestionImpl) then,
+  ) = __$$NextQuestionImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -217,8 +215,9 @@ class __$$NextQuestionImplCopyWithImpl<$Res>
     extends _$QuizEventCopyWithImpl<$Res, _$NextQuestionImpl>
     implements _$$NextQuestionImplCopyWith<$Res> {
   __$$NextQuestionImplCopyWithImpl(
-      _$NextQuestionImpl _value, $Res Function(_$NextQuestionImpl) _then)
-      : super(_value, _then);
+    _$NextQuestionImpl _value,
+    $Res Function(_$NextQuestionImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of QuizEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -324,9 +323,10 @@ abstract class _NextQuestion implements QuizEvent {
 
 /// @nodoc
 abstract class _$$AnswerQuestionImplCopyWith<$Res> {
-  factory _$$AnswerQuestionImplCopyWith(_$AnswerQuestionImpl value,
-          $Res Function(_$AnswerQuestionImpl) then) =
-      __$$AnswerQuestionImplCopyWithImpl<$Res>;
+  factory _$$AnswerQuestionImplCopyWith(
+    _$AnswerQuestionImpl value,
+    $Res Function(_$AnswerQuestionImpl) then,
+  ) = __$$AnswerQuestionImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int answerId, int questionId});
 }
@@ -336,35 +336,37 @@ class __$$AnswerQuestionImplCopyWithImpl<$Res>
     extends _$QuizEventCopyWithImpl<$Res, _$AnswerQuestionImpl>
     implements _$$AnswerQuestionImplCopyWith<$Res> {
   __$$AnswerQuestionImplCopyWithImpl(
-      _$AnswerQuestionImpl _value, $Res Function(_$AnswerQuestionImpl) _then)
-      : super(_value, _then);
+    _$AnswerQuestionImpl _value,
+    $Res Function(_$AnswerQuestionImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of QuizEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? answerId = null,
-    Object? questionId = null,
-  }) {
-    return _then(_$AnswerQuestionImpl(
-      answerId: null == answerId
-          ? _value.answerId
-          : answerId // ignore: cast_nullable_to_non_nullable
-              as int,
-      questionId: null == questionId
-          ? _value.questionId
-          : questionId // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? answerId = null, Object? questionId = null}) {
+    return _then(
+      _$AnswerQuestionImpl(
+        answerId: null == answerId
+            ? _value.answerId
+            : answerId // ignore: cast_nullable_to_non_nullable
+                  as int,
+        questionId: null == questionId
+            ? _value.questionId
+            : questionId // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$AnswerQuestionImpl implements _AnswerQuestion {
-  const _$AnswerQuestionImpl(
-      {required this.answerId, required this.questionId});
+  const _$AnswerQuestionImpl({
+    required this.answerId,
+    required this.questionId,
+  });
 
   @override
   final int answerId;
@@ -397,7 +399,9 @@ class _$AnswerQuestionImpl implements _AnswerQuestion {
   @pragma('vm:prefer-inline')
   _$$AnswerQuestionImplCopyWith<_$AnswerQuestionImpl> get copyWith =>
       __$$AnswerQuestionImplCopyWithImpl<_$AnswerQuestionImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
@@ -475,9 +479,10 @@ class _$AnswerQuestionImpl implements _AnswerQuestion {
 }
 
 abstract class _AnswerQuestion implements QuizEvent {
-  const factory _AnswerQuestion(
-      {required final int answerId,
-      required final int questionId}) = _$AnswerQuestionImpl;
+  const factory _AnswerQuestion({
+    required int answerId,
+    required int questionId,
+  }) = _$AnswerQuestionImpl;
 
   int get answerId;
   int get questionId;
@@ -492,8 +497,9 @@ abstract class _AnswerQuestion implements QuizEvent {
 /// @nodoc
 abstract class _$$SubmitImplCopyWith<$Res> {
   factory _$$SubmitImplCopyWith(
-          _$SubmitImpl value, $Res Function(_$SubmitImpl) then) =
-      __$$SubmitImplCopyWithImpl<$Res>;
+    _$SubmitImpl value,
+    $Res Function(_$SubmitImpl) then,
+  ) = __$$SubmitImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -501,8 +507,9 @@ class __$$SubmitImplCopyWithImpl<$Res>
     extends _$QuizEventCopyWithImpl<$Res, _$SubmitImpl>
     implements _$$SubmitImplCopyWith<$Res> {
   __$$SubmitImplCopyWithImpl(
-      _$SubmitImpl _value, $Res Function(_$SubmitImpl) _then)
-      : super(_value, _then);
+    _$SubmitImpl _value,
+    $Res Function(_$SubmitImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of QuizEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -627,13 +634,14 @@ abstract class $QuizStateCopyWith<$Res> {
   factory $QuizStateCopyWith(QuizState value, $Res Function(QuizState) then) =
       _$QuizStateCopyWithImpl<$Res, QuizState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      List<QuestionModel> questions,
-      int currentIndex,
-      Map<int, int> selectedAnswersIds,
-      String? errorMsg,
-      ProgramModel? recommendedProgram});
+  $Res call({
+    RequestState requestState,
+    List<QuestionModel> questions,
+    int currentIndex,
+    Map<int, int> selectedAnswersIds,
+    String? errorMsg,
+    ProgramModel? recommendedProgram,
+  });
 
   $ProgramModelCopyWith<$Res>? get recommendedProgram;
 }
@@ -660,32 +668,34 @@ class _$QuizStateCopyWithImpl<$Res, $Val extends QuizState>
     Object? errorMsg = freezed,
     Object? recommendedProgram = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      questions: null == questions
-          ? _value.questions
-          : questions // ignore: cast_nullable_to_non_nullable
-              as List<QuestionModel>,
-      currentIndex: null == currentIndex
-          ? _value.currentIndex
-          : currentIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      selectedAnswersIds: null == selectedAnswersIds
-          ? _value.selectedAnswersIds
-          : selectedAnswersIds // ignore: cast_nullable_to_non_nullable
-              as Map<int, int>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      recommendedProgram: freezed == recommendedProgram
-          ? _value.recommendedProgram
-          : recommendedProgram // ignore: cast_nullable_to_non_nullable
-              as ProgramModel?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        questions: null == questions
+            ? _value.questions
+            : questions // ignore: cast_nullable_to_non_nullable
+                  as List<QuestionModel>,
+        currentIndex: null == currentIndex
+            ? _value.currentIndex
+            : currentIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        selectedAnswersIds: null == selectedAnswersIds
+            ? _value.selectedAnswersIds
+            : selectedAnswersIds // ignore: cast_nullable_to_non_nullable
+                  as Map<int, int>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        recommendedProgram: freezed == recommendedProgram
+            ? _value.recommendedProgram
+            : recommendedProgram // ignore: cast_nullable_to_non_nullable
+                  as ProgramModel?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of QuizState
@@ -707,17 +717,19 @@ class _$QuizStateCopyWithImpl<$Res, $Val extends QuizState>
 abstract class _$$QuizStateImplCopyWith<$Res>
     implements $QuizStateCopyWith<$Res> {
   factory _$$QuizStateImplCopyWith(
-          _$QuizStateImpl value, $Res Function(_$QuizStateImpl) then) =
-      __$$QuizStateImplCopyWithImpl<$Res>;
+    _$QuizStateImpl value,
+    $Res Function(_$QuizStateImpl) then,
+  ) = __$$QuizStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      List<QuestionModel> questions,
-      int currentIndex,
-      Map<int, int> selectedAnswersIds,
-      String? errorMsg,
-      ProgramModel? recommendedProgram});
+  $Res call({
+    RequestState requestState,
+    List<QuestionModel> questions,
+    int currentIndex,
+    Map<int, int> selectedAnswersIds,
+    String? errorMsg,
+    ProgramModel? recommendedProgram,
+  });
 
   @override
   $ProgramModelCopyWith<$Res>? get recommendedProgram;
@@ -728,8 +740,9 @@ class __$$QuizStateImplCopyWithImpl<$Res>
     extends _$QuizStateCopyWithImpl<$Res, _$QuizStateImpl>
     implements _$$QuizStateImplCopyWith<$Res> {
   __$$QuizStateImplCopyWithImpl(
-      _$QuizStateImpl _value, $Res Function(_$QuizStateImpl) _then)
-      : super(_value, _then);
+    _$QuizStateImpl _value,
+    $Res Function(_$QuizStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of QuizState
   /// with the given fields replaced by the non-null parameter values.
@@ -743,47 +756,49 @@ class __$$QuizStateImplCopyWithImpl<$Res>
     Object? errorMsg = freezed,
     Object? recommendedProgram = freezed,
   }) {
-    return _then(_$QuizStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      questions: null == questions
-          ? _value._questions
-          : questions // ignore: cast_nullable_to_non_nullable
-              as List<QuestionModel>,
-      currentIndex: null == currentIndex
-          ? _value.currentIndex
-          : currentIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      selectedAnswersIds: null == selectedAnswersIds
-          ? _value._selectedAnswersIds
-          : selectedAnswersIds // ignore: cast_nullable_to_non_nullable
-              as Map<int, int>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      recommendedProgram: freezed == recommendedProgram
-          ? _value.recommendedProgram
-          : recommendedProgram // ignore: cast_nullable_to_non_nullable
-              as ProgramModel?,
-    ));
+    return _then(
+      _$QuizStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        questions: null == questions
+            ? _value._questions
+            : questions // ignore: cast_nullable_to_non_nullable
+                  as List<QuestionModel>,
+        currentIndex: null == currentIndex
+            ? _value.currentIndex
+            : currentIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        selectedAnswersIds: null == selectedAnswersIds
+            ? _value._selectedAnswersIds
+            : selectedAnswersIds // ignore: cast_nullable_to_non_nullable
+                  as Map<int, int>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        recommendedProgram: freezed == recommendedProgram
+            ? _value.recommendedProgram
+            : recommendedProgram // ignore: cast_nullable_to_non_nullable
+                  as ProgramModel?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$QuizStateImpl implements _QuizState {
-  const _$QuizStateImpl(
-      {this.requestState = RequestState.init,
-      final List<QuestionModel> questions = const [],
-      this.currentIndex = 0,
-      final Map<int, int> selectedAnswersIds = const {},
-      this.errorMsg,
-      this.recommendedProgram})
-      : _questions = questions,
-        _selectedAnswersIds = selectedAnswersIds;
+  const _$QuizStateImpl({
+    this.requestState = RequestState.init,
+    List<QuestionModel> questions = const [],
+    this.currentIndex = 0,
+    Map<int, int> selectedAnswersIds = const {},
+    this.errorMsg,
+    this.recommendedProgram,
+  }) : _questions = questions,
+       _selectedAnswersIds = selectedAnswersIds;
 
   @override
   @JsonKey()
@@ -827,12 +842,16 @@ class _$QuizStateImpl implements _QuizState {
             other is _$QuizStateImpl &&
             (identical(other.requestState, requestState) ||
                 other.requestState == requestState) &&
-            const DeepCollectionEquality()
-                .equals(other._questions, _questions) &&
+            const DeepCollectionEquality().equals(
+              other._questions,
+              _questions,
+            ) &&
             (identical(other.currentIndex, currentIndex) ||
                 other.currentIndex == currentIndex) &&
-            const DeepCollectionEquality()
-                .equals(other._selectedAnswersIds, _selectedAnswersIds) &&
+            const DeepCollectionEquality().equals(
+              other._selectedAnswersIds,
+              _selectedAnswersIds,
+            ) &&
             (identical(other.errorMsg, errorMsg) ||
                 other.errorMsg == errorMsg) &&
             (identical(other.recommendedProgram, recommendedProgram) ||
@@ -841,13 +860,14 @@ class _$QuizStateImpl implements _QuizState {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      requestState,
-      const DeepCollectionEquality().hash(_questions),
-      currentIndex,
-      const DeepCollectionEquality().hash(_selectedAnswersIds),
-      errorMsg,
-      recommendedProgram);
+    runtimeType,
+    requestState,
+    const DeepCollectionEquality().hash(_questions),
+    currentIndex,
+    const DeepCollectionEquality().hash(_selectedAnswersIds),
+    errorMsg,
+    recommendedProgram,
+  );
 
   /// Create a copy of QuizState
   /// with the given fields replaced by the non-null parameter values.
@@ -859,13 +879,14 @@ class _$QuizStateImpl implements _QuizState {
 }
 
 abstract class _QuizState implements QuizState {
-  const factory _QuizState(
-      {final RequestState requestState,
-      final List<QuestionModel> questions,
-      final int currentIndex,
-      final Map<int, int> selectedAnswersIds,
-      final String? errorMsg,
-      final ProgramModel? recommendedProgram}) = _$QuizStateImpl;
+  const factory _QuizState({
+    RequestState requestState,
+    List<QuestionModel> questions,
+    int currentIndex,
+    Map<int, int> selectedAnswersIds,
+    String? errorMsg,
+    ProgramModel? recommendedProgram,
+  }) = _$QuizStateImpl;
 
   @override
   RequestState get requestState;

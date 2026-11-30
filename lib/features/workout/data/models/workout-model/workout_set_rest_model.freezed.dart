@@ -12,7 +12,8 @@ part of 'workout_set_rest_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 SetRestModel _$SetRestModelFromJson(Map<String, dynamic> json) {
   return _SetRestModel.fromJson(json);
@@ -48,23 +49,25 @@ mixin _$SetRestModel {
 /// @nodoc
 abstract class $SetRestModelCopyWith<$Res> {
   factory $SetRestModelCopyWith(
-          SetRestModel value, $Res Function(SetRestModel) then) =
-      _$SetRestModelCopyWithImpl<$Res, SetRestModel>;
+    SetRestModel value,
+    $Res Function(SetRestModel) then,
+  ) = _$SetRestModelCopyWithImpl<$Res, SetRestModel>;
   @useResult
-  $Res call(
-      {@JsonKey(name: '_id') String? id,
-      bool isNormalSet,
-      bool isRest,
-      bool isFinished,
-      String? circuitName,
-      String? circuitLabel,
-      CircuitModel? circuitModel,
-      int? restInSeconds,
-      int? currentSetNumber,
-      int? circuitLength,
-      int? circuitIndex,
-      int? exerciseIndex,
-      int? setIndex});
+  $Res call({
+    @JsonKey(name: '_id') String? id,
+    bool isNormalSet,
+    bool isRest,
+    bool isFinished,
+    String? circuitName,
+    String? circuitLabel,
+    CircuitModel? circuitModel,
+    int? restInSeconds,
+    int? currentSetNumber,
+    int? circuitLength,
+    int? circuitIndex,
+    int? exerciseIndex,
+    int? setIndex,
+  });
 
   $CircuitModelCopyWith<$Res>? get circuitModel;
 }
@@ -98,60 +101,62 @@ class _$SetRestModelCopyWithImpl<$Res, $Val extends SetRestModel>
     Object? exerciseIndex = freezed,
     Object? setIndex = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      isNormalSet: null == isNormalSet
-          ? _value.isNormalSet
-          : isNormalSet // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isRest: null == isRest
-          ? _value.isRest
-          : isRest // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isFinished: null == isFinished
-          ? _value.isFinished
-          : isFinished // ignore: cast_nullable_to_non_nullable
-              as bool,
-      circuitName: freezed == circuitName
-          ? _value.circuitName
-          : circuitName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      circuitLabel: freezed == circuitLabel
-          ? _value.circuitLabel
-          : circuitLabel // ignore: cast_nullable_to_non_nullable
-              as String?,
-      circuitModel: freezed == circuitModel
-          ? _value.circuitModel
-          : circuitModel // ignore: cast_nullable_to_non_nullable
-              as CircuitModel?,
-      restInSeconds: freezed == restInSeconds
-          ? _value.restInSeconds
-          : restInSeconds // ignore: cast_nullable_to_non_nullable
-              as int?,
-      currentSetNumber: freezed == currentSetNumber
-          ? _value.currentSetNumber
-          : currentSetNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      circuitLength: freezed == circuitLength
-          ? _value.circuitLength
-          : circuitLength // ignore: cast_nullable_to_non_nullable
-              as int?,
-      circuitIndex: freezed == circuitIndex
-          ? _value.circuitIndex
-          : circuitIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      exerciseIndex: freezed == exerciseIndex
-          ? _value.exerciseIndex
-          : exerciseIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      setIndex: freezed == setIndex
-          ? _value.setIndex
-          : setIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        isNormalSet: null == isNormalSet
+            ? _value.isNormalSet
+            : isNormalSet // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isRest: null == isRest
+            ? _value.isRest
+            : isRest // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isFinished: null == isFinished
+            ? _value.isFinished
+            : isFinished // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        circuitName: freezed == circuitName
+            ? _value.circuitName
+            : circuitName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        circuitLabel: freezed == circuitLabel
+            ? _value.circuitLabel
+            : circuitLabel // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        circuitModel: freezed == circuitModel
+            ? _value.circuitModel
+            : circuitModel // ignore: cast_nullable_to_non_nullable
+                  as CircuitModel?,
+        restInSeconds: freezed == restInSeconds
+            ? _value.restInSeconds
+            : restInSeconds // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        currentSetNumber: freezed == currentSetNumber
+            ? _value.currentSetNumber
+            : currentSetNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        circuitLength: freezed == circuitLength
+            ? _value.circuitLength
+            : circuitLength // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        circuitIndex: freezed == circuitIndex
+            ? _value.circuitIndex
+            : circuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        exerciseIndex: freezed == exerciseIndex
+            ? _value.exerciseIndex
+            : exerciseIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        setIndex: freezed == setIndex
+            ? _value.setIndex
+            : setIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of SetRestModel
@@ -173,24 +178,26 @@ class _$SetRestModelCopyWithImpl<$Res, $Val extends SetRestModel>
 abstract class _$$SetRestModelImplCopyWith<$Res>
     implements $SetRestModelCopyWith<$Res> {
   factory _$$SetRestModelImplCopyWith(
-          _$SetRestModelImpl value, $Res Function(_$SetRestModelImpl) then) =
-      __$$SetRestModelImplCopyWithImpl<$Res>;
+    _$SetRestModelImpl value,
+    $Res Function(_$SetRestModelImpl) then,
+  ) = __$$SetRestModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: '_id') String? id,
-      bool isNormalSet,
-      bool isRest,
-      bool isFinished,
-      String? circuitName,
-      String? circuitLabel,
-      CircuitModel? circuitModel,
-      int? restInSeconds,
-      int? currentSetNumber,
-      int? circuitLength,
-      int? circuitIndex,
-      int? exerciseIndex,
-      int? setIndex});
+  $Res call({
+    @JsonKey(name: '_id') String? id,
+    bool isNormalSet,
+    bool isRest,
+    bool isFinished,
+    String? circuitName,
+    String? circuitLabel,
+    CircuitModel? circuitModel,
+    int? restInSeconds,
+    int? currentSetNumber,
+    int? circuitLength,
+    int? circuitIndex,
+    int? exerciseIndex,
+    int? setIndex,
+  });
 
   @override
   $CircuitModelCopyWith<$Res>? get circuitModel;
@@ -201,8 +208,9 @@ class __$$SetRestModelImplCopyWithImpl<$Res>
     extends _$SetRestModelCopyWithImpl<$Res, _$SetRestModelImpl>
     implements _$$SetRestModelImplCopyWith<$Res> {
   __$$SetRestModelImplCopyWithImpl(
-      _$SetRestModelImpl _value, $Res Function(_$SetRestModelImpl) _then)
-      : super(_value, _then);
+    _$SetRestModelImpl _value,
+    $Res Function(_$SetRestModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SetRestModel
   /// with the given fields replaced by the non-null parameter values.
@@ -223,81 +231,83 @@ class __$$SetRestModelImplCopyWithImpl<$Res>
     Object? exerciseIndex = freezed,
     Object? setIndex = freezed,
   }) {
-    return _then(_$SetRestModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      isNormalSet: null == isNormalSet
-          ? _value.isNormalSet
-          : isNormalSet // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isRest: null == isRest
-          ? _value.isRest
-          : isRest // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isFinished: null == isFinished
-          ? _value.isFinished
-          : isFinished // ignore: cast_nullable_to_non_nullable
-              as bool,
-      circuitName: freezed == circuitName
-          ? _value.circuitName
-          : circuitName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      circuitLabel: freezed == circuitLabel
-          ? _value.circuitLabel
-          : circuitLabel // ignore: cast_nullable_to_non_nullable
-              as String?,
-      circuitModel: freezed == circuitModel
-          ? _value.circuitModel
-          : circuitModel // ignore: cast_nullable_to_non_nullable
-              as CircuitModel?,
-      restInSeconds: freezed == restInSeconds
-          ? _value.restInSeconds
-          : restInSeconds // ignore: cast_nullable_to_non_nullable
-              as int?,
-      currentSetNumber: freezed == currentSetNumber
-          ? _value.currentSetNumber
-          : currentSetNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      circuitLength: freezed == circuitLength
-          ? _value.circuitLength
-          : circuitLength // ignore: cast_nullable_to_non_nullable
-              as int?,
-      circuitIndex: freezed == circuitIndex
-          ? _value.circuitIndex
-          : circuitIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      exerciseIndex: freezed == exerciseIndex
-          ? _value.exerciseIndex
-          : exerciseIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      setIndex: freezed == setIndex
-          ? _value.setIndex
-          : setIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ));
+    return _then(
+      _$SetRestModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        isNormalSet: null == isNormalSet
+            ? _value.isNormalSet
+            : isNormalSet // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isRest: null == isRest
+            ? _value.isRest
+            : isRest // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isFinished: null == isFinished
+            ? _value.isFinished
+            : isFinished // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        circuitName: freezed == circuitName
+            ? _value.circuitName
+            : circuitName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        circuitLabel: freezed == circuitLabel
+            ? _value.circuitLabel
+            : circuitLabel // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        circuitModel: freezed == circuitModel
+            ? _value.circuitModel
+            : circuitModel // ignore: cast_nullable_to_non_nullable
+                  as CircuitModel?,
+        restInSeconds: freezed == restInSeconds
+            ? _value.restInSeconds
+            : restInSeconds // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        currentSetNumber: freezed == currentSetNumber
+            ? _value.currentSetNumber
+            : currentSetNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        circuitLength: freezed == circuitLength
+            ? _value.circuitLength
+            : circuitLength // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        circuitIndex: freezed == circuitIndex
+            ? _value.circuitIndex
+            : circuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        exerciseIndex: freezed == exerciseIndex
+            ? _value.exerciseIndex
+            : exerciseIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        setIndex: freezed == setIndex
+            ? _value.setIndex
+            : setIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$SetRestModelImpl extends _SetRestModel {
-  const _$SetRestModelImpl(
-      {@JsonKey(name: '_id') this.id,
-      this.isNormalSet = true,
-      this.isRest = true,
-      this.isFinished = false,
-      this.circuitName,
-      this.circuitLabel,
-      this.circuitModel,
-      this.restInSeconds,
-      this.currentSetNumber,
-      this.circuitLength,
-      this.circuitIndex,
-      this.exerciseIndex,
-      this.setIndex})
-      : super._();
+  const _$SetRestModelImpl({
+    @JsonKey(name: '_id') this.id,
+    this.isNormalSet = true,
+    this.isRest = true,
+    this.isFinished = false,
+    this.circuitName,
+    this.circuitLabel,
+    this.circuitModel,
+    this.restInSeconds,
+    this.currentSetNumber,
+    this.circuitLength,
+    this.circuitIndex,
+    this.exerciseIndex,
+    this.setIndex,
+  }) : super._();
 
   factory _$SetRestModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$SetRestModelImplFromJson(json);
@@ -372,20 +382,21 @@ class _$SetRestModelImpl extends _SetRestModel {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      isNormalSet,
-      isRest,
-      isFinished,
-      circuitName,
-      circuitLabel,
-      circuitModel,
-      restInSeconds,
-      currentSetNumber,
-      circuitLength,
-      circuitIndex,
-      exerciseIndex,
-      setIndex);
+    runtimeType,
+    id,
+    isNormalSet,
+    isRest,
+    isFinished,
+    circuitName,
+    circuitLabel,
+    circuitModel,
+    restInSeconds,
+    currentSetNumber,
+    circuitLength,
+    circuitIndex,
+    exerciseIndex,
+    setIndex,
+  );
 
   /// Create a copy of SetRestModel
   /// with the given fields replaced by the non-null parameter values.
@@ -397,27 +408,26 @@ class _$SetRestModelImpl extends _SetRestModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$SetRestModelImplToJson(
-      this,
-    );
+    return _$$SetRestModelImplToJson(this);
   }
 }
 
 abstract class _SetRestModel extends SetRestModel {
-  const factory _SetRestModel(
-      {@JsonKey(name: '_id') final String? id,
-      final bool isNormalSet,
-      final bool isRest,
-      final bool isFinished,
-      final String? circuitName,
-      final String? circuitLabel,
-      final CircuitModel? circuitModel,
-      final int? restInSeconds,
-      final int? currentSetNumber,
-      final int? circuitLength,
-      final int? circuitIndex,
-      final int? exerciseIndex,
-      final int? setIndex}) = _$SetRestModelImpl;
+  const factory _SetRestModel({
+    @JsonKey(name: '_id') String? id,
+    bool isNormalSet,
+    bool isRest,
+    bool isFinished,
+    String? circuitName,
+    String? circuitLabel,
+    CircuitModel? circuitModel,
+    int? restInSeconds,
+    int? currentSetNumber,
+    int? circuitLength,
+    int? circuitIndex,
+    int? exerciseIndex,
+    int? setIndex,
+  }) = _$SetRestModelImpl;
   const _SetRestModel._() : super._();
 
   factory _SetRestModel.fromJson(Map<String, dynamic> json) =

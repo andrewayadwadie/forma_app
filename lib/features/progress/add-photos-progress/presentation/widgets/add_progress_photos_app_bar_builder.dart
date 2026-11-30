@@ -1,6 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constants/app_icons.dart';
@@ -25,119 +25,115 @@ class AddProgressPhotosAppBarBuilder extends StatelessWidget
   @override
   Widget build(BuildContext context) {
     return SafeArea(
-      child: Container(
-        child: Row(
-          children: [
-            Gap(5.w),
-            GestureDetector(
-              onTap: () {
-                context.maybePop();
-              },
-              child: Container(
-                child: Row(
-                  children: [
-                    RotatedBox(
-                      quarterTurns: context.locale.languageCode == "ar" ? 2 : 0,
-                      child: IconWidget(
-                        iconConfig: IconConfig(
-                            name: AppIcons.iosArrowBackIcon,
-                            width: 15.w,
-                            height: 15.w,
-                            onTap: () => context.maybePop()),
-                      ),
-                    ),
-                    Gap(3.w),
-                    AppText(
-                      title: LocaleKeys.back,
-                      style: AppTextStyle.interBlueW400F15,
-                    ),
-                  ],
-                ),
-              ),
-            ),
-            Spacer(),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.center,
+      child: Row(
+        children: [
+          Gap(5.w),
+          GestureDetector(
+            onTap: () {
+              context.maybePop();
+            },
+            child: Row(
               children: [
-                AppText(
-                  title: LocaleKeys.upload_photos,
-                  style: AppTextStyle.poppinsWhiteW500F17,
-                )..modifyStyle(
-                    modifiedStyle: TextStyle(fontSize: 18.sp, height: 2.2)),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    BlocSelector<AddPhotoProgressBloc, AddPhotoProgressState,
-                        DateTime?>(
-                      selector: (state) {
-                        return state.date;
-                      },
-                      builder: (context, state) {
-                        return AppText(
-                          title: state?.formatDate() ?? "",
-                          style: AppTextStyle.poppinsWhiteW400F10,
-                        );
-                      },
-                    ),
-                    Gap(10.w),
-                    BlocSelector<AddPhotoProgressBloc, AddPhotoProgressState,
-                        DateTime?>(
-                      selector: (state) {
-                        return state.date;
-                      },
-                      builder: (context, state) {
-                        return RotatedBox(
-                          quarterTurns: 3,
-                          child: IconWidget(
-                            iconConfig: IconConfig(
-                                name: AppIcons.iosArrowBackIcon,
-                                color: AppColors.primaryColor,
-                                width: 9.w,
-                                height: 15.w,
-                                onTap: () {
-                                  showBaseAppSheet(
-                                    AppSheetModel(
-                                      context: context,
-                                      height:
-                                          MediaQuery.sizeOf(context).height *
-                                              0.7,
-                                      title: LocaleKeys.select_date,
-                                      child: CustomDatePicker(
-                                        initialDate: state,
-                                        onSelectDate: (date) {
-                                          context
-                                              .read<AddPhotoProgressBloc>()
-                                              .add(AddPhotoProgressEvent
-                                                  .selectDate(date));
-                                        },
-                                      ),
-                                    ),
-                                  );
-                                }),
-                          ),
-                        );
-                      },
-                    ),
-                  ],
-                ),
-              ],
-            ),
-            Spacer(),
-            Row(
-              children: [
-                IconWidget(
-                  iconConfig: IconConfig(
-                    name: AppIcons.infoIcon,
-                    width: 24.w,
-                    height: 24.w,
-                    onTap: () => context.pushRoute(HowToTakePhotoRoute()),
+                RotatedBox(
+                  quarterTurns: context.locale.languageCode == "ar" ? 2 : 0,
+                  child: IconWidget(
+                    iconConfig: IconConfig(
+                        name: AppIcons.iosArrowBackIcon,
+                        width: 15.w,
+                        height: 15.w,
+                        onTap: () => context.maybePop()),
                   ),
                 ),
+                Gap(3.w),
+                AppText(
+                  title: LocaleKeys.back,
+                  style: AppTextStyle.interBlueW400F15,
+                ),
               ],
             ),
-            Gap(5.w),
-          ],
-        ),
+          ),
+          Spacer(),
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              AppText(
+                title: LocaleKeys.upload_photos,
+                style: AppTextStyle.poppinsWhiteW500F17,
+              )..modifyStyle(
+                  modifiedStyle: TextStyle(fontSize: 18.sp, height: 2.2)),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  BlocSelector<AddPhotoProgressBloc, AddPhotoProgressState,
+                      DateTime?>(
+                    selector: (state) {
+                      return state.date;
+                    },
+                    builder: (context, state) {
+                      return AppText(
+                        title: state?.formatDate() ?? "",
+                        style: AppTextStyle.poppinsWhiteW400F10,
+                      );
+                    },
+                  ),
+                  Gap(10.w),
+                  BlocSelector<AddPhotoProgressBloc, AddPhotoProgressState,
+                      DateTime?>(
+                    selector: (state) {
+                      return state.date;
+                    },
+                    builder: (context, state) {
+                      return RotatedBox(
+                        quarterTurns: 3,
+                        child: IconWidget(
+                          iconConfig: IconConfig(
+                              name: AppIcons.iosArrowBackIcon,
+                              color: AppColors.primaryColor,
+                              width: 9.w,
+                              height: 15.w,
+                              onTap: () {
+                                showBaseAppSheet(
+                                  AppSheetModel(
+                                    context: context,
+                                    height:
+                                        MediaQuery.sizeOf(context).height *
+                                            0.7,
+                                    title: LocaleKeys.select_date,
+                                    child: CustomDatePicker(
+                                      initialDate: state,
+                                      onSelectDate: (date) {
+                                        context
+                                            .read<AddPhotoProgressBloc>()
+                                            .add(AddPhotoProgressEvent
+                                                .selectDate(date));
+                                      },
+                                    ),
+                                  ),
+                                );
+                              }),
+                        ),
+                      );
+                    },
+                  ),
+                ],
+              ),
+            ],
+          ),
+          Spacer(),
+          Row(
+            children: [
+              IconWidget(
+                iconConfig: IconConfig(
+                  name: AppIcons.infoIcon,
+                  width: 24.w,
+                  height: 24.w,
+                  onTap: () => context.pushRoute(HowToTakePhotoRoute()),
+                ),
+              ),
+            ],
+          ),
+          Gap(5.w),
+        ],
       ),
     );
   }

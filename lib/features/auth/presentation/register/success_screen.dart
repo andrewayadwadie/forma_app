@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../core/constants/app_images.dart';
@@ -58,7 +58,8 @@ class SuccessScreen extends StatelessWidget {
           Gap(20.h),
           AppButton.basic(
             onTap: () async {
-              if (await TokenHandler.getUserToken() != null) {
+              if (await TokenHandler.getUserToken() != null &&
+                  context.mounted) {
                 context.router.replaceAll([BottomTabsRoute()]);
               }
             },

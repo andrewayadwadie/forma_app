@@ -12,7 +12,8 @@ part of 'workout_set_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 SetModel _$SetModelFromJson(Map<String, dynamic> json) {
   return _SetModel.fromJson(json);
@@ -57,27 +58,28 @@ abstract class $SetModelCopyWith<$Res> {
   factory $SetModelCopyWith(SetModel value, $Res Function(SetModel) then) =
       _$SetModelCopyWithImpl<$Res, SetModel>;
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String? id,
-      StroyType stroyType,
-      int? currentSetIndex,
-      int? setNumber,
-      int? setRepCount,
-      int? weekNumber,
-      int? dayNumber,
-      String? dayImg,
-      String? cuircuitName,
-      String? cuircuitLabel,
-      int? cuircuitIndex,
-      bool isNormalSet,
-      int? exerciseIndex,
-      String? exerciseName,
-      String? exerciseDescription,
-      String? exerciseVideoUrl,
-      List<String> instructions,
-      int? restInSeconds,
-      bool isCompleted,
-      int? weight});
+  $Res call({
+    @JsonKey(name: "_id") String? id,
+    StroyType stroyType,
+    int? currentSetIndex,
+    int? setNumber,
+    int? setRepCount,
+    int? weekNumber,
+    int? dayNumber,
+    String? dayImg,
+    String? cuircuitName,
+    String? cuircuitLabel,
+    int? cuircuitIndex,
+    bool isNormalSet,
+    int? exerciseIndex,
+    String? exerciseName,
+    String? exerciseDescription,
+    String? exerciseVideoUrl,
+    List<String> instructions,
+    int? restInSeconds,
+    bool isCompleted,
+    int? weight,
+  });
 }
 
 /// @nodoc
@@ -116,88 +118,90 @@ class _$SetModelCopyWithImpl<$Res, $Val extends SetModel>
     Object? isCompleted = null,
     Object? weight = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      stroyType: null == stroyType
-          ? _value.stroyType
-          : stroyType // ignore: cast_nullable_to_non_nullable
-              as StroyType,
-      currentSetIndex: freezed == currentSetIndex
-          ? _value.currentSetIndex
-          : currentSetIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      setNumber: freezed == setNumber
-          ? _value.setNumber
-          : setNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      setRepCount: freezed == setRepCount
-          ? _value.setRepCount
-          : setRepCount // ignore: cast_nullable_to_non_nullable
-              as int?,
-      weekNumber: freezed == weekNumber
-          ? _value.weekNumber
-          : weekNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      dayNumber: freezed == dayNumber
-          ? _value.dayNumber
-          : dayNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      dayImg: freezed == dayImg
-          ? _value.dayImg
-          : dayImg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cuircuitName: freezed == cuircuitName
-          ? _value.cuircuitName
-          : cuircuitName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cuircuitLabel: freezed == cuircuitLabel
-          ? _value.cuircuitLabel
-          : cuircuitLabel // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cuircuitIndex: freezed == cuircuitIndex
-          ? _value.cuircuitIndex
-          : cuircuitIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      isNormalSet: null == isNormalSet
-          ? _value.isNormalSet
-          : isNormalSet // ignore: cast_nullable_to_non_nullable
-              as bool,
-      exerciseIndex: freezed == exerciseIndex
-          ? _value.exerciseIndex
-          : exerciseIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      exerciseName: freezed == exerciseName
-          ? _value.exerciseName
-          : exerciseName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      exerciseDescription: freezed == exerciseDescription
-          ? _value.exerciseDescription
-          : exerciseDescription // ignore: cast_nullable_to_non_nullable
-              as String?,
-      exerciseVideoUrl: freezed == exerciseVideoUrl
-          ? _value.exerciseVideoUrl
-          : exerciseVideoUrl // ignore: cast_nullable_to_non_nullable
-              as String?,
-      instructions: null == instructions
-          ? _value.instructions
-          : instructions // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      restInSeconds: freezed == restInSeconds
-          ? _value.restInSeconds
-          : restInSeconds // ignore: cast_nullable_to_non_nullable
-              as int?,
-      isCompleted: null == isCompleted
-          ? _value.isCompleted
-          : isCompleted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      weight: freezed == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        stroyType: null == stroyType
+            ? _value.stroyType
+            : stroyType // ignore: cast_nullable_to_non_nullable
+                  as StroyType,
+        currentSetIndex: freezed == currentSetIndex
+            ? _value.currentSetIndex
+            : currentSetIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        setNumber: freezed == setNumber
+            ? _value.setNumber
+            : setNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        setRepCount: freezed == setRepCount
+            ? _value.setRepCount
+            : setRepCount // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        weekNumber: freezed == weekNumber
+            ? _value.weekNumber
+            : weekNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        dayNumber: freezed == dayNumber
+            ? _value.dayNumber
+            : dayNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        dayImg: freezed == dayImg
+            ? _value.dayImg
+            : dayImg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        cuircuitName: freezed == cuircuitName
+            ? _value.cuircuitName
+            : cuircuitName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        cuircuitLabel: freezed == cuircuitLabel
+            ? _value.cuircuitLabel
+            : cuircuitLabel // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        cuircuitIndex: freezed == cuircuitIndex
+            ? _value.cuircuitIndex
+            : cuircuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        isNormalSet: null == isNormalSet
+            ? _value.isNormalSet
+            : isNormalSet // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        exerciseIndex: freezed == exerciseIndex
+            ? _value.exerciseIndex
+            : exerciseIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        exerciseName: freezed == exerciseName
+            ? _value.exerciseName
+            : exerciseName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        exerciseDescription: freezed == exerciseDescription
+            ? _value.exerciseDescription
+            : exerciseDescription // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        exerciseVideoUrl: freezed == exerciseVideoUrl
+            ? _value.exerciseVideoUrl
+            : exerciseVideoUrl // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        instructions: null == instructions
+            ? _value.instructions
+            : instructions // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+        restInSeconds: freezed == restInSeconds
+            ? _value.restInSeconds
+            : restInSeconds // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        isCompleted: null == isCompleted
+            ? _value.isCompleted
+            : isCompleted // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        weight: freezed == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int?,
+      ) as $Val,
+    );
   }
 }
 
@@ -205,31 +209,33 @@ class _$SetModelCopyWithImpl<$Res, $Val extends SetModel>
 abstract class _$$SetModelImplCopyWith<$Res>
     implements $SetModelCopyWith<$Res> {
   factory _$$SetModelImplCopyWith(
-          _$SetModelImpl value, $Res Function(_$SetModelImpl) then) =
-      __$$SetModelImplCopyWithImpl<$Res>;
+    _$SetModelImpl value,
+    $Res Function(_$SetModelImpl) then,
+  ) = __$$SetModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String? id,
-      StroyType stroyType,
-      int? currentSetIndex,
-      int? setNumber,
-      int? setRepCount,
-      int? weekNumber,
-      int? dayNumber,
-      String? dayImg,
-      String? cuircuitName,
-      String? cuircuitLabel,
-      int? cuircuitIndex,
-      bool isNormalSet,
-      int? exerciseIndex,
-      String? exerciseName,
-      String? exerciseDescription,
-      String? exerciseVideoUrl,
-      List<String> instructions,
-      int? restInSeconds,
-      bool isCompleted,
-      int? weight});
+  $Res call({
+    @JsonKey(name: "_id") String? id,
+    StroyType stroyType,
+    int? currentSetIndex,
+    int? setNumber,
+    int? setRepCount,
+    int? weekNumber,
+    int? dayNumber,
+    String? dayImg,
+    String? cuircuitName,
+    String? cuircuitLabel,
+    int? cuircuitIndex,
+    bool isNormalSet,
+    int? exerciseIndex,
+    String? exerciseName,
+    String? exerciseDescription,
+    String? exerciseVideoUrl,
+    List<String> instructions,
+    int? restInSeconds,
+    bool isCompleted,
+    int? weight,
+  });
 }
 
 /// @nodoc
@@ -237,8 +243,9 @@ class __$$SetModelImplCopyWithImpl<$Res>
     extends _$SetModelCopyWithImpl<$Res, _$SetModelImpl>
     implements _$$SetModelImplCopyWith<$Res> {
   __$$SetModelImplCopyWithImpl(
-      _$SetModelImpl _value, $Res Function(_$SetModelImpl) _then)
-      : super(_value, _then);
+    _$SetModelImpl _value,
+    $Res Function(_$SetModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SetModel
   /// with the given fields replaced by the non-null parameter values.
@@ -266,117 +273,119 @@ class __$$SetModelImplCopyWithImpl<$Res>
     Object? isCompleted = null,
     Object? weight = freezed,
   }) {
-    return _then(_$SetModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      stroyType: null == stroyType
-          ? _value.stroyType
-          : stroyType // ignore: cast_nullable_to_non_nullable
-              as StroyType,
-      currentSetIndex: freezed == currentSetIndex
-          ? _value.currentSetIndex
-          : currentSetIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      setNumber: freezed == setNumber
-          ? _value.setNumber
-          : setNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      setRepCount: freezed == setRepCount
-          ? _value.setRepCount
-          : setRepCount // ignore: cast_nullable_to_non_nullable
-              as int?,
-      weekNumber: freezed == weekNumber
-          ? _value.weekNumber
-          : weekNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      dayNumber: freezed == dayNumber
-          ? _value.dayNumber
-          : dayNumber // ignore: cast_nullable_to_non_nullable
-              as int?,
-      dayImg: freezed == dayImg
-          ? _value.dayImg
-          : dayImg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cuircuitName: freezed == cuircuitName
-          ? _value.cuircuitName
-          : cuircuitName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cuircuitLabel: freezed == cuircuitLabel
-          ? _value.cuircuitLabel
-          : cuircuitLabel // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cuircuitIndex: freezed == cuircuitIndex
-          ? _value.cuircuitIndex
-          : cuircuitIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      isNormalSet: null == isNormalSet
-          ? _value.isNormalSet
-          : isNormalSet // ignore: cast_nullable_to_non_nullable
-              as bool,
-      exerciseIndex: freezed == exerciseIndex
-          ? _value.exerciseIndex
-          : exerciseIndex // ignore: cast_nullable_to_non_nullable
-              as int?,
-      exerciseName: freezed == exerciseName
-          ? _value.exerciseName
-          : exerciseName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      exerciseDescription: freezed == exerciseDescription
-          ? _value.exerciseDescription
-          : exerciseDescription // ignore: cast_nullable_to_non_nullable
-              as String?,
-      exerciseVideoUrl: freezed == exerciseVideoUrl
-          ? _value.exerciseVideoUrl
-          : exerciseVideoUrl // ignore: cast_nullable_to_non_nullable
-              as String?,
-      instructions: null == instructions
-          ? _value._instructions
-          : instructions // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      restInSeconds: freezed == restInSeconds
-          ? _value.restInSeconds
-          : restInSeconds // ignore: cast_nullable_to_non_nullable
-              as int?,
-      isCompleted: null == isCompleted
-          ? _value.isCompleted
-          : isCompleted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      weight: freezed == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ));
+    return _then(
+      _$SetModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        stroyType: null == stroyType
+            ? _value.stroyType
+            : stroyType // ignore: cast_nullable_to_non_nullable
+                  as StroyType,
+        currentSetIndex: freezed == currentSetIndex
+            ? _value.currentSetIndex
+            : currentSetIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        setNumber: freezed == setNumber
+            ? _value.setNumber
+            : setNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        setRepCount: freezed == setRepCount
+            ? _value.setRepCount
+            : setRepCount // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        weekNumber: freezed == weekNumber
+            ? _value.weekNumber
+            : weekNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        dayNumber: freezed == dayNumber
+            ? _value.dayNumber
+            : dayNumber // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        dayImg: freezed == dayImg
+            ? _value.dayImg
+            : dayImg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        cuircuitName: freezed == cuircuitName
+            ? _value.cuircuitName
+            : cuircuitName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        cuircuitLabel: freezed == cuircuitLabel
+            ? _value.cuircuitLabel
+            : cuircuitLabel // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        cuircuitIndex: freezed == cuircuitIndex
+            ? _value.cuircuitIndex
+            : cuircuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        isNormalSet: null == isNormalSet
+            ? _value.isNormalSet
+            : isNormalSet // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        exerciseIndex: freezed == exerciseIndex
+            ? _value.exerciseIndex
+            : exerciseIndex // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        exerciseName: freezed == exerciseName
+            ? _value.exerciseName
+            : exerciseName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        exerciseDescription: freezed == exerciseDescription
+            ? _value.exerciseDescription
+            : exerciseDescription // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        exerciseVideoUrl: freezed == exerciseVideoUrl
+            ? _value.exerciseVideoUrl
+            : exerciseVideoUrl // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        instructions: null == instructions
+            ? _value._instructions
+            : instructions // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+        restInSeconds: freezed == restInSeconds
+            ? _value.restInSeconds
+            : restInSeconds // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        isCompleted: null == isCompleted
+            ? _value.isCompleted
+            : isCompleted // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        weight: freezed == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$SetModelImpl extends _SetModel {
-  const _$SetModelImpl(
-      {@JsonKey(name: "_id") this.id,
-      this.stroyType = StroyType.setType,
-      this.currentSetIndex,
-      this.setNumber,
-      this.setRepCount,
-      this.weekNumber,
-      this.dayNumber,
-      this.dayImg,
-      this.cuircuitName,
-      this.cuircuitLabel,
-      this.cuircuitIndex,
-      this.isNormalSet = true,
-      this.exerciseIndex,
-      this.exerciseName,
-      this.exerciseDescription,
-      this.exerciseVideoUrl,
-      final List<String> instructions = const [],
-      this.restInSeconds,
-      this.isCompleted = false,
-      this.weight})
-      : _instructions = instructions,
-        super._();
+  const _$SetModelImpl({
+    @JsonKey(name: "_id") this.id,
+    this.stroyType = StroyType.setType,
+    this.currentSetIndex,
+    this.setNumber,
+    this.setRepCount,
+    this.weekNumber,
+    this.dayNumber,
+    this.dayImg,
+    this.cuircuitName,
+    this.cuircuitLabel,
+    this.cuircuitIndex,
+    this.isNormalSet = true,
+    this.exerciseIndex,
+    this.exerciseName,
+    this.exerciseDescription,
+    this.exerciseVideoUrl,
+    List<String> instructions = const [],
+    this.restInSeconds,
+    this.isCompleted = false,
+    this.weight,
+  }) : _instructions = instructions,
+       super._();
 
   factory _$SetModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$SetModelImplFromJson(json);
@@ -473,8 +482,10 @@ class _$SetModelImpl extends _SetModel {
                 other.exerciseDescription == exerciseDescription) &&
             (identical(other.exerciseVideoUrl, exerciseVideoUrl) ||
                 other.exerciseVideoUrl == exerciseVideoUrl) &&
-            const DeepCollectionEquality()
-                .equals(other._instructions, _instructions) &&
+            const DeepCollectionEquality().equals(
+              other._instructions,
+              _instructions,
+            ) &&
             (identical(other.restInSeconds, restInSeconds) ||
                 other.restInSeconds == restInSeconds) &&
             (identical(other.isCompleted, isCompleted) ||
@@ -485,28 +496,28 @@ class _$SetModelImpl extends _SetModel {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
-        runtimeType,
-        id,
-        stroyType,
-        currentSetIndex,
-        setNumber,
-        setRepCount,
-        weekNumber,
-        dayNumber,
-        dayImg,
-        cuircuitName,
-        cuircuitLabel,
-        cuircuitIndex,
-        isNormalSet,
-        exerciseIndex,
-        exerciseName,
-        exerciseDescription,
-        exerciseVideoUrl,
-        const DeepCollectionEquality().hash(_instructions),
-        restInSeconds,
-        isCompleted,
-        weight
-      ]);
+    runtimeType,
+    id,
+    stroyType,
+    currentSetIndex,
+    setNumber,
+    setRepCount,
+    weekNumber,
+    dayNumber,
+    dayImg,
+    cuircuitName,
+    cuircuitLabel,
+    cuircuitIndex,
+    isNormalSet,
+    exerciseIndex,
+    exerciseName,
+    exerciseDescription,
+    exerciseVideoUrl,
+    const DeepCollectionEquality().hash(_instructions),
+    restInSeconds,
+    isCompleted,
+    weight,
+  ]);
 
   /// Create a copy of SetModel
   /// with the given fields replaced by the non-null parameter values.
@@ -518,34 +529,33 @@ class _$SetModelImpl extends _SetModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$SetModelImplToJson(
-      this,
-    );
+    return _$$SetModelImplToJson(this);
   }
 }
 
 abstract class _SetModel extends SetModel {
-  const factory _SetModel(
-      {@JsonKey(name: "_id") final String? id,
-      final StroyType stroyType,
-      final int? currentSetIndex,
-      final int? setNumber,
-      final int? setRepCount,
-      final int? weekNumber,
-      final int? dayNumber,
-      final String? dayImg,
-      final String? cuircuitName,
-      final String? cuircuitLabel,
-      final int? cuircuitIndex,
-      final bool isNormalSet,
-      final int? exerciseIndex,
-      final String? exerciseName,
-      final String? exerciseDescription,
-      final String? exerciseVideoUrl,
-      final List<String> instructions,
-      final int? restInSeconds,
-      final bool isCompleted,
-      final int? weight}) = _$SetModelImpl;
+  const factory _SetModel({
+    @JsonKey(name: "_id") String? id,
+    StroyType stroyType,
+    int? currentSetIndex,
+    int? setNumber,
+    int? setRepCount,
+    int? weekNumber,
+    int? dayNumber,
+    String? dayImg,
+    String? cuircuitName,
+    String? cuircuitLabel,
+    int? cuircuitIndex,
+    bool isNormalSet,
+    int? exerciseIndex,
+    String? exerciseName,
+    String? exerciseDescription,
+    String? exerciseVideoUrl,
+    List<String> instructions,
+    int? restInSeconds,
+    bool isCompleted,
+    int? weight,
+  }) = _$SetModelImpl;
   const _SetModel._() : super._();
 
   factory _SetModel.fromJson(Map<String, dynamic> json) =

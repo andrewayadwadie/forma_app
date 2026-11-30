@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../helpers/extensions/date_time_ex.dart';
 import 'app_button/app_button.dart';
@@ -19,7 +19,7 @@ class CustomDatePicker extends StatefulWidget {
   final OnSelectDate onSelectDate;
 
   @override
-  _CustomDatePickerState createState() => _CustomDatePickerState();
+  State<CustomDatePicker> createState() => _CustomDatePickerState();
 }
 
 class _CustomDatePickerState extends State<CustomDatePicker> {

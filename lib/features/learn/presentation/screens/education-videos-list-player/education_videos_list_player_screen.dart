@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../data/models/module_model.dart';
 import 'package:video_player/video_player.dart';
 
@@ -9,7 +9,7 @@ class EducationVideosListPlayerScreen extends StatefulWidget {
   final ModuleVideoModel module;
 
   @override
-  _EducationVideosListPlayerScreenState createState() =>
+  State<EducationVideosListPlayerScreen> createState() =>
       _EducationVideosListPlayerScreenState();
 }
 

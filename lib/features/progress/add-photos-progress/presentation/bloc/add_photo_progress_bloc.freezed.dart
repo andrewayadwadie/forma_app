@@ -12,7 +12,8 @@ part of 'add_photo_progress_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$AddPhotoProgressEvent {
@@ -24,8 +25,7 @@ mixin _$AddPhotoProgressEvent {
     required TResult Function(String weight) addWeight,
     required TResult Function(int index) selectImageIndex,
     required TResult Function() saveToProgress,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
@@ -34,8 +34,7 @@ mixin _$AddPhotoProgressEvent {
     TResult? Function(String weight)? addWeight,
     TResult? Function(int index)? selectImageIndex,
     TResult? Function()? saveToProgress,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
@@ -45,8 +44,7 @@ mixin _$AddPhotoProgressEvent {
     TResult Function(int index)? selectImageIndex,
     TResult Function()? saveToProgress,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
@@ -55,8 +53,7 @@ mixin _$AddPhotoProgressEvent {
     required TResult Function(_AddWeight value) addWeight,
     required TResult Function(_SelectImageIndex value) selectImageIndex,
     required TResult Function(_SaveToProgress value) saveToProgress,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
@@ -65,8 +62,7 @@ mixin _$AddPhotoProgressEvent {
     TResult? Function(_AddWeight value)? addWeight,
     TResult? Function(_SelectImageIndex value)? selectImageIndex,
     TResult? Function(_SaveToProgress value)? saveToProgress,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
@@ -76,20 +72,22 @@ mixin _$AddPhotoProgressEvent {
     TResult Function(_SelectImageIndex value)? selectImageIndex,
     TResult Function(_SaveToProgress value)? saveToProgress,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $AddPhotoProgressEventCopyWith<$Res> {
-  factory $AddPhotoProgressEventCopyWith(AddPhotoProgressEvent value,
-          $Res Function(AddPhotoProgressEvent) then) =
-      _$AddPhotoProgressEventCopyWithImpl<$Res, AddPhotoProgressEvent>;
+  factory $AddPhotoProgressEventCopyWith(
+    AddPhotoProgressEvent value,
+    $Res Function(AddPhotoProgressEvent) then,
+  ) = _$AddPhotoProgressEventCopyWithImpl<$Res, AddPhotoProgressEvent>;
 }
 
 /// @nodoc
-class _$AddPhotoProgressEventCopyWithImpl<$Res,
-        $Val extends AddPhotoProgressEvent>
+class _$AddPhotoProgressEventCopyWithImpl<
+  $Res,
+  $Val extends AddPhotoProgressEvent
+>
     implements $AddPhotoProgressEventCopyWith<$Res> {
   _$AddPhotoProgressEventCopyWithImpl(this._value, this._then);
 
@@ -105,8 +103,9 @@ class _$AddPhotoProgressEventCopyWithImpl<$Res,
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -114,8 +113,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$AddPhotoProgressEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -234,8 +234,9 @@ abstract class _Started implements AddPhotoProgressEvent {
 /// @nodoc
 abstract class _$$SelectDateImplCopyWith<$Res> {
   factory _$$SelectDateImplCopyWith(
-          _$SelectDateImpl value, $Res Function(_$SelectDateImpl) then) =
-      __$$SelectDateImplCopyWithImpl<$Res>;
+    _$SelectDateImpl value,
+    $Res Function(_$SelectDateImpl) then,
+  ) = __$$SelectDateImplCopyWithImpl<$Res>;
   @useResult
   $Res call({DateTime date});
 }
@@ -245,22 +246,23 @@ class __$$SelectDateImplCopyWithImpl<$Res>
     extends _$AddPhotoProgressEventCopyWithImpl<$Res, _$SelectDateImpl>
     implements _$$SelectDateImplCopyWith<$Res> {
   __$$SelectDateImplCopyWithImpl(
-      _$SelectDateImpl _value, $Res Function(_$SelectDateImpl) _then)
-      : super(_value, _then);
+    _$SelectDateImpl _value,
+    $Res Function(_$SelectDateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? date = null,
-  }) {
-    return _then(_$SelectDateImpl(
-      null == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-    ));
+  $Res call({Object? date = null}) {
+    return _then(
+      _$SelectDateImpl(
+        null == date
+            ? _value.date
+            : date // ignore: cast_nullable_to_non_nullable
+                  as DateTime,
+      ),
+    );
   }
 }
 
@@ -384,7 +386,7 @@ class _$SelectDateImpl implements _SelectDate {
 }
 
 abstract class _SelectDate implements AddPhotoProgressEvent {
-  const factory _SelectDate(final DateTime date) = _$SelectDateImpl;
+  const factory _SelectDate(DateTime date) = _$SelectDateImpl;
 
   DateTime get date;
 
@@ -398,8 +400,9 @@ abstract class _SelectDate implements AddPhotoProgressEvent {
 /// @nodoc
 abstract class _$$SelectImageImplCopyWith<$Res> {
   factory _$$SelectImageImplCopyWith(
-          _$SelectImageImpl value, $Res Function(_$SelectImageImpl) then) =
-      __$$SelectImageImplCopyWithImpl<$Res>;
+    _$SelectImageImpl value,
+    $Res Function(_$SelectImageImpl) then,
+  ) = __$$SelectImageImplCopyWithImpl<$Res>;
   @useResult
   $Res call({File image});
 }
@@ -409,22 +412,23 @@ class __$$SelectImageImplCopyWithImpl<$Res>
     extends _$AddPhotoProgressEventCopyWithImpl<$Res, _$SelectImageImpl>
     implements _$$SelectImageImplCopyWith<$Res> {
   __$$SelectImageImplCopyWithImpl(
-      _$SelectImageImpl _value, $Res Function(_$SelectImageImpl) _then)
-      : super(_value, _then);
+    _$SelectImageImpl _value,
+    $Res Function(_$SelectImageImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? image = null,
-  }) {
-    return _then(_$SelectImageImpl(
-      null == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as File,
-    ));
+  $Res call({Object? image = null}) {
+    return _then(
+      _$SelectImageImpl(
+        null == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as File,
+      ),
+    );
   }
 }
 
@@ -548,7 +552,7 @@ class _$SelectImageImpl implements _SelectImage {
 }
 
 abstract class _SelectImage implements AddPhotoProgressEvent {
-  const factory _SelectImage(final File image) = _$SelectImageImpl;
+  const factory _SelectImage(File image) = _$SelectImageImpl;
 
   File get image;
 
@@ -562,8 +566,9 @@ abstract class _SelectImage implements AddPhotoProgressEvent {
 /// @nodoc
 abstract class _$$AddWeightImplCopyWith<$Res> {
   factory _$$AddWeightImplCopyWith(
-          _$AddWeightImpl value, $Res Function(_$AddWeightImpl) then) =
-      __$$AddWeightImplCopyWithImpl<$Res>;
+    _$AddWeightImpl value,
+    $Res Function(_$AddWeightImpl) then,
+  ) = __$$AddWeightImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String weight});
 }
@@ -573,22 +578,23 @@ class __$$AddWeightImplCopyWithImpl<$Res>
     extends _$AddPhotoProgressEventCopyWithImpl<$Res, _$AddWeightImpl>
     implements _$$AddWeightImplCopyWith<$Res> {
   __$$AddWeightImplCopyWithImpl(
-      _$AddWeightImpl _value, $Res Function(_$AddWeightImpl) _then)
-      : super(_value, _then);
+    _$AddWeightImpl _value,
+    $Res Function(_$AddWeightImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? weight = null,
-  }) {
-    return _then(_$AddWeightImpl(
-      null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+  $Res call({Object? weight = null}) {
+    return _then(
+      _$AddWeightImpl(
+        null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ),
+    );
   }
 }
 
@@ -712,7 +718,7 @@ class _$AddWeightImpl implements _AddWeight {
 }
 
 abstract class _AddWeight implements AddPhotoProgressEvent {
-  const factory _AddWeight(final String weight) = _$AddWeightImpl;
+  const factory _AddWeight(String weight) = _$AddWeightImpl;
 
   String get weight;
 
@@ -725,9 +731,10 @@ abstract class _AddWeight implements AddPhotoProgressEvent {
 
 /// @nodoc
 abstract class _$$SelectImageIndexImplCopyWith<$Res> {
-  factory _$$SelectImageIndexImplCopyWith(_$SelectImageIndexImpl value,
-          $Res Function(_$SelectImageIndexImpl) then) =
-      __$$SelectImageIndexImplCopyWithImpl<$Res>;
+  factory _$$SelectImageIndexImplCopyWith(
+    _$SelectImageIndexImpl value,
+    $Res Function(_$SelectImageIndexImpl) then,
+  ) = __$$SelectImageIndexImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int index});
 }
@@ -736,23 +743,24 @@ abstract class _$$SelectImageIndexImplCopyWith<$Res> {
 class __$$SelectImageIndexImplCopyWithImpl<$Res>
     extends _$AddPhotoProgressEventCopyWithImpl<$Res, _$SelectImageIndexImpl>
     implements _$$SelectImageIndexImplCopyWith<$Res> {
-  __$$SelectImageIndexImplCopyWithImpl(_$SelectImageIndexImpl _value,
-      $Res Function(_$SelectImageIndexImpl) _then)
-      : super(_value, _then);
+  __$$SelectImageIndexImplCopyWithImpl(
+    _$SelectImageIndexImpl _value,
+    $Res Function(_$SelectImageIndexImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? index = null,
-  }) {
-    return _then(_$SelectImageIndexImpl(
-      null == index
-          ? _value.index
-          : index // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? index = null}) {
+    return _then(
+      _$SelectImageIndexImpl(
+        null == index
+            ? _value.index
+            : index // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
@@ -787,7 +795,9 @@ class _$SelectImageIndexImpl implements _SelectImageIndex {
   @pragma('vm:prefer-inline')
   _$$SelectImageIndexImplCopyWith<_$SelectImageIndexImpl> get copyWith =>
       __$$SelectImageIndexImplCopyWithImpl<_$SelectImageIndexImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
@@ -877,7 +887,7 @@ class _$SelectImageIndexImpl implements _SelectImageIndex {
 }
 
 abstract class _SelectImageIndex implements AddPhotoProgressEvent {
-  const factory _SelectImageIndex(final int index) = _$SelectImageIndexImpl;
+  const factory _SelectImageIndex(int index) = _$SelectImageIndexImpl;
 
   int get index;
 
@@ -890,9 +900,10 @@ abstract class _SelectImageIndex implements AddPhotoProgressEvent {
 
 /// @nodoc
 abstract class _$$SaveToProgressImplCopyWith<$Res> {
-  factory _$$SaveToProgressImplCopyWith(_$SaveToProgressImpl value,
-          $Res Function(_$SaveToProgressImpl) then) =
-      __$$SaveToProgressImplCopyWithImpl<$Res>;
+  factory _$$SaveToProgressImplCopyWith(
+    _$SaveToProgressImpl value,
+    $Res Function(_$SaveToProgressImpl) then,
+  ) = __$$SaveToProgressImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -900,8 +911,9 @@ class __$$SaveToProgressImplCopyWithImpl<$Res>
     extends _$AddPhotoProgressEventCopyWithImpl<$Res, _$SaveToProgressImpl>
     implements _$$SaveToProgressImplCopyWith<$Res> {
   __$$SaveToProgressImplCopyWithImpl(
-      _$SaveToProgressImpl _value, $Res Function(_$SaveToProgressImpl) _then)
-      : super(_value, _then);
+    _$SaveToProgressImpl _value,
+    $Res Function(_$SaveToProgressImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -1035,22 +1047,26 @@ mixin _$AddPhotoProgressState {
 
 /// @nodoc
 abstract class $AddPhotoProgressStateCopyWith<$Res> {
-  factory $AddPhotoProgressStateCopyWith(AddPhotoProgressState value,
-          $Res Function(AddPhotoProgressState) then) =
-      _$AddPhotoProgressStateCopyWithImpl<$Res, AddPhotoProgressState>;
+  factory $AddPhotoProgressStateCopyWith(
+    AddPhotoProgressState value,
+    $Res Function(AddPhotoProgressState) then,
+  ) = _$AddPhotoProgressStateCopyWithImpl<$Res, AddPhotoProgressState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      Map<String, File?> images,
-      double? weight,
-      DateTime? date,
-      String? errorMsg,
-      int activeImageIndex});
+  $Res call({
+    RequestState requestState,
+    Map<String, File?> images,
+    double? weight,
+    DateTime? date,
+    String? errorMsg,
+    int activeImageIndex,
+  });
 }
 
 /// @nodoc
-class _$AddPhotoProgressStateCopyWithImpl<$Res,
-        $Val extends AddPhotoProgressState>
+class _$AddPhotoProgressStateCopyWithImpl<
+  $Res,
+  $Val extends AddPhotoProgressState
+>
     implements $AddPhotoProgressStateCopyWith<$Res> {
   _$AddPhotoProgressStateCopyWithImpl(this._value, this._then);
 
@@ -1071,32 +1087,34 @@ class _$AddPhotoProgressStateCopyWithImpl<$Res,
     Object? errorMsg = freezed,
     Object? activeImageIndex = null,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      images: null == images
-          ? _value.images
-          : images // ignore: cast_nullable_to_non_nullable
-              as Map<String, File?>,
-      weight: freezed == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as double?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as DateTime?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      activeImageIndex: null == activeImageIndex
-          ? _value.activeImageIndex
-          : activeImageIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        images: null == images
+            ? _value.images
+            : images // ignore: cast_nullable_to_non_nullable
+                  as Map<String, File?>,
+        weight: freezed == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as double?,
+        date: freezed == date
+            ? _value.date
+            : date // ignore: cast_nullable_to_non_nullable
+                  as DateTime?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        activeImageIndex: null == activeImageIndex
+            ? _value.activeImageIndex
+            : activeImageIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ) as $Val,
+    );
   }
 }
 
@@ -1104,28 +1122,30 @@ class _$AddPhotoProgressStateCopyWithImpl<$Res,
 abstract class _$$AddPhotoProgressStateImplCopyWith<$Res>
     implements $AddPhotoProgressStateCopyWith<$Res> {
   factory _$$AddPhotoProgressStateImplCopyWith(
-          _$AddPhotoProgressStateImpl value,
-          $Res Function(_$AddPhotoProgressStateImpl) then) =
-      __$$AddPhotoProgressStateImplCopyWithImpl<$Res>;
+    _$AddPhotoProgressStateImpl value,
+    $Res Function(_$AddPhotoProgressStateImpl) then,
+  ) = __$$AddPhotoProgressStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      Map<String, File?> images,
-      double? weight,
-      DateTime? date,
-      String? errorMsg,
-      int activeImageIndex});
+  $Res call({
+    RequestState requestState,
+    Map<String, File?> images,
+    double? weight,
+    DateTime? date,
+    String? errorMsg,
+    int activeImageIndex,
+  });
 }
 
 /// @nodoc
 class __$$AddPhotoProgressStateImplCopyWithImpl<$Res>
-    extends _$AddPhotoProgressStateCopyWithImpl<$Res,
-        _$AddPhotoProgressStateImpl>
+    extends
+        _$AddPhotoProgressStateCopyWithImpl<$Res, _$AddPhotoProgressStateImpl>
     implements _$$AddPhotoProgressStateImplCopyWith<$Res> {
-  __$$AddPhotoProgressStateImplCopyWithImpl(_$AddPhotoProgressStateImpl _value,
-      $Res Function(_$AddPhotoProgressStateImpl) _then)
-      : super(_value, _then);
+  __$$AddPhotoProgressStateImplCopyWithImpl(
+    _$AddPhotoProgressStateImpl _value,
+    $Res Function(_$AddPhotoProgressStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of AddPhotoProgressState
   /// with the given fields replaced by the non-null parameter values.
@@ -1139,50 +1159,52 @@ class __$$AddPhotoProgressStateImplCopyWithImpl<$Res>
     Object? errorMsg = freezed,
     Object? activeImageIndex = null,
   }) {
-    return _then(_$AddPhotoProgressStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      images: null == images
-          ? _value._images
-          : images // ignore: cast_nullable_to_non_nullable
-              as Map<String, File?>,
-      weight: freezed == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as double?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as DateTime?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      activeImageIndex: null == activeImageIndex
-          ? _value.activeImageIndex
-          : activeImageIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+    return _then(
+      _$AddPhotoProgressStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        images: null == images
+            ? _value._images
+            : images // ignore: cast_nullable_to_non_nullable
+                  as Map<String, File?>,
+        weight: freezed == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as double?,
+        date: freezed == date
+            ? _value.date
+            : date // ignore: cast_nullable_to_non_nullable
+                  as DateTime?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        activeImageIndex: null == activeImageIndex
+            ? _value.activeImageIndex
+            : activeImageIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$AddPhotoProgressStateImpl implements _AddPhotoProgressState {
-  const _$AddPhotoProgressStateImpl(
-      {this.requestState = RequestState.init,
-      final Map<String, File?> images = const {
-        "front": null,
-        "side": null,
-        "back": null
-      },
-      this.weight,
-      this.date,
-      this.errorMsg,
-      this.activeImageIndex = 0})
-      : _images = images;
+  const _$AddPhotoProgressStateImpl({
+    this.requestState = RequestState.init,
+    Map<String, File?> images = const {
+      "front": null,
+      "side": null,
+      "back": null,
+    },
+    this.weight,
+    this.date,
+    this.errorMsg,
+    this.activeImageIndex = 0,
+  }) : _images = images;
 
   @override
   @JsonKey()
@@ -1229,13 +1251,14 @@ class _$AddPhotoProgressStateImpl implements _AddPhotoProgressState {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      requestState,
-      const DeepCollectionEquality().hash(_images),
-      weight,
-      date,
-      errorMsg,
-      activeImageIndex);
+    runtimeType,
+    requestState,
+    const DeepCollectionEquality().hash(_images),
+    weight,
+    date,
+    errorMsg,
+    activeImageIndex,
+  );
 
   /// Create a copy of AddPhotoProgressState
   /// with the given fields replaced by the non-null parameter values.
@@ -1243,18 +1266,22 @@ class _$AddPhotoProgressStateImpl implements _AddPhotoProgressState {
   @override
   @pragma('vm:prefer-inline')
   _$$AddPhotoProgressStateImplCopyWith<_$AddPhotoProgressStateImpl>
-      get copyWith => __$$AddPhotoProgressStateImplCopyWithImpl<
-          _$AddPhotoProgressStateImpl>(this, _$identity);
+  get copyWith =>
+      __$$AddPhotoProgressStateImplCopyWithImpl<_$AddPhotoProgressStateImpl>(
+        this,
+        _$identity,
+      );
 }
 
 abstract class _AddPhotoProgressState implements AddPhotoProgressState {
-  const factory _AddPhotoProgressState(
-      {final RequestState requestState,
-      final Map<String, File?> images,
-      final double? weight,
-      final DateTime? date,
-      final String? errorMsg,
-      final int activeImageIndex}) = _$AddPhotoProgressStateImpl;
+  const factory _AddPhotoProgressState({
+    RequestState requestState,
+    Map<String, File?> images,
+    double? weight,
+    DateTime? date,
+    String? errorMsg,
+    int activeImageIndex,
+  }) = _$AddPhotoProgressStateImpl;
 
   @override
   RequestState get requestState;
@@ -1274,5 +1301,5 @@ abstract class _AddPhotoProgressState implements AddPhotoProgressState {
   @override
   @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AddPhotoProgressStateImplCopyWith<_$AddPhotoProgressStateImpl>
-      get copyWith => throw _privateConstructorUsedError;
+  get copyWith => throw _privateConstructorUsedError;
 }

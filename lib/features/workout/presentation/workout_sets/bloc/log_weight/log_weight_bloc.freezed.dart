@@ -12,84 +12,98 @@ part of 'log_weight_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$LogWeightEvent {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )
+    started,
     required TResult Function(int index, int weight) updateWeight,
     required TResult Function() updateStates,
-    required TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)
-        submitWeights,
-  }) =>
-      throw _privateConstructorUsedError;
+    required TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )
+    submitWeights,
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult? Function(int index, int weight)? updateWeight,
     TResult? Function()? updateStates,
-    TResult? Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
-  }) =>
-      throw _privateConstructorUsedError;
+    TResult? Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult Function(int index, int weight)? updateWeight,
     TResult Function()? updateStates,
-    TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateWeight value) updateWeight,
     required TResult Function(_UpdateStates value) updateStates,
     required TResult Function(_SubmitWeights value) submitWeights,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateWeight value)? updateWeight,
     TResult? Function(_UpdateStates value)? updateStates,
     TResult? Function(_SubmitWeights value)? submitWeights,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
@@ -97,15 +111,15 @@ mixin _$LogWeightEvent {
     TResult Function(_UpdateStates value)? updateStates,
     TResult Function(_SubmitWeights value)? submitWeights,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $LogWeightEventCopyWith<$Res> {
   factory $LogWeightEventCopyWith(
-          LogWeightEvent value, $Res Function(LogWeightEvent) then) =
-      _$LogWeightEventCopyWithImpl<$Res, LogWeightEvent>;
+    LogWeightEvent value,
+    $Res Function(LogWeightEvent) then,
+  ) = _$LogWeightEventCopyWithImpl<$Res, LogWeightEvent>;
 }
 
 /// @nodoc
@@ -125,18 +139,20 @@ class _$LogWeightEventCopyWithImpl<$Res, $Val extends LogWeightEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
   @useResult
-  $Res call(
-      {List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-      int weekNumber,
-      int dayNumber,
-      int circuitIndex,
-      int workoutIndex,
-      List<int> reps,
-      int setsLength,
-      List<ExerciseModel> exerciseList});
+  $Res call({
+    List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    List<int> reps,
+    int setsLength,
+    List<ExerciseModel> exerciseList,
+  });
 }
 
 /// @nodoc
@@ -144,8 +160,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$LogWeightEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LogWeightEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -161,40 +178,42 @@ class __$$StartedImplCopyWithImpl<$Res>
     Object? setsLength = null,
     Object? exerciseList = null,
   }) {
-    return _then(_$StartedImpl(
-      null == subscriptionWorkoutCompleted
-          ? _value._subscriptionWorkoutCompleted
-          : subscriptionWorkoutCompleted // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionWorkoutCompleted>,
-      null == weekNumber
-          ? _value.weekNumber
-          : weekNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == dayNumber
-          ? _value.dayNumber
-          : dayNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == circuitIndex
-          ? _value.circuitIndex
-          : circuitIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == workoutIndex
-          ? _value.workoutIndex
-          : workoutIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == reps
-          ? _value._reps
-          : reps // ignore: cast_nullable_to_non_nullable
-              as List<int>,
-      null == setsLength
-          ? _value.setsLength
-          : setsLength // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == exerciseList
-          ? _value._exerciseList
-          : exerciseList // ignore: cast_nullable_to_non_nullable
-              as List<ExerciseModel>,
-    ));
+    return _then(
+      _$StartedImpl(
+        null == subscriptionWorkoutCompleted
+            ? _value._subscriptionWorkoutCompleted
+            : subscriptionWorkoutCompleted // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionWorkoutCompleted>,
+        null == weekNumber
+            ? _value.weekNumber
+            : weekNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == dayNumber
+            ? _value.dayNumber
+            : dayNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == circuitIndex
+            ? _value.circuitIndex
+            : circuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == workoutIndex
+            ? _value.workoutIndex
+            : workoutIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == reps
+            ? _value._reps
+            : reps // ignore: cast_nullable_to_non_nullable
+                  as List<int>,
+        null == setsLength
+            ? _value.setsLength
+            : setsLength // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == exerciseList
+            ? _value._exerciseList
+            : exerciseList // ignore: cast_nullable_to_non_nullable
+                  as List<ExerciseModel>,
+      ),
+    );
   }
 }
 
@@ -202,17 +221,17 @@ class __$$StartedImplCopyWithImpl<$Res>
 
 class _$StartedImpl implements _Started {
   const _$StartedImpl(
-      final List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-      this.weekNumber,
-      this.dayNumber,
-      this.circuitIndex,
-      this.workoutIndex,
-      final List<int> reps,
-      this.setsLength,
-      final List<ExerciseModel> exerciseList)
-      : _subscriptionWorkoutCompleted = subscriptionWorkoutCompleted,
-        _reps = reps,
-        _exerciseList = exerciseList;
+    List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+    this.weekNumber,
+    this.dayNumber,
+    this.circuitIndex,
+    this.workoutIndex,
+    List<int> reps,
+    this.setsLength,
+    List<ExerciseModel> exerciseList,
+  ) : _subscriptionWorkoutCompleted = subscriptionWorkoutCompleted,
+      _reps = reps,
+      _exerciseList = exerciseList;
 
   final List<SubscriptionWorkoutCompleted> _subscriptionWorkoutCompleted;
   @override
@@ -260,8 +279,9 @@ class _$StartedImpl implements _Started {
         (other.runtimeType == runtimeType &&
             other is _$StartedImpl &&
             const DeepCollectionEquality().equals(
-                other._subscriptionWorkoutCompleted,
-                _subscriptionWorkoutCompleted) &&
+              other._subscriptionWorkoutCompleted,
+              _subscriptionWorkoutCompleted,
+            ) &&
             (identical(other.weekNumber, weekNumber) ||
                 other.weekNumber == weekNumber) &&
             (identical(other.dayNumber, dayNumber) ||
@@ -273,21 +293,24 @@ class _$StartedImpl implements _Started {
             const DeepCollectionEquality().equals(other._reps, _reps) &&
             (identical(other.setsLength, setsLength) ||
                 other.setsLength == setsLength) &&
-            const DeepCollectionEquality()
-                .equals(other._exerciseList, _exerciseList));
+            const DeepCollectionEquality().equals(
+              other._exerciseList,
+              _exerciseList,
+            ));
   }
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_subscriptionWorkoutCompleted),
-      weekNumber,
-      dayNumber,
-      circuitIndex,
-      workoutIndex,
-      const DeepCollectionEquality().hash(_reps),
-      setsLength,
-      const DeepCollectionEquality().hash(_exerciseList));
+    runtimeType,
+    const DeepCollectionEquality().hash(_subscriptionWorkoutCompleted),
+    weekNumber,
+    dayNumber,
+    circuitIndex,
+    workoutIndex,
+    const DeepCollectionEquality().hash(_reps),
+    setsLength,
+    const DeepCollectionEquality().hash(_exerciseList),
+  );
 
   /// Create a copy of LogWeightEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -301,71 +324,113 @@ class _$StartedImpl implements _Started {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )
+    started,
     required TResult Function(int index, int weight) updateWeight,
     required TResult Function() updateStates,
-    required TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)
-        submitWeights,
+    required TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )
+    submitWeights,
   }) {
-    return started(subscriptionWorkoutCompleted, weekNumber, dayNumber,
-        circuitIndex, workoutIndex, reps, setsLength, exerciseList);
+    return started(
+      subscriptionWorkoutCompleted,
+      weekNumber,
+      dayNumber,
+      circuitIndex,
+      workoutIndex,
+      reps,
+      setsLength,
+      exerciseList,
+    );
   }
 
   @override
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult? Function(int index, int weight)? updateWeight,
     TResult? Function()? updateStates,
-    TResult? Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult? Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
   }) {
-    return started?.call(subscriptionWorkoutCompleted, weekNumber, dayNumber,
-        circuitIndex, workoutIndex, reps, setsLength, exerciseList);
+    return started?.call(
+      subscriptionWorkoutCompleted,
+      weekNumber,
+      dayNumber,
+      circuitIndex,
+      workoutIndex,
+      reps,
+      setsLength,
+      exerciseList,
+    );
   }
 
   @override
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult Function(int index, int weight)? updateWeight,
     TResult Function()? updateStates,
-    TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
     required TResult orElse(),
   }) {
     if (started != null) {
-      return started(subscriptionWorkoutCompleted, weekNumber, dayNumber,
-          circuitIndex, workoutIndex, reps, setsLength, exerciseList);
+      return started(
+        subscriptionWorkoutCompleted,
+        weekNumber,
+        dayNumber,
+        circuitIndex,
+        workoutIndex,
+        reps,
+        setsLength,
+        exerciseList,
+      );
     }
     return orElse();
   }
@@ -410,14 +475,15 @@ class _$StartedImpl implements _Started {
 
 abstract class _Started implements LogWeightEvent {
   const factory _Started(
-      final List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-      final int weekNumber,
-      final int dayNumber,
-      final int circuitIndex,
-      final int workoutIndex,
-      final List<int> reps,
-      final int setsLength,
-      final List<ExerciseModel> exerciseList) = _$StartedImpl;
+    List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    List<int> reps,
+    int setsLength,
+    List<ExerciseModel> exerciseList,
+  ) = _$StartedImpl;
 
   List<SubscriptionWorkoutCompleted> get subscriptionWorkoutCompleted;
   int get weekNumber;
@@ -438,8 +504,9 @@ abstract class _Started implements LogWeightEvent {
 /// @nodoc
 abstract class _$$UpdateWeightImplCopyWith<$Res> {
   factory _$$UpdateWeightImplCopyWith(
-          _$UpdateWeightImpl value, $Res Function(_$UpdateWeightImpl) then) =
-      __$$UpdateWeightImplCopyWithImpl<$Res>;
+    _$UpdateWeightImpl value,
+    $Res Function(_$UpdateWeightImpl) then,
+  ) = __$$UpdateWeightImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int index, int weight});
 }
@@ -449,27 +516,27 @@ class __$$UpdateWeightImplCopyWithImpl<$Res>
     extends _$LogWeightEventCopyWithImpl<$Res, _$UpdateWeightImpl>
     implements _$$UpdateWeightImplCopyWith<$Res> {
   __$$UpdateWeightImplCopyWithImpl(
-      _$UpdateWeightImpl _value, $Res Function(_$UpdateWeightImpl) _then)
-      : super(_value, _then);
+    _$UpdateWeightImpl _value,
+    $Res Function(_$UpdateWeightImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LogWeightEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? index = null,
-    Object? weight = null,
-  }) {
-    return _then(_$UpdateWeightImpl(
-      null == index
-          ? _value.index
-          : index // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? index = null, Object? weight = null}) {
+    return _then(
+      _$UpdateWeightImpl(
+        null == index
+            ? _value.index
+            : index // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
@@ -512,20 +579,26 @@ class _$UpdateWeightImpl implements _UpdateWeight {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )
+    started,
     required TResult Function(int index, int weight) updateWeight,
     required TResult Function() updateStates,
-    required TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)
-        submitWeights,
+    required TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )
+    submitWeights,
   }) {
     return updateWeight(index, weight);
   }
@@ -534,20 +607,26 @@ class _$UpdateWeightImpl implements _UpdateWeight {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult? Function(int index, int weight)? updateWeight,
     TResult? Function()? updateStates,
-    TResult? Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult? Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
   }) {
     return updateWeight?.call(index, weight);
   }
@@ -556,20 +635,26 @@ class _$UpdateWeightImpl implements _UpdateWeight {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult Function(int index, int weight)? updateWeight,
     TResult Function()? updateStates,
-    TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
     required TResult orElse(),
   }) {
     if (updateWeight != null) {
@@ -617,8 +702,7 @@ class _$UpdateWeightImpl implements _UpdateWeight {
 }
 
 abstract class _UpdateWeight implements LogWeightEvent {
-  const factory _UpdateWeight(final int index, final int weight) =
-      _$UpdateWeightImpl;
+  const factory _UpdateWeight(int index, int weight) = _$UpdateWeightImpl;
 
   int get index;
   int get weight;
@@ -633,8 +717,9 @@ abstract class _UpdateWeight implements LogWeightEvent {
 /// @nodoc
 abstract class _$$UpdateStatesImplCopyWith<$Res> {
   factory _$$UpdateStatesImplCopyWith(
-          _$UpdateStatesImpl value, $Res Function(_$UpdateStatesImpl) then) =
-      __$$UpdateStatesImplCopyWithImpl<$Res>;
+    _$UpdateStatesImpl value,
+    $Res Function(_$UpdateStatesImpl) then,
+  ) = __$$UpdateStatesImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -642,8 +727,9 @@ class __$$UpdateStatesImplCopyWithImpl<$Res>
     extends _$LogWeightEventCopyWithImpl<$Res, _$UpdateStatesImpl>
     implements _$$UpdateStatesImplCopyWith<$Res> {
   __$$UpdateStatesImplCopyWithImpl(
-      _$UpdateStatesImpl _value, $Res Function(_$UpdateStatesImpl) _then)
-      : super(_value, _then);
+    _$UpdateStatesImpl _value,
+    $Res Function(_$UpdateStatesImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LogWeightEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -672,20 +758,26 @@ class _$UpdateStatesImpl implements _UpdateStates {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )
+    started,
     required TResult Function(int index, int weight) updateWeight,
     required TResult Function() updateStates,
-    required TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)
-        submitWeights,
+    required TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )
+    submitWeights,
   }) {
     return updateStates();
   }
@@ -694,20 +786,26 @@ class _$UpdateStatesImpl implements _UpdateStates {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult? Function(int index, int weight)? updateWeight,
     TResult? Function()? updateStates,
-    TResult? Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult? Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
   }) {
     return updateStates?.call();
   }
@@ -716,20 +814,26 @@ class _$UpdateStatesImpl implements _UpdateStates {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult Function(int index, int weight)? updateWeight,
     TResult Function()? updateStates,
-    TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
     required TResult orElse(),
   }) {
     if (updateStates != null) {
@@ -783,15 +887,17 @@ abstract class _UpdateStates implements LogWeightEvent {
 /// @nodoc
 abstract class _$$SubmitWeightsImplCopyWith<$Res> {
   factory _$$SubmitWeightsImplCopyWith(
-          _$SubmitWeightsImpl value, $Res Function(_$SubmitWeightsImpl) then) =
-      __$$SubmitWeightsImplCopyWithImpl<$Res>;
+    _$SubmitWeightsImpl value,
+    $Res Function(_$SubmitWeightsImpl) then,
+  ) = __$$SubmitWeightsImplCopyWithImpl<$Res>;
   @useResult
-  $Res call(
-      {int weekNumber,
-      int dayNumber,
-      int circuitIndex,
-      int workoutIndex,
-      String subscriptionId});
+  $Res call({
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    String subscriptionId,
+  });
 }
 
 /// @nodoc
@@ -799,8 +905,9 @@ class __$$SubmitWeightsImplCopyWithImpl<$Res>
     extends _$LogWeightEventCopyWithImpl<$Res, _$SubmitWeightsImpl>
     implements _$$SubmitWeightsImplCopyWith<$Res> {
   __$$SubmitWeightsImplCopyWithImpl(
-      _$SubmitWeightsImpl _value, $Res Function(_$SubmitWeightsImpl) _then)
-      : super(_value, _then);
+    _$SubmitWeightsImpl _value,
+    $Res Function(_$SubmitWeightsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LogWeightEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -813,36 +920,43 @@ class __$$SubmitWeightsImplCopyWithImpl<$Res>
     Object? workoutIndex = null,
     Object? subscriptionId = null,
   }) {
-    return _then(_$SubmitWeightsImpl(
-      null == weekNumber
-          ? _value.weekNumber
-          : weekNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == dayNumber
-          ? _value.dayNumber
-          : dayNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == circuitIndex
-          ? _value.circuitIndex
-          : circuitIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == workoutIndex
-          ? _value.workoutIndex
-          : workoutIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == subscriptionId
-          ? _value.subscriptionId
-          : subscriptionId // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+    return _then(
+      _$SubmitWeightsImpl(
+        null == weekNumber
+            ? _value.weekNumber
+            : weekNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == dayNumber
+            ? _value.dayNumber
+            : dayNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == circuitIndex
+            ? _value.circuitIndex
+            : circuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == workoutIndex
+            ? _value.workoutIndex
+            : workoutIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == subscriptionId
+            ? _value.subscriptionId
+            : subscriptionId // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$SubmitWeightsImpl implements _SubmitWeights {
-  const _$SubmitWeightsImpl(this.weekNumber, this.dayNumber, this.circuitIndex,
-      this.workoutIndex, this.subscriptionId);
+  const _$SubmitWeightsImpl(
+    this.weekNumber,
+    this.dayNumber,
+    this.circuitIndex,
+    this.workoutIndex,
+    this.subscriptionId,
+  );
 
   @override
   final int weekNumber;
@@ -878,8 +992,14 @@ class _$SubmitWeightsImpl implements _SubmitWeights {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, weekNumber, dayNumber,
-      circuitIndex, workoutIndex, subscriptionId);
+  int get hashCode => Object.hash(
+    runtimeType,
+    weekNumber,
+    dayNumber,
+    circuitIndex,
+    workoutIndex,
+    subscriptionId,
+  );
 
   /// Create a copy of LogWeightEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -893,71 +1013,104 @@ class _$SubmitWeightsImpl implements _SubmitWeights {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )
+    started,
     required TResult Function(int index, int weight) updateWeight,
     required TResult Function() updateStates,
-    required TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)
-        submitWeights,
+    required TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )
+    submitWeights,
   }) {
     return submitWeights(
-        weekNumber, dayNumber, circuitIndex, workoutIndex, subscriptionId);
+      weekNumber,
+      dayNumber,
+      circuitIndex,
+      workoutIndex,
+      subscriptionId,
+    );
   }
 
   @override
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult? Function(int index, int weight)? updateWeight,
     TResult? Function()? updateStates,
-    TResult? Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult? Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
   }) {
     return submitWeights?.call(
-        weekNumber, dayNumber, circuitIndex, workoutIndex, subscriptionId);
+      weekNumber,
+      dayNumber,
+      circuitIndex,
+      workoutIndex,
+      subscriptionId,
+    );
   }
 
   @override
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(
-            List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
-            int weekNumber,
-            int dayNumber,
-            int circuitIndex,
-            int workoutIndex,
-            List<int> reps,
-            int setsLength,
-            List<ExerciseModel> exerciseList)?
-        started,
+      List<SubscriptionWorkoutCompleted> subscriptionWorkoutCompleted,
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      List<int> reps,
+      int setsLength,
+      List<ExerciseModel> exerciseList,
+    )?
+    started,
     TResult Function(int index, int weight)? updateWeight,
     TResult Function()? updateStates,
-    TResult Function(int weekNumber, int dayNumber, int circuitIndex,
-            int workoutIndex, String subscriptionId)?
-        submitWeights,
+    TResult Function(
+      int weekNumber,
+      int dayNumber,
+      int circuitIndex,
+      int workoutIndex,
+      String subscriptionId,
+    )?
+    submitWeights,
     required TResult orElse(),
   }) {
     if (submitWeights != null) {
       return submitWeights(
-          weekNumber, dayNumber, circuitIndex, workoutIndex, subscriptionId);
+        weekNumber,
+        dayNumber,
+        circuitIndex,
+        workoutIndex,
+        subscriptionId,
+      );
     }
     return orElse();
   }
@@ -1002,11 +1155,12 @@ class _$SubmitWeightsImpl implements _SubmitWeights {
 
 abstract class _SubmitWeights implements LogWeightEvent {
   const factory _SubmitWeights(
-      final int weekNumber,
-      final int dayNumber,
-      final int circuitIndex,
-      final int workoutIndex,
-      final String subscriptionId) = _$SubmitWeightsImpl;
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    String subscriptionId,
+  ) = _$SubmitWeightsImpl;
 
   int get weekNumber;
   int get dayNumber;
@@ -1045,19 +1199,21 @@ mixin _$LogWeightState {
 /// @nodoc
 abstract class $LogWeightStateCopyWith<$Res> {
   factory $LogWeightStateCopyWith(
-          LogWeightState value, $Res Function(LogWeightState) then) =
-      _$LogWeightStateCopyWithImpl<$Res, LogWeightState>;
+    LogWeightState value,
+    $Res Function(LogWeightState) then,
+  ) = _$LogWeightStateCopyWithImpl<$Res, LogWeightState>;
   @useResult
-  $Res call(
-      {List<int> weights,
-      List<WrokoutSetState> states,
-      List<List<WrokoutSetState>> circuitStates,
-      List<Map<String, dynamic>> sets,
-      bool isButtonActive,
-      bool isSubmitted,
-      RequestState requestState,
-      String? errorMsg,
-      ProgressResponseModel? progressResponse});
+  $Res call({
+    List<int> weights,
+    List<WrokoutSetState> states,
+    List<List<WrokoutSetState>> circuitStates,
+    List<Map<String, dynamic>> sets,
+    bool isButtonActive,
+    bool isSubmitted,
+    RequestState requestState,
+    String? errorMsg,
+    ProgressResponseModel? progressResponse,
+  });
 
   $ProgressResponseModelCopyWith<$Res>? get progressResponse;
 }
@@ -1087,44 +1243,46 @@ class _$LogWeightStateCopyWithImpl<$Res, $Val extends LogWeightState>
     Object? errorMsg = freezed,
     Object? progressResponse = freezed,
   }) {
-    return _then(_value.copyWith(
-      weights: null == weights
-          ? _value.weights
-          : weights // ignore: cast_nullable_to_non_nullable
-              as List<int>,
-      states: null == states
-          ? _value.states
-          : states // ignore: cast_nullable_to_non_nullable
-              as List<WrokoutSetState>,
-      circuitStates: null == circuitStates
-          ? _value.circuitStates
-          : circuitStates // ignore: cast_nullable_to_non_nullable
-              as List<List<WrokoutSetState>>,
-      sets: null == sets
-          ? _value.sets
-          : sets // ignore: cast_nullable_to_non_nullable
-              as List<Map<String, dynamic>>,
-      isButtonActive: null == isButtonActive
-          ? _value.isButtonActive
-          : isButtonActive // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isSubmitted: null == isSubmitted
-          ? _value.isSubmitted
-          : isSubmitted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      progressResponse: freezed == progressResponse
-          ? _value.progressResponse
-          : progressResponse // ignore: cast_nullable_to_non_nullable
-              as ProgressResponseModel?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        weights: null == weights
+            ? _value.weights
+            : weights // ignore: cast_nullable_to_non_nullable
+                  as List<int>,
+        states: null == states
+            ? _value.states
+            : states // ignore: cast_nullable_to_non_nullable
+                  as List<WrokoutSetState>,
+        circuitStates: null == circuitStates
+            ? _value.circuitStates
+            : circuitStates // ignore: cast_nullable_to_non_nullable
+                  as List<List<WrokoutSetState>>,
+        sets: null == sets
+            ? _value.sets
+            : sets // ignore: cast_nullable_to_non_nullable
+                  as List<Map<String, dynamic>>,
+        isButtonActive: null == isButtonActive
+            ? _value.isButtonActive
+            : isButtonActive // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isSubmitted: null == isSubmitted
+            ? _value.isSubmitted
+            : isSubmitted // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        progressResponse: freezed == progressResponse
+            ? _value.progressResponse
+            : progressResponse // ignore: cast_nullable_to_non_nullable
+                  as ProgressResponseModel?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of LogWeightState
@@ -1136,8 +1294,9 @@ class _$LogWeightStateCopyWithImpl<$Res, $Val extends LogWeightState>
       return null;
     }
 
-    return $ProgressResponseModelCopyWith<$Res>(_value.progressResponse!,
-        (value) {
+    return $ProgressResponseModelCopyWith<$Res>(_value.progressResponse!, (
+      value,
+    ) {
       return _then(_value.copyWith(progressResponse: value) as $Val);
     });
   }
@@ -1146,21 +1305,23 @@ class _$LogWeightStateCopyWithImpl<$Res, $Val extends LogWeightState>
 /// @nodoc
 abstract class _$$LogWeightStateImplCopyWith<$Res>
     implements $LogWeightStateCopyWith<$Res> {
-  factory _$$LogWeightStateImplCopyWith(_$LogWeightStateImpl value,
-          $Res Function(_$LogWeightStateImpl) then) =
-      __$$LogWeightStateImplCopyWithImpl<$Res>;
+  factory _$$LogWeightStateImplCopyWith(
+    _$LogWeightStateImpl value,
+    $Res Function(_$LogWeightStateImpl) then,
+  ) = __$$LogWeightStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {List<int> weights,
-      List<WrokoutSetState> states,
-      List<List<WrokoutSetState>> circuitStates,
-      List<Map<String, dynamic>> sets,
-      bool isButtonActive,
-      bool isSubmitted,
-      RequestState requestState,
-      String? errorMsg,
-      ProgressResponseModel? progressResponse});
+  $Res call({
+    List<int> weights,
+    List<WrokoutSetState> states,
+    List<List<WrokoutSetState>> circuitStates,
+    List<Map<String, dynamic>> sets,
+    bool isButtonActive,
+    bool isSubmitted,
+    RequestState requestState,
+    String? errorMsg,
+    ProgressResponseModel? progressResponse,
+  });
 
   @override
   $ProgressResponseModelCopyWith<$Res>? get progressResponse;
@@ -1171,8 +1332,9 @@ class __$$LogWeightStateImplCopyWithImpl<$Res>
     extends _$LogWeightStateCopyWithImpl<$Res, _$LogWeightStateImpl>
     implements _$$LogWeightStateImplCopyWith<$Res> {
   __$$LogWeightStateImplCopyWithImpl(
-      _$LogWeightStateImpl _value, $Res Function(_$LogWeightStateImpl) _then)
-      : super(_value, _then);
+    _$LogWeightStateImpl _value,
+    $Res Function(_$LogWeightStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LogWeightState
   /// with the given fields replaced by the non-null parameter values.
@@ -1189,64 +1351,66 @@ class __$$LogWeightStateImplCopyWithImpl<$Res>
     Object? errorMsg = freezed,
     Object? progressResponse = freezed,
   }) {
-    return _then(_$LogWeightStateImpl(
-      weights: null == weights
-          ? _value._weights
-          : weights // ignore: cast_nullable_to_non_nullable
-              as List<int>,
-      states: null == states
-          ? _value._states
-          : states // ignore: cast_nullable_to_non_nullable
-              as List<WrokoutSetState>,
-      circuitStates: null == circuitStates
-          ? _value._circuitStates
-          : circuitStates // ignore: cast_nullable_to_non_nullable
-              as List<List<WrokoutSetState>>,
-      sets: null == sets
-          ? _value._sets
-          : sets // ignore: cast_nullable_to_non_nullable
-              as List<Map<String, dynamic>>,
-      isButtonActive: null == isButtonActive
-          ? _value.isButtonActive
-          : isButtonActive // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isSubmitted: null == isSubmitted
-          ? _value.isSubmitted
-          : isSubmitted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      progressResponse: freezed == progressResponse
-          ? _value.progressResponse
-          : progressResponse // ignore: cast_nullable_to_non_nullable
-              as ProgressResponseModel?,
-    ));
+    return _then(
+      _$LogWeightStateImpl(
+        weights: null == weights
+            ? _value._weights
+            : weights // ignore: cast_nullable_to_non_nullable
+                  as List<int>,
+        states: null == states
+            ? _value._states
+            : states // ignore: cast_nullable_to_non_nullable
+                  as List<WrokoutSetState>,
+        circuitStates: null == circuitStates
+            ? _value._circuitStates
+            : circuitStates // ignore: cast_nullable_to_non_nullable
+                  as List<List<WrokoutSetState>>,
+        sets: null == sets
+            ? _value._sets
+            : sets // ignore: cast_nullable_to_non_nullable
+                  as List<Map<String, dynamic>>,
+        isButtonActive: null == isButtonActive
+            ? _value.isButtonActive
+            : isButtonActive // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isSubmitted: null == isSubmitted
+            ? _value.isSubmitted
+            : isSubmitted // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        progressResponse: freezed == progressResponse
+            ? _value.progressResponse
+            : progressResponse // ignore: cast_nullable_to_non_nullable
+                  as ProgressResponseModel?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$LogWeightStateImpl implements _LogWeightState {
-  const _$LogWeightStateImpl(
-      {final List<int> weights = const [],
-      final List<WrokoutSetState> states = const [],
-      final List<List<WrokoutSetState>> circuitStates = const [],
-      final List<Map<String, dynamic>> sets = const [],
-      this.isButtonActive = false,
-      this.isSubmitted = false,
-      this.requestState = RequestState.init,
-      this.errorMsg,
-      this.progressResponse})
-      : _weights = weights,
-        _states = states,
-        _circuitStates = circuitStates,
-        _sets = sets;
+  const _$LogWeightStateImpl({
+    List<int> weights = const [],
+    List<WrokoutSetState> states = const [],
+    List<List<WrokoutSetState>> circuitStates = const [],
+    List<Map<String, dynamic>> sets = const [],
+    this.isButtonActive = false,
+    this.isSubmitted = false,
+    this.requestState = RequestState.init,
+    this.errorMsg,
+    this.progressResponse,
+  }) : _weights = weights,
+       _states = states,
+       _circuitStates = circuitStates,
+       _sets = sets;
 
   final List<int> _weights;
   @override
@@ -1310,8 +1474,10 @@ class _$LogWeightStateImpl implements _LogWeightState {
             other is _$LogWeightStateImpl &&
             const DeepCollectionEquality().equals(other._weights, _weights) &&
             const DeepCollectionEquality().equals(other._states, _states) &&
-            const DeepCollectionEquality()
-                .equals(other._circuitStates, _circuitStates) &&
+            const DeepCollectionEquality().equals(
+              other._circuitStates,
+              _circuitStates,
+            ) &&
             const DeepCollectionEquality().equals(other._sets, _sets) &&
             (identical(other.isButtonActive, isButtonActive) ||
                 other.isButtonActive == isButtonActive) &&
@@ -1327,16 +1493,17 @@ class _$LogWeightStateImpl implements _LogWeightState {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_weights),
-      const DeepCollectionEquality().hash(_states),
-      const DeepCollectionEquality().hash(_circuitStates),
-      const DeepCollectionEquality().hash(_sets),
-      isButtonActive,
-      isSubmitted,
-      requestState,
-      errorMsg,
-      progressResponse);
+    runtimeType,
+    const DeepCollectionEquality().hash(_weights),
+    const DeepCollectionEquality().hash(_states),
+    const DeepCollectionEquality().hash(_circuitStates),
+    const DeepCollectionEquality().hash(_sets),
+    isButtonActive,
+    isSubmitted,
+    requestState,
+    errorMsg,
+    progressResponse,
+  );
 
   /// Create a copy of LogWeightState
   /// with the given fields replaced by the non-null parameter values.
@@ -1345,20 +1512,23 @@ class _$LogWeightStateImpl implements _LogWeightState {
   @pragma('vm:prefer-inline')
   _$$LogWeightStateImplCopyWith<_$LogWeightStateImpl> get copyWith =>
       __$$LogWeightStateImplCopyWithImpl<_$LogWeightStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _LogWeightState implements LogWeightState {
-  const factory _LogWeightState(
-      {final List<int> weights,
-      final List<WrokoutSetState> states,
-      final List<List<WrokoutSetState>> circuitStates,
-      final List<Map<String, dynamic>> sets,
-      final bool isButtonActive,
-      final bool isSubmitted,
-      final RequestState requestState,
-      final String? errorMsg,
-      final ProgressResponseModel? progressResponse}) = _$LogWeightStateImpl;
+  const factory _LogWeightState({
+    List<int> weights,
+    List<WrokoutSetState> states,
+    List<List<WrokoutSetState>> circuitStates,
+    List<Map<String, dynamic>> sets,
+    bool isButtonActive,
+    bool isSubmitted,
+    RequestState requestState,
+    String? errorMsg,
+    ProgressResponseModel? progressResponse,
+  }) = _$LogWeightStateImpl;
 
   @override
   List<int> get weights;

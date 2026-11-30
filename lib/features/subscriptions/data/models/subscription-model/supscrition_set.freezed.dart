@@ -12,7 +12,8 @@ part of 'supscrition_set.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 SubscriptionSet _$SubscriptionSetFromJson(Map<String, dynamic> json) {
   return _SubscriptionSet.fromJson(json);
@@ -39,11 +40,16 @@ mixin _$SubscriptionSet {
 /// @nodoc
 abstract class $SubscriptionSetCopyWith<$Res> {
   factory $SubscriptionSetCopyWith(
-          SubscriptionSet value, $Res Function(SubscriptionSet) then) =
-      _$SubscriptionSetCopyWithImpl<$Res, SubscriptionSet>;
+    SubscriptionSet value,
+    $Res Function(SubscriptionSet) then,
+  ) = _$SubscriptionSetCopyWithImpl<$Res, SubscriptionSet>;
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String id, int setNumber, int weight, int reps});
+  $Res call({
+    @JsonKey(name: "_id") String id,
+    int setNumber,
+    int weight,
+    int reps,
+  });
 }
 
 /// @nodoc
@@ -66,37 +72,44 @@ class _$SubscriptionSetCopyWithImpl<$Res, $Val extends SubscriptionSet>
     Object? weight = null,
     Object? reps = null,
   }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      setNumber: null == setNumber
-          ? _value.setNumber
-          : setNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      weight: null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-      reps: null == reps
-          ? _value.reps
-          : reps // ignore: cast_nullable_to_non_nullable
-              as int,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        setNumber: null == setNumber
+            ? _value.setNumber
+            : setNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        weight: null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+        reps: null == reps
+            ? _value.reps
+            : reps // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$SubscriptionSetImplCopyWith<$Res>
     implements $SubscriptionSetCopyWith<$Res> {
-  factory _$$SubscriptionSetImplCopyWith(_$SubscriptionSetImpl value,
-          $Res Function(_$SubscriptionSetImpl) then) =
-      __$$SubscriptionSetImplCopyWithImpl<$Res>;
+  factory _$$SubscriptionSetImplCopyWith(
+    _$SubscriptionSetImpl value,
+    $Res Function(_$SubscriptionSetImpl) then,
+  ) = __$$SubscriptionSetImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String id, int setNumber, int weight, int reps});
+  $Res call({
+    @JsonKey(name: "_id") String id,
+    int setNumber,
+    int weight,
+    int reps,
+  });
 }
 
 /// @nodoc
@@ -104,8 +117,9 @@ class __$$SubscriptionSetImplCopyWithImpl<$Res>
     extends _$SubscriptionSetCopyWithImpl<$Res, _$SubscriptionSetImpl>
     implements _$$SubscriptionSetImplCopyWith<$Res> {
   __$$SubscriptionSetImplCopyWithImpl(
-      _$SubscriptionSetImpl _value, $Res Function(_$SubscriptionSetImpl) _then)
-      : super(_value, _then);
+    _$SubscriptionSetImpl _value,
+    $Res Function(_$SubscriptionSetImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SubscriptionSet
   /// with the given fields replaced by the non-null parameter values.
@@ -117,36 +131,38 @@ class __$$SubscriptionSetImplCopyWithImpl<$Res>
     Object? weight = null,
     Object? reps = null,
   }) {
-    return _then(_$SubscriptionSetImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      setNumber: null == setNumber
-          ? _value.setNumber
-          : setNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      weight: null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-      reps: null == reps
-          ? _value.reps
-          : reps // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+    return _then(
+      _$SubscriptionSetImpl(
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        setNumber: null == setNumber
+            ? _value.setNumber
+            : setNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        weight: null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+        reps: null == reps
+            ? _value.reps
+            : reps // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$SubscriptionSetImpl extends _SubscriptionSet {
-  const _$SubscriptionSetImpl(
-      {@JsonKey(name: "_id") required this.id,
-      this.setNumber = 0,
-      this.weight = 0,
-      this.reps = 0})
-      : super._();
+  const _$SubscriptionSetImpl({
+    @JsonKey(name: "_id") required this.id,
+    this.setNumber = 0,
+    this.weight = 0,
+    this.reps = 0,
+  }) : super._();
 
   factory _$SubscriptionSetImpl.fromJson(Map<String, dynamic> json) =>
       _$$SubscriptionSetImplFromJson(json);
@@ -192,22 +208,23 @@ class _$SubscriptionSetImpl extends _SubscriptionSet {
   @pragma('vm:prefer-inline')
   _$$SubscriptionSetImplCopyWith<_$SubscriptionSetImpl> get copyWith =>
       __$$SubscriptionSetImplCopyWithImpl<_$SubscriptionSetImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$SubscriptionSetImplToJson(
-      this,
-    );
+    return _$$SubscriptionSetImplToJson(this);
   }
 }
 
 abstract class _SubscriptionSet extends SubscriptionSet {
-  const factory _SubscriptionSet(
-      {@JsonKey(name: "_id") required final String id,
-      final int setNumber,
-      final int weight,
-      final int reps}) = _$SubscriptionSetImpl;
+  const factory _SubscriptionSet({
+    @JsonKey(name: "_id") required String id,
+    int setNumber,
+    int weight,
+    int reps,
+  }) = _$SubscriptionSetImpl;
   const _SubscriptionSet._() : super._();
 
   factory _SubscriptionSet.fromJson(Map<String, dynamic> json) =

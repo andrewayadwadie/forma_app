@@ -12,7 +12,8 @@ part of 'tdee_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$TdeeModel {
@@ -56,24 +57,26 @@ class _$TdeeModelCopyWithImpl<$Res, $Val extends TdeeModel>
     Object? protein = freezed,
     Object? fat = freezed,
   }) {
-    return _then(_value.copyWith(
-      calories: freezed == calories
-          ? _value.calories
-          : calories // ignore: cast_nullable_to_non_nullable
-              as int?,
-      carbs: freezed == carbs
-          ? _value.carbs
-          : carbs // ignore: cast_nullable_to_non_nullable
-              as int?,
-      protein: freezed == protein
-          ? _value.protein
-          : protein // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fat: freezed == fat
-          ? _value.fat
-          : fat // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        calories: freezed == calories
+            ? _value.calories
+            : calories // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        carbs: freezed == carbs
+            ? _value.carbs
+            : carbs // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        protein: freezed == protein
+            ? _value.protein
+            : protein // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        fat: freezed == fat
+            ? _value.fat
+            : fat // ignore: cast_nullable_to_non_nullable
+                  as int?,
+      ) as $Val,
+    );
   }
 }
 
@@ -81,8 +84,9 @@ class _$TdeeModelCopyWithImpl<$Res, $Val extends TdeeModel>
 abstract class _$$TdeeModelImplCopyWith<$Res>
     implements $TdeeModelCopyWith<$Res> {
   factory _$$TdeeModelImplCopyWith(
-          _$TdeeModelImpl value, $Res Function(_$TdeeModelImpl) then) =
-      __$$TdeeModelImplCopyWithImpl<$Res>;
+    _$TdeeModelImpl value,
+    $Res Function(_$TdeeModelImpl) then,
+  ) = __$$TdeeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int? calories, int? carbs, int? protein, int? fat});
@@ -93,8 +97,9 @@ class __$$TdeeModelImplCopyWithImpl<$Res>
     extends _$TdeeModelCopyWithImpl<$Res, _$TdeeModelImpl>
     implements _$$TdeeModelImplCopyWith<$Res> {
   __$$TdeeModelImplCopyWithImpl(
-      _$TdeeModelImpl _value, $Res Function(_$TdeeModelImpl) _then)
-      : super(_value, _then);
+    _$TdeeModelImpl _value,
+    $Res Function(_$TdeeModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of TdeeModel
   /// with the given fields replaced by the non-null parameter values.
@@ -106,24 +111,26 @@ class __$$TdeeModelImplCopyWithImpl<$Res>
     Object? protein = freezed,
     Object? fat = freezed,
   }) {
-    return _then(_$TdeeModelImpl(
-      calories: freezed == calories
-          ? _value.calories
-          : calories // ignore: cast_nullable_to_non_nullable
-              as int?,
-      carbs: freezed == carbs
-          ? _value.carbs
-          : carbs // ignore: cast_nullable_to_non_nullable
-              as int?,
-      protein: freezed == protein
-          ? _value.protein
-          : protein // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fat: freezed == fat
-          ? _value.fat
-          : fat // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ));
+    return _then(
+      _$TdeeModelImpl(
+        calories: freezed == calories
+            ? _value.calories
+            : calories // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        carbs: freezed == carbs
+            ? _value.carbs
+            : carbs // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        protein: freezed == protein
+            ? _value.protein
+            : protein // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        fat: freezed == fat
+            ? _value.fat
+            : fat // ignore: cast_nullable_to_non_nullable
+                  as int?,
+      ),
+    );
   }
 }
 
@@ -131,7 +138,7 @@ class __$$TdeeModelImplCopyWithImpl<$Res>
 
 class _$TdeeModelImpl extends _TdeeModel {
   const _$TdeeModelImpl({this.calories, this.carbs, this.protein, this.fat})
-      : super._();
+    : super._();
 
   @override
   final int? calories;
@@ -172,11 +179,12 @@ class _$TdeeModelImpl extends _TdeeModel {
 }
 
 abstract class _TdeeModel extends TdeeModel {
-  const factory _TdeeModel(
-      {final int? calories,
-      final int? carbs,
-      final int? protein,
-      final int? fat}) = _$TdeeModelImpl;
+  const factory _TdeeModel({
+    int? calories,
+    int? carbs,
+    int? protein,
+    int? fat,
+  }) = _$TdeeModelImpl;
   const _TdeeModel._() : super._();
 
   @override

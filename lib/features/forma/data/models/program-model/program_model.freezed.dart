@@ -12,7 +12,8 @@ part of 'program_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 ProgramModel _$ProgramModelFromJson(Map<String, dynamic> json) {
   return _ProgramModel.fromJson(json);
@@ -61,24 +62,26 @@ mixin _$ProgramModel {
 /// @nodoc
 abstract class $ProgramModelCopyWith<$Res> {
   factory $ProgramModelCopyWith(
-          ProgramModel value, $Res Function(ProgramModel) then) =
-      _$ProgramModelCopyWithImpl<$Res, ProgramModel>;
+    ProgramModel value,
+    $Res Function(ProgramModel) then,
+  ) = _$ProgramModelCopyWithImpl<$Res, ProgramModel>;
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? image,
-      @HiveField(2) String? gymVideo,
-      @HiveField(3) String? homeVideo,
-      @HiveField(4) String? description,
-      @HiveField(5) String? activeParts,
-      @HiveField(6) String? faqs,
-      String? duration,
-      int? daysPerWeek,
-      @HiveField(7) double? price,
-      @HiveField(8) String? name,
-      @HiveField(9) int? numberOfWeeks,
-      @HiveField(10) List<TargetedMuscleModel> targetedMuscles,
-      WorkoutModel? workout});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? image,
+    @HiveField(2) String? gymVideo,
+    @HiveField(3) String? homeVideo,
+    @HiveField(4) String? description,
+    @HiveField(5) String? activeParts,
+    @HiveField(6) String? faqs,
+    String? duration,
+    int? daysPerWeek,
+    @HiveField(7) double? price,
+    @HiveField(8) String? name,
+    @HiveField(9) int? numberOfWeeks,
+    @HiveField(10) List<TargetedMuscleModel> targetedMuscles,
+    WorkoutModel? workout,
+  });
 
   $WorkoutModelCopyWith<$Res>? get workout;
 }
@@ -113,64 +116,66 @@ class _$ProgramModelCopyWithImpl<$Res, $Val extends ProgramModel>
     Object? targetedMuscles = null,
     Object? workout = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      gymVideo: freezed == gymVideo
-          ? _value.gymVideo
-          : gymVideo // ignore: cast_nullable_to_non_nullable
-              as String?,
-      homeVideo: freezed == homeVideo
-          ? _value.homeVideo
-          : homeVideo // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      activeParts: freezed == activeParts
-          ? _value.activeParts
-          : activeParts // ignore: cast_nullable_to_non_nullable
-              as String?,
-      faqs: freezed == faqs
-          ? _value.faqs
-          : faqs // ignore: cast_nullable_to_non_nullable
-              as String?,
-      duration: freezed == duration
-          ? _value.duration
-          : duration // ignore: cast_nullable_to_non_nullable
-              as String?,
-      daysPerWeek: freezed == daysPerWeek
-          ? _value.daysPerWeek
-          : daysPerWeek // ignore: cast_nullable_to_non_nullable
-              as int?,
-      price: freezed == price
-          ? _value.price
-          : price // ignore: cast_nullable_to_non_nullable
-              as double?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      numberOfWeeks: freezed == numberOfWeeks
-          ? _value.numberOfWeeks
-          : numberOfWeeks // ignore: cast_nullable_to_non_nullable
-              as int?,
-      targetedMuscles: null == targetedMuscles
-          ? _value.targetedMuscles
-          : targetedMuscles // ignore: cast_nullable_to_non_nullable
-              as List<TargetedMuscleModel>,
-      workout: freezed == workout
-          ? _value.workout
-          : workout // ignore: cast_nullable_to_non_nullable
-              as WorkoutModel?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        gymVideo: freezed == gymVideo
+            ? _value.gymVideo
+            : gymVideo // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        homeVideo: freezed == homeVideo
+            ? _value.homeVideo
+            : homeVideo // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        description: freezed == description
+            ? _value.description
+            : description // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        activeParts: freezed == activeParts
+            ? _value.activeParts
+            : activeParts // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        faqs: freezed == faqs
+            ? _value.faqs
+            : faqs // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        duration: freezed == duration
+            ? _value.duration
+            : duration // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        daysPerWeek: freezed == daysPerWeek
+            ? _value.daysPerWeek
+            : daysPerWeek // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        price: freezed == price
+            ? _value.price
+            : price // ignore: cast_nullable_to_non_nullable
+                  as double?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        numberOfWeeks: freezed == numberOfWeeks
+            ? _value.numberOfWeeks
+            : numberOfWeeks // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        targetedMuscles: null == targetedMuscles
+            ? _value.targetedMuscles
+            : targetedMuscles // ignore: cast_nullable_to_non_nullable
+                  as List<TargetedMuscleModel>,
+        workout: freezed == workout
+            ? _value.workout
+            : workout // ignore: cast_nullable_to_non_nullable
+                  as WorkoutModel?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of ProgramModel
@@ -192,25 +197,27 @@ class _$ProgramModelCopyWithImpl<$Res, $Val extends ProgramModel>
 abstract class _$$ProgramModelImplCopyWith<$Res>
     implements $ProgramModelCopyWith<$Res> {
   factory _$$ProgramModelImplCopyWith(
-          _$ProgramModelImpl value, $Res Function(_$ProgramModelImpl) then) =
-      __$$ProgramModelImplCopyWithImpl<$Res>;
+    _$ProgramModelImpl value,
+    $Res Function(_$ProgramModelImpl) then,
+  ) = __$$ProgramModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? image,
-      @HiveField(2) String? gymVideo,
-      @HiveField(3) String? homeVideo,
-      @HiveField(4) String? description,
-      @HiveField(5) String? activeParts,
-      @HiveField(6) String? faqs,
-      String? duration,
-      int? daysPerWeek,
-      @HiveField(7) double? price,
-      @HiveField(8) String? name,
-      @HiveField(9) int? numberOfWeeks,
-      @HiveField(10) List<TargetedMuscleModel> targetedMuscles,
-      WorkoutModel? workout});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? image,
+    @HiveField(2) String? gymVideo,
+    @HiveField(3) String? homeVideo,
+    @HiveField(4) String? description,
+    @HiveField(5) String? activeParts,
+    @HiveField(6) String? faqs,
+    String? duration,
+    int? daysPerWeek,
+    @HiveField(7) double? price,
+    @HiveField(8) String? name,
+    @HiveField(9) int? numberOfWeeks,
+    @HiveField(10) List<TargetedMuscleModel> targetedMuscles,
+    WorkoutModel? workout,
+  });
 
   @override
   $WorkoutModelCopyWith<$Res>? get workout;
@@ -221,8 +228,9 @@ class __$$ProgramModelImplCopyWithImpl<$Res>
     extends _$ProgramModelCopyWithImpl<$Res, _$ProgramModelImpl>
     implements _$$ProgramModelImplCopyWith<$Res> {
   __$$ProgramModelImplCopyWithImpl(
-      _$ProgramModelImpl _value, $Res Function(_$ProgramModelImpl) _then)
-      : super(_value, _then);
+    _$ProgramModelImpl _value,
+    $Res Function(_$ProgramModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProgramModel
   /// with the given fields replaced by the non-null parameter values.
@@ -244,87 +252,89 @@ class __$$ProgramModelImplCopyWithImpl<$Res>
     Object? targetedMuscles = null,
     Object? workout = freezed,
   }) {
-    return _then(_$ProgramModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      gymVideo: freezed == gymVideo
-          ? _value.gymVideo
-          : gymVideo // ignore: cast_nullable_to_non_nullable
-              as String?,
-      homeVideo: freezed == homeVideo
-          ? _value.homeVideo
-          : homeVideo // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      activeParts: freezed == activeParts
-          ? _value.activeParts
-          : activeParts // ignore: cast_nullable_to_non_nullable
-              as String?,
-      faqs: freezed == faqs
-          ? _value.faqs
-          : faqs // ignore: cast_nullable_to_non_nullable
-              as String?,
-      duration: freezed == duration
-          ? _value.duration
-          : duration // ignore: cast_nullable_to_non_nullable
-              as String?,
-      daysPerWeek: freezed == daysPerWeek
-          ? _value.daysPerWeek
-          : daysPerWeek // ignore: cast_nullable_to_non_nullable
-              as int?,
-      price: freezed == price
-          ? _value.price
-          : price // ignore: cast_nullable_to_non_nullable
-              as double?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      numberOfWeeks: freezed == numberOfWeeks
-          ? _value.numberOfWeeks
-          : numberOfWeeks // ignore: cast_nullable_to_non_nullable
-              as int?,
-      targetedMuscles: null == targetedMuscles
-          ? _value._targetedMuscles
-          : targetedMuscles // ignore: cast_nullable_to_non_nullable
-              as List<TargetedMuscleModel>,
-      workout: freezed == workout
-          ? _value.workout
-          : workout // ignore: cast_nullable_to_non_nullable
-              as WorkoutModel?,
-    ));
+    return _then(
+      _$ProgramModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        gymVideo: freezed == gymVideo
+            ? _value.gymVideo
+            : gymVideo // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        homeVideo: freezed == homeVideo
+            ? _value.homeVideo
+            : homeVideo // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        description: freezed == description
+            ? _value.description
+            : description // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        activeParts: freezed == activeParts
+            ? _value.activeParts
+            : activeParts // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        faqs: freezed == faqs
+            ? _value.faqs
+            : faqs // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        duration: freezed == duration
+            ? _value.duration
+            : duration // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        daysPerWeek: freezed == daysPerWeek
+            ? _value.daysPerWeek
+            : daysPerWeek // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        price: freezed == price
+            ? _value.price
+            : price // ignore: cast_nullable_to_non_nullable
+                  as double?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        numberOfWeeks: freezed == numberOfWeeks
+            ? _value.numberOfWeeks
+            : numberOfWeeks // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        targetedMuscles: null == targetedMuscles
+            ? _value._targetedMuscles
+            : targetedMuscles // ignore: cast_nullable_to_non_nullable
+                  as List<TargetedMuscleModel>,
+        workout: freezed == workout
+            ? _value.workout
+            : workout // ignore: cast_nullable_to_non_nullable
+                  as WorkoutModel?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$ProgramModelImpl extends _ProgramModel {
-  const _$ProgramModelImpl(
-      {@HiveField(0) @JsonKey(name: "_id") this.id,
-      @HiveField(1) this.image,
-      @HiveField(2) this.gymVideo,
-      @HiveField(3) this.homeVideo,
-      @HiveField(4) this.description,
-      @HiveField(5) this.activeParts,
-      @HiveField(6) this.faqs,
-      this.duration,
-      this.daysPerWeek,
-      @HiveField(7) this.price,
-      @HiveField(8) this.name,
-      @HiveField(9) this.numberOfWeeks,
-      @HiveField(10) final List<TargetedMuscleModel> targetedMuscles = const [],
-      this.workout})
-      : _targetedMuscles = targetedMuscles,
-        super._();
+  const _$ProgramModelImpl({
+    @HiveField(0) @JsonKey(name: "_id") this.id,
+    @HiveField(1) this.image,
+    @HiveField(2) this.gymVideo,
+    @HiveField(3) this.homeVideo,
+    @HiveField(4) this.description,
+    @HiveField(5) this.activeParts,
+    @HiveField(6) this.faqs,
+    this.duration,
+    this.daysPerWeek,
+    @HiveField(7) this.price,
+    @HiveField(8) this.name,
+    @HiveField(9) this.numberOfWeeks,
+    @HiveField(10) List<TargetedMuscleModel> targetedMuscles = const [],
+    this.workout,
+  }) : _targetedMuscles = targetedMuscles,
+       super._();
 
   factory _$ProgramModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$ProgramModelImplFromJson(json);
@@ -406,29 +416,32 @@ class _$ProgramModelImpl extends _ProgramModel {
             (identical(other.name, name) || other.name == name) &&
             (identical(other.numberOfWeeks, numberOfWeeks) ||
                 other.numberOfWeeks == numberOfWeeks) &&
-            const DeepCollectionEquality()
-                .equals(other._targetedMuscles, _targetedMuscles) &&
+            const DeepCollectionEquality().equals(
+              other._targetedMuscles,
+              _targetedMuscles,
+            ) &&
             (identical(other.workout, workout) || other.workout == workout));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      image,
-      gymVideo,
-      homeVideo,
-      description,
-      activeParts,
-      faqs,
-      duration,
-      daysPerWeek,
-      price,
-      name,
-      numberOfWeeks,
-      const DeepCollectionEquality().hash(_targetedMuscles),
-      workout);
+    runtimeType,
+    id,
+    image,
+    gymVideo,
+    homeVideo,
+    description,
+    activeParts,
+    faqs,
+    duration,
+    daysPerWeek,
+    price,
+    name,
+    numberOfWeeks,
+    const DeepCollectionEquality().hash(_targetedMuscles),
+    workout,
+  );
 
   /// Create a copy of ProgramModel
   /// with the given fields replaced by the non-null parameter values.
@@ -440,28 +453,27 @@ class _$ProgramModelImpl extends _ProgramModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ProgramModelImplToJson(
-      this,
-    );
+    return _$$ProgramModelImplToJson(this);
   }
 }
 
 abstract class _ProgramModel extends ProgramModel {
-  const factory _ProgramModel(
-      {@HiveField(0) @JsonKey(name: "_id") final String? id,
-      @HiveField(1) final String? image,
-      @HiveField(2) final String? gymVideo,
-      @HiveField(3) final String? homeVideo,
-      @HiveField(4) final String? description,
-      @HiveField(5) final String? activeParts,
-      @HiveField(6) final String? faqs,
-      final String? duration,
-      final int? daysPerWeek,
-      @HiveField(7) final double? price,
-      @HiveField(8) final String? name,
-      @HiveField(9) final int? numberOfWeeks,
-      @HiveField(10) final List<TargetedMuscleModel> targetedMuscles,
-      final WorkoutModel? workout}) = _$ProgramModelImpl;
+  const factory _ProgramModel({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? image,
+    @HiveField(2) String? gymVideo,
+    @HiveField(3) String? homeVideo,
+    @HiveField(4) String? description,
+    @HiveField(5) String? activeParts,
+    @HiveField(6) String? faqs,
+    String? duration,
+    int? daysPerWeek,
+    @HiveField(7) double? price,
+    @HiveField(8) String? name,
+    @HiveField(9) int? numberOfWeeks,
+    @HiveField(10) List<TargetedMuscleModel> targetedMuscles,
+    WorkoutModel? workout,
+  }) = _$ProgramModelImpl;
   const _ProgramModel._() : super._();
 
   factory _ProgramModel.fromJson(Map<String, dynamic> json) =

@@ -1,6 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../core/constants/app_icons.dart';
 import '../../../../core/shared_widgets/app_button/app_button.dart';
@@ -62,70 +62,68 @@ class SetCardBuilder extends StatelessWidget {
                   ),
                 ),
                 Expanded(
-                  child: Container(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      mainAxisAlignment: MainAxisAlignment.start,
-                      children: [
-                        Row(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisAlignment: MainAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          AppText(
+                            title: exercise.name!,
+                            style: AppTextStyle.poppinstitleTextColorW400F18,
+                          ),
+                          Gap(5.w),
+                          IconWidget(
+                            iconConfig: IconConfig(
+                              name: AppIcons.infoIcon,
+                            ),
+                          ),
+                        ],
+                      ),
+                      Gap(5.h),
+                      SizedBox(
+                        width: 250.w,
+                        child: AppText(
+                          title: exercise.description!,
+                          // "3 sets of 10 reps, 10 sec pause with 120 sec break",
+                          style: AppTextStyle.interBodyTextColorW400F14,
+                        )..modifyStyle(
+                            modifiedStyle: TextStyle(fontSize: 12.sp)),
+                      ),
+                      Gap(5.h),
+                      SizedBox(
+                        width: 250.w,
+                        child: Row(
                           children: [
+                            ...List.generate(exercise.sets.length, (index) {
+                              return Container(
+                                margin: EdgeInsetsDirectional.only(end: 5.w),
+                                width: 24.w,
+                                height: 24.w,
+                                decoration: BoxDecoration(
+                                    shape: BoxShape.circle,
+                                    border: Border.all(
+                                      color: AppColors.bottomNavBorderColor,
+                                    )),
+                                alignment: Alignment.center,
+                                child: AppText(
+                                  title: "${exercise.sets[index]}",
+                                  style:
+                                      AppTextStyle.interBodyTextColoW500F12,
+                                ),
+                              );
+                            }),
+                            Spacer(),
                             AppText(
-                              title: exercise.name!,
-                              style: AppTextStyle.poppinstitleTextColorW400F18,
-                            ),
-                            Gap(5.w),
-                            IconWidget(
-                              iconConfig: IconConfig(
-                                name: AppIcons.infoIcon,
-                              ),
-                            ),
+                              title:
+                                  "${exercise.restInSeconds} ${tr(LocaleKeys.sec)}",
+                              style: AppTextStyle.interBodyTextColorW400F14,
+                            )..modifyStyle(
+                                modifiedStyle: TextStyle(fontSize: 12.sp)),
                           ],
                         ),
-                        Gap(5.h),
-                        SizedBox(
-                          width: 250.w,
-                          child: AppText(
-                            title: exercise.description!,
-                            // "3 sets of 10 reps, 10 sec pause with 120 sec break",
-                            style: AppTextStyle.interBodyTextColorW400F14,
-                          )..modifyStyle(
-                              modifiedStyle: TextStyle(fontSize: 12.sp)),
-                        ),
-                        Gap(5.h),
-                        SizedBox(
-                          width: 250.w,
-                          child: Row(
-                            children: [
-                              ...List.generate(exercise.sets.length, (index) {
-                                return Container(
-                                  margin: EdgeInsetsDirectional.only(end: 5.w),
-                                  width: 24.w,
-                                  height: 24.w,
-                                  decoration: BoxDecoration(
-                                      shape: BoxShape.circle,
-                                      border: Border.all(
-                                        color: AppColors.bottomNavBorderColor,
-                                      )),
-                                  alignment: Alignment.center,
-                                  child: AppText(
-                                    title: "${exercise.sets[index]}",
-                                    style:
-                                        AppTextStyle.interBodyTextColoW500F12,
-                                  ),
-                                );
-                              }),
-                              Spacer(),
-                              AppText(
-                                title:
-                                    "${exercise.restInSeconds} ${tr(LocaleKeys.sec)}",
-                                style: AppTextStyle.interBodyTextColorW400F14,
-                              )..modifyStyle(
-                                  modifiedStyle: TextStyle(fontSize: 12.sp)),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
+                      ),
+                    ],
                   ),
                 ),
               ]),

@@ -12,7 +12,8 @@ part of 'targeted_muscles_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 TargetedMuscleModel _$TargetedMuscleModelFromJson(Map<String, dynamic> json) {
   return _TargetedMuscleModel.fromJson(json);
@@ -36,8 +37,9 @@ mixin _$TargetedMuscleModel {
 /// @nodoc
 abstract class $TargetedMuscleModelCopyWith<$Res> {
   factory $TargetedMuscleModelCopyWith(
-          TargetedMuscleModel value, $Res Function(TargetedMuscleModel) then) =
-      _$TargetedMuscleModelCopyWithImpl<$Res, TargetedMuscleModel>;
+    TargetedMuscleModel value,
+    $Res Function(TargetedMuscleModel) then,
+  ) = _$TargetedMuscleModelCopyWithImpl<$Res, TargetedMuscleModel>;
   @useResult
   $Res call({String? muscle, double? percentage});
 }
@@ -56,29 +58,29 @@ class _$TargetedMuscleModelCopyWithImpl<$Res, $Val extends TargetedMuscleModel>
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? muscle = freezed,
-    Object? percentage = freezed,
-  }) {
-    return _then(_value.copyWith(
-      muscle: freezed == muscle
-          ? _value.muscle
-          : muscle // ignore: cast_nullable_to_non_nullable
-              as String?,
-      percentage: freezed == percentage
-          ? _value.percentage
-          : percentage // ignore: cast_nullable_to_non_nullable
-              as double?,
-    ) as $Val);
+  $Res call({Object? muscle = freezed, Object? percentage = freezed}) {
+    return _then(
+      _value.copyWith(
+        muscle: freezed == muscle
+            ? _value.muscle
+            : muscle // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        percentage: freezed == percentage
+            ? _value.percentage
+            : percentage // ignore: cast_nullable_to_non_nullable
+                  as double?,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$TargetedMuscleModelImplCopyWith<$Res>
     implements $TargetedMuscleModelCopyWith<$Res> {
-  factory _$$TargetedMuscleModelImplCopyWith(_$TargetedMuscleModelImpl value,
-          $Res Function(_$TargetedMuscleModelImpl) then) =
-      __$$TargetedMuscleModelImplCopyWithImpl<$Res>;
+  factory _$$TargetedMuscleModelImplCopyWith(
+    _$TargetedMuscleModelImpl value,
+    $Res Function(_$TargetedMuscleModelImpl) then,
+  ) = __$$TargetedMuscleModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String? muscle, double? percentage});
@@ -88,28 +90,28 @@ abstract class _$$TargetedMuscleModelImplCopyWith<$Res>
 class __$$TargetedMuscleModelImplCopyWithImpl<$Res>
     extends _$TargetedMuscleModelCopyWithImpl<$Res, _$TargetedMuscleModelImpl>
     implements _$$TargetedMuscleModelImplCopyWith<$Res> {
-  __$$TargetedMuscleModelImplCopyWithImpl(_$TargetedMuscleModelImpl _value,
-      $Res Function(_$TargetedMuscleModelImpl) _then)
-      : super(_value, _then);
+  __$$TargetedMuscleModelImplCopyWithImpl(
+    _$TargetedMuscleModelImpl _value,
+    $Res Function(_$TargetedMuscleModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of TargetedMuscleModel
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? muscle = freezed,
-    Object? percentage = freezed,
-  }) {
-    return _then(_$TargetedMuscleModelImpl(
-      muscle: freezed == muscle
-          ? _value.muscle
-          : muscle // ignore: cast_nullable_to_non_nullable
-              as String?,
-      percentage: freezed == percentage
-          ? _value.percentage
-          : percentage // ignore: cast_nullable_to_non_nullable
-              as double?,
-    ));
+  $Res call({Object? muscle = freezed, Object? percentage = freezed}) {
+    return _then(
+      _$TargetedMuscleModelImpl(
+        muscle: freezed == muscle
+            ? _value.muscle
+            : muscle // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        percentage: freezed == percentage
+            ? _value.percentage
+            : percentage // ignore: cast_nullable_to_non_nullable
+                  as double?,
+      ),
+    );
   }
 }
 
@@ -152,20 +154,19 @@ class _$TargetedMuscleModelImpl extends _TargetedMuscleModel {
   @pragma('vm:prefer-inline')
   _$$TargetedMuscleModelImplCopyWith<_$TargetedMuscleModelImpl> get copyWith =>
       __$$TargetedMuscleModelImplCopyWithImpl<_$TargetedMuscleModelImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$TargetedMuscleModelImplToJson(
-      this,
-    );
+    return _$$TargetedMuscleModelImplToJson(this);
   }
 }
 
 abstract class _TargetedMuscleModel extends TargetedMuscleModel {
-  const factory _TargetedMuscleModel(
-      {final String? muscle,
-      final double? percentage}) = _$TargetedMuscleModelImpl;
+  const factory _TargetedMuscleModel({String? muscle, double? percentage}) =
+      _$TargetedMuscleModelImpl;
   const _TargetedMuscleModel._() : super._();
 
   factory _TargetedMuscleModel.fromJson(Map<String, dynamic> json) =

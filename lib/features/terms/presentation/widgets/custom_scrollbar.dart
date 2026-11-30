@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/theme/app_colors.dart';
@@ -9,7 +9,7 @@ class CustomScrollbar extends StatefulWidget {
   const CustomScrollbar({super.key, required this.controller});
 
   @override
-  _CustomScrollbarState createState() => _CustomScrollbarState();
+  State<CustomScrollbar> createState() => _CustomScrollbarState();
 }
 
 class _CustomScrollbarState extends State<CustomScrollbar> {

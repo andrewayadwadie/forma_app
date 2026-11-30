@@ -12,7 +12,8 @@ part of 'day_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 DayModel _$DayModelFromJson(Map<String, dynamic> json) {
   return _DayModel.fromJson(json);
@@ -59,18 +60,19 @@ abstract class $DayModelCopyWith<$Res> {
   factory $DayModelCopyWith(DayModel value, $Res Function(DayModel) then) =
       _$DayModelCopyWithImpl<$Res, DayModel>;
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? image,
-      @HiveField(2) String? video,
-      @HiveField(3) String? overview,
-      @HiveField(4) int? durationInMinutes,
-      @HiveField(5) int? numberOfSets,
-      @HiveField(6) List<String> targetedMuscles,
-      @HiveField(7) List<NoteModel> notes,
-      @HiveField(8) List<CircuitModel> circuits,
-      @HiveField(9) int? number,
-      @HiveField(10) String? name});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? image,
+    @HiveField(2) String? video,
+    @HiveField(3) String? overview,
+    @HiveField(4) int? durationInMinutes,
+    @HiveField(5) int? numberOfSets,
+    @HiveField(6) List<String> targetedMuscles,
+    @HiveField(7) List<NoteModel> notes,
+    @HiveField(8) List<CircuitModel> circuits,
+    @HiveField(9) int? number,
+    @HiveField(10) String? name,
+  });
 }
 
 /// @nodoc
@@ -100,52 +102,54 @@ class _$DayModelCopyWithImpl<$Res, $Val extends DayModel>
     Object? number = freezed,
     Object? name = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      video: freezed == video
-          ? _value.video
-          : video // ignore: cast_nullable_to_non_nullable
-              as String?,
-      overview: freezed == overview
-          ? _value.overview
-          : overview // ignore: cast_nullable_to_non_nullable
-              as String?,
-      durationInMinutes: freezed == durationInMinutes
-          ? _value.durationInMinutes
-          : durationInMinutes // ignore: cast_nullable_to_non_nullable
-              as int?,
-      numberOfSets: freezed == numberOfSets
-          ? _value.numberOfSets
-          : numberOfSets // ignore: cast_nullable_to_non_nullable
-              as int?,
-      targetedMuscles: null == targetedMuscles
-          ? _value.targetedMuscles
-          : targetedMuscles // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      notes: null == notes
-          ? _value.notes
-          : notes // ignore: cast_nullable_to_non_nullable
-              as List<NoteModel>,
-      circuits: null == circuits
-          ? _value.circuits
-          : circuits // ignore: cast_nullable_to_non_nullable
-              as List<CircuitModel>,
-      number: freezed == number
-          ? _value.number
-          : number // ignore: cast_nullable_to_non_nullable
-              as int?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        video: freezed == video
+            ? _value.video
+            : video // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        overview: freezed == overview
+            ? _value.overview
+            : overview // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        durationInMinutes: freezed == durationInMinutes
+            ? _value.durationInMinutes
+            : durationInMinutes // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        numberOfSets: freezed == numberOfSets
+            ? _value.numberOfSets
+            : numberOfSets // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        targetedMuscles: null == targetedMuscles
+            ? _value.targetedMuscles
+            : targetedMuscles // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+        notes: null == notes
+            ? _value.notes
+            : notes // ignore: cast_nullable_to_non_nullable
+                  as List<NoteModel>,
+        circuits: null == circuits
+            ? _value.circuits
+            : circuits // ignore: cast_nullable_to_non_nullable
+                  as List<CircuitModel>,
+        number: freezed == number
+            ? _value.number
+            : number // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -153,22 +157,24 @@ class _$DayModelCopyWithImpl<$Res, $Val extends DayModel>
 abstract class _$$DayModelImplCopyWith<$Res>
     implements $DayModelCopyWith<$Res> {
   factory _$$DayModelImplCopyWith(
-          _$DayModelImpl value, $Res Function(_$DayModelImpl) then) =
-      __$$DayModelImplCopyWithImpl<$Res>;
+    _$DayModelImpl value,
+    $Res Function(_$DayModelImpl) then,
+  ) = __$$DayModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? image,
-      @HiveField(2) String? video,
-      @HiveField(3) String? overview,
-      @HiveField(4) int? durationInMinutes,
-      @HiveField(5) int? numberOfSets,
-      @HiveField(6) List<String> targetedMuscles,
-      @HiveField(7) List<NoteModel> notes,
-      @HiveField(8) List<CircuitModel> circuits,
-      @HiveField(9) int? number,
-      @HiveField(10) String? name});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? image,
+    @HiveField(2) String? video,
+    @HiveField(3) String? overview,
+    @HiveField(4) int? durationInMinutes,
+    @HiveField(5) int? numberOfSets,
+    @HiveField(6) List<String> targetedMuscles,
+    @HiveField(7) List<NoteModel> notes,
+    @HiveField(8) List<CircuitModel> circuits,
+    @HiveField(9) int? number,
+    @HiveField(10) String? name,
+  });
 }
 
 /// @nodoc
@@ -176,8 +182,9 @@ class __$$DayModelImplCopyWithImpl<$Res>
     extends _$DayModelCopyWithImpl<$Res, _$DayModelImpl>
     implements _$$DayModelImplCopyWith<$Res> {
   __$$DayModelImplCopyWithImpl(
-      _$DayModelImpl _value, $Res Function(_$DayModelImpl) _then)
-      : super(_value, _then);
+    _$DayModelImpl _value,
+    $Res Function(_$DayModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of DayModel
   /// with the given fields replaced by the non-null parameter values.
@@ -196,74 +203,76 @@ class __$$DayModelImplCopyWithImpl<$Res>
     Object? number = freezed,
     Object? name = freezed,
   }) {
-    return _then(_$DayModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      video: freezed == video
-          ? _value.video
-          : video // ignore: cast_nullable_to_non_nullable
-              as String?,
-      overview: freezed == overview
-          ? _value.overview
-          : overview // ignore: cast_nullable_to_non_nullable
-              as String?,
-      durationInMinutes: freezed == durationInMinutes
-          ? _value.durationInMinutes
-          : durationInMinutes // ignore: cast_nullable_to_non_nullable
-              as int?,
-      numberOfSets: freezed == numberOfSets
-          ? _value.numberOfSets
-          : numberOfSets // ignore: cast_nullable_to_non_nullable
-              as int?,
-      targetedMuscles: null == targetedMuscles
-          ? _value._targetedMuscles
-          : targetedMuscles // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      notes: null == notes
-          ? _value._notes
-          : notes // ignore: cast_nullable_to_non_nullable
-              as List<NoteModel>,
-      circuits: null == circuits
-          ? _value._circuits
-          : circuits // ignore: cast_nullable_to_non_nullable
-              as List<CircuitModel>,
-      number: freezed == number
-          ? _value.number
-          : number // ignore: cast_nullable_to_non_nullable
-              as int?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$DayModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        video: freezed == video
+            ? _value.video
+            : video // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        overview: freezed == overview
+            ? _value.overview
+            : overview // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        durationInMinutes: freezed == durationInMinutes
+            ? _value.durationInMinutes
+            : durationInMinutes // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        numberOfSets: freezed == numberOfSets
+            ? _value.numberOfSets
+            : numberOfSets // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        targetedMuscles: null == targetedMuscles
+            ? _value._targetedMuscles
+            : targetedMuscles // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+        notes: null == notes
+            ? _value._notes
+            : notes // ignore: cast_nullable_to_non_nullable
+                  as List<NoteModel>,
+        circuits: null == circuits
+            ? _value._circuits
+            : circuits // ignore: cast_nullable_to_non_nullable
+                  as List<CircuitModel>,
+        number: freezed == number
+            ? _value.number
+            : number // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$DayModelImpl extends _DayModel {
-  const _$DayModelImpl(
-      {@HiveField(0) @JsonKey(name: "_id") this.id,
-      @HiveField(1) this.image,
-      @HiveField(2) this.video,
-      @HiveField(3) this.overview,
-      @HiveField(4) this.durationInMinutes,
-      @HiveField(5) this.numberOfSets,
-      @HiveField(6) final List<String> targetedMuscles = const [],
-      @HiveField(7) final List<NoteModel> notes = const [],
-      @HiveField(8) final List<CircuitModel> circuits = const [],
-      @HiveField(9) this.number,
-      @HiveField(10) this.name})
-      : _targetedMuscles = targetedMuscles,
-        _notes = notes,
-        _circuits = circuits,
-        super._();
+  const _$DayModelImpl({
+    @HiveField(0) @JsonKey(name: "_id") this.id,
+    @HiveField(1) this.image,
+    @HiveField(2) this.video,
+    @HiveField(3) this.overview,
+    @HiveField(4) this.durationInMinutes,
+    @HiveField(5) this.numberOfSets,
+    @HiveField(6) List<String> targetedMuscles = const [],
+    @HiveField(7) List<NoteModel> notes = const [],
+    @HiveField(8) List<CircuitModel> circuits = const [],
+    @HiveField(9) this.number,
+    @HiveField(10) this.name,
+  }) : _targetedMuscles = targetedMuscles,
+       _notes = notes,
+       _circuits = circuits,
+       super._();
 
   factory _$DayModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$DayModelImplFromJson(json);
@@ -343,8 +352,10 @@ class _$DayModelImpl extends _DayModel {
                 other.durationInMinutes == durationInMinutes) &&
             (identical(other.numberOfSets, numberOfSets) ||
                 other.numberOfSets == numberOfSets) &&
-            const DeepCollectionEquality()
-                .equals(other._targetedMuscles, _targetedMuscles) &&
+            const DeepCollectionEquality().equals(
+              other._targetedMuscles,
+              _targetedMuscles,
+            ) &&
             const DeepCollectionEquality().equals(other._notes, _notes) &&
             const DeepCollectionEquality().equals(other._circuits, _circuits) &&
             (identical(other.number, number) || other.number == number) &&
@@ -354,18 +365,19 @@ class _$DayModelImpl extends _DayModel {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      image,
-      video,
-      overview,
-      durationInMinutes,
-      numberOfSets,
-      const DeepCollectionEquality().hash(_targetedMuscles),
-      const DeepCollectionEquality().hash(_notes),
-      const DeepCollectionEquality().hash(_circuits),
-      number,
-      name);
+    runtimeType,
+    id,
+    image,
+    video,
+    overview,
+    durationInMinutes,
+    numberOfSets,
+    const DeepCollectionEquality().hash(_targetedMuscles),
+    const DeepCollectionEquality().hash(_notes),
+    const DeepCollectionEquality().hash(_circuits),
+    number,
+    name,
+  );
 
   /// Create a copy of DayModel
   /// with the given fields replaced by the non-null parameter values.
@@ -377,25 +389,24 @@ class _$DayModelImpl extends _DayModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$DayModelImplToJson(
-      this,
-    );
+    return _$$DayModelImplToJson(this);
   }
 }
 
 abstract class _DayModel extends DayModel {
-  const factory _DayModel(
-      {@HiveField(0) @JsonKey(name: "_id") final String? id,
-      @HiveField(1) final String? image,
-      @HiveField(2) final String? video,
-      @HiveField(3) final String? overview,
-      @HiveField(4) final int? durationInMinutes,
-      @HiveField(5) final int? numberOfSets,
-      @HiveField(6) final List<String> targetedMuscles,
-      @HiveField(7) final List<NoteModel> notes,
-      @HiveField(8) final List<CircuitModel> circuits,
-      @HiveField(9) final int? number,
-      @HiveField(10) final String? name}) = _$DayModelImpl;
+  const factory _DayModel({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? image,
+    @HiveField(2) String? video,
+    @HiveField(3) String? overview,
+    @HiveField(4) int? durationInMinutes,
+    @HiveField(5) int? numberOfSets,
+    @HiveField(6) List<String> targetedMuscles,
+    @HiveField(7) List<NoteModel> notes,
+    @HiveField(8) List<CircuitModel> circuits,
+    @HiveField(9) int? number,
+    @HiveField(10) String? name,
+  }) = _$DayModelImpl;
   const _DayModel._() : super._();
 
   factory _DayModel.fromJson(Map<String, dynamic> json) =

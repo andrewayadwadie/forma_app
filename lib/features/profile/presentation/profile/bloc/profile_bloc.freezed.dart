@@ -12,7 +12,8 @@ part of 'profile_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$ProfileEvent {
@@ -23,8 +24,7 @@ mixin _$ProfileEvent {
     required TResult Function() resetUpdateState,
     required TResult Function() updateUserProfile,
     required TResult Function() logout,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
@@ -32,8 +32,7 @@ mixin _$ProfileEvent {
     TResult? Function()? resetUpdateState,
     TResult? Function()? updateUserProfile,
     TResult? Function()? logout,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
@@ -42,8 +41,7 @@ mixin _$ProfileEvent {
     TResult Function()? updateUserProfile,
     TResult Function()? logout,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
@@ -51,8 +49,7 @@ mixin _$ProfileEvent {
     required TResult Function(_ResetUpdateState value) resetUpdateState,
     required TResult Function(_UpdateUserProfile value) updateUserProfile,
     required TResult Function(_Logout value) logout,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
@@ -60,8 +57,7 @@ mixin _$ProfileEvent {
     TResult? Function(_ResetUpdateState value)? resetUpdateState,
     TResult? Function(_UpdateUserProfile value)? updateUserProfile,
     TResult? Function(_Logout value)? logout,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
@@ -70,15 +66,15 @@ mixin _$ProfileEvent {
     TResult Function(_UpdateUserProfile value)? updateUserProfile,
     TResult Function(_Logout value)? logout,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $ProfileEventCopyWith<$Res> {
   factory $ProfileEventCopyWith(
-          ProfileEvent value, $Res Function(ProfileEvent) then) =
-      _$ProfileEventCopyWithImpl<$Res, ProfileEvent>;
+    ProfileEvent value,
+    $Res Function(ProfileEvent) then,
+  ) = _$ProfileEventCopyWithImpl<$Res, ProfileEvent>;
 }
 
 /// @nodoc
@@ -98,8 +94,9 @@ class _$ProfileEventCopyWithImpl<$Res, $Val extends ProfileEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -107,8 +104,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$ProfileEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProfileEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -221,8 +219,9 @@ abstract class _Started implements ProfileEvent {
 /// @nodoc
 abstract class _$$UpdateFieldImplCopyWith<$Res> {
   factory _$$UpdateFieldImplCopyWith(
-          _$UpdateFieldImpl value, $Res Function(_$UpdateFieldImpl) then) =
-      __$$UpdateFieldImplCopyWithImpl<$Res>;
+    _$UpdateFieldImpl value,
+    $Res Function(_$UpdateFieldImpl) then,
+  ) = __$$UpdateFieldImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ProfileFields field, dynamic value});
 }
@@ -232,24 +231,24 @@ class __$$UpdateFieldImplCopyWithImpl<$Res>
     extends _$ProfileEventCopyWithImpl<$Res, _$UpdateFieldImpl>
     implements _$$UpdateFieldImplCopyWith<$Res> {
   __$$UpdateFieldImplCopyWithImpl(
-      _$UpdateFieldImpl _value, $Res Function(_$UpdateFieldImpl) _then)
-      : super(_value, _then);
+    _$UpdateFieldImpl _value,
+    $Res Function(_$UpdateFieldImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProfileEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? field = null,
-    Object? value = freezed,
-  }) {
-    return _then(_$UpdateFieldImpl(
-      null == field
-          ? _value.field
-          : field // ignore: cast_nullable_to_non_nullable
-              as ProfileFields,
-      freezed == value ? _value.value! : value,
-    ));
+  $Res call({Object? field = null, Object? value = freezed}) {
+    return _then(
+      _$UpdateFieldImpl(
+        null == field
+            ? _value.field
+            : field // ignore: cast_nullable_to_non_nullable
+                  as ProfileFields,
+        freezed == value ? _value.value! : value,
+      ),
+    );
   }
 }
 
@@ -279,7 +278,10 @@ class _$UpdateFieldImpl implements _UpdateField {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType, field, const DeepCollectionEquality().hash(value));
+    runtimeType,
+    field,
+    const DeepCollectionEquality().hash(value),
+  );
 
   /// Create a copy of ProfileEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -371,7 +373,7 @@ class _$UpdateFieldImpl implements _UpdateField {
 }
 
 abstract class _UpdateField implements ProfileEvent {
-  const factory _UpdateField(final ProfileFields field, final dynamic value) =
+  const factory _UpdateField(ProfileFields field, dynamic value) =
       _$UpdateFieldImpl;
 
   ProfileFields get field;
@@ -386,18 +388,20 @@ abstract class _UpdateField implements ProfileEvent {
 
 /// @nodoc
 abstract class _$$ResetUpdateStateImplCopyWith<$Res> {
-  factory _$$ResetUpdateStateImplCopyWith(_$ResetUpdateStateImpl value,
-          $Res Function(_$ResetUpdateStateImpl) then) =
-      __$$ResetUpdateStateImplCopyWithImpl<$Res>;
+  factory _$$ResetUpdateStateImplCopyWith(
+    _$ResetUpdateStateImpl value,
+    $Res Function(_$ResetUpdateStateImpl) then,
+  ) = __$$ResetUpdateStateImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$ResetUpdateStateImplCopyWithImpl<$Res>
     extends _$ProfileEventCopyWithImpl<$Res, _$ResetUpdateStateImpl>
     implements _$$ResetUpdateStateImplCopyWith<$Res> {
-  __$$ResetUpdateStateImplCopyWithImpl(_$ResetUpdateStateImpl _value,
-      $Res Function(_$ResetUpdateStateImpl) _then)
-      : super(_value, _then);
+  __$$ResetUpdateStateImplCopyWithImpl(
+    _$ResetUpdateStateImpl _value,
+    $Res Function(_$ResetUpdateStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProfileEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -509,18 +513,20 @@ abstract class _ResetUpdateState implements ProfileEvent {
 
 /// @nodoc
 abstract class _$$UpdateUserProfileImplCopyWith<$Res> {
-  factory _$$UpdateUserProfileImplCopyWith(_$UpdateUserProfileImpl value,
-          $Res Function(_$UpdateUserProfileImpl) then) =
-      __$$UpdateUserProfileImplCopyWithImpl<$Res>;
+  factory _$$UpdateUserProfileImplCopyWith(
+    _$UpdateUserProfileImpl value,
+    $Res Function(_$UpdateUserProfileImpl) then,
+  ) = __$$UpdateUserProfileImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$UpdateUserProfileImplCopyWithImpl<$Res>
     extends _$ProfileEventCopyWithImpl<$Res, _$UpdateUserProfileImpl>
     implements _$$UpdateUserProfileImplCopyWith<$Res> {
-  __$$UpdateUserProfileImplCopyWithImpl(_$UpdateUserProfileImpl _value,
-      $Res Function(_$UpdateUserProfileImpl) _then)
-      : super(_value, _then);
+  __$$UpdateUserProfileImplCopyWithImpl(
+    _$UpdateUserProfileImpl _value,
+    $Res Function(_$UpdateUserProfileImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProfileEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -633,8 +639,9 @@ abstract class _UpdateUserProfile implements ProfileEvent {
 /// @nodoc
 abstract class _$$LogoutImplCopyWith<$Res> {
   factory _$$LogoutImplCopyWith(
-          _$LogoutImpl value, $Res Function(_$LogoutImpl) then) =
-      __$$LogoutImplCopyWithImpl<$Res>;
+    _$LogoutImpl value,
+    $Res Function(_$LogoutImpl) then,
+  ) = __$$LogoutImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -642,8 +649,9 @@ class __$$LogoutImplCopyWithImpl<$Res>
     extends _$ProfileEventCopyWithImpl<$Res, _$LogoutImpl>
     implements _$$LogoutImplCopyWith<$Res> {
   __$$LogoutImplCopyWithImpl(
-      _$LogoutImpl _value, $Res Function(_$LogoutImpl) _then)
-      : super(_value, _then);
+    _$LogoutImpl _value,
+    $Res Function(_$LogoutImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProfileEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -774,18 +782,20 @@ mixin _$ProfileState {
 /// @nodoc
 abstract class $ProfileStateCopyWith<$Res> {
   factory $ProfileStateCopyWith(
-          ProfileState value, $Res Function(ProfileState) then) =
-      _$ProfileStateCopyWithImpl<$Res, ProfileState>;
+    ProfileState value,
+    $Res Function(ProfileState) then,
+  ) = _$ProfileStateCopyWithImpl<$Res, ProfileState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      UserModel? user,
-      String? updatedFullName,
-      String? updatedPhone,
-      String? updatedEmail,
-      String? updatedBirthDate,
-      File? updtedImage,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    UserModel? user,
+    String? updatedFullName,
+    String? updatedPhone,
+    String? updatedEmail,
+    String? updatedBirthDate,
+    File? updtedImage,
+    String? errorMsg,
+  });
 
   $UserModelCopyWith<$Res>? get user;
 }
@@ -814,40 +824,42 @@ class _$ProfileStateCopyWithImpl<$Res, $Val extends ProfileState>
     Object? updtedImage = freezed,
     Object? errorMsg = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      user: freezed == user
-          ? _value.user
-          : user // ignore: cast_nullable_to_non_nullable
-              as UserModel?,
-      updatedFullName: freezed == updatedFullName
-          ? _value.updatedFullName
-          : updatedFullName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedPhone: freezed == updatedPhone
-          ? _value.updatedPhone
-          : updatedPhone // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedEmail: freezed == updatedEmail
-          ? _value.updatedEmail
-          : updatedEmail // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedBirthDate: freezed == updatedBirthDate
-          ? _value.updatedBirthDate
-          : updatedBirthDate // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updtedImage: freezed == updtedImage
-          ? _value.updtedImage
-          : updtedImage // ignore: cast_nullable_to_non_nullable
-              as File?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        user: freezed == user
+            ? _value.user
+            : user // ignore: cast_nullable_to_non_nullable
+                  as UserModel?,
+        updatedFullName: freezed == updatedFullName
+            ? _value.updatedFullName
+            : updatedFullName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedPhone: freezed == updatedPhone
+            ? _value.updatedPhone
+            : updatedPhone // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedEmail: freezed == updatedEmail
+            ? _value.updatedEmail
+            : updatedEmail // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedBirthDate: freezed == updatedBirthDate
+            ? _value.updatedBirthDate
+            : updatedBirthDate // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updtedImage: freezed == updtedImage
+            ? _value.updtedImage
+            : updtedImage // ignore: cast_nullable_to_non_nullable
+                  as File?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of ProfileState
@@ -869,19 +881,21 @@ class _$ProfileStateCopyWithImpl<$Res, $Val extends ProfileState>
 abstract class _$$ProfileStateImplCopyWith<$Res>
     implements $ProfileStateCopyWith<$Res> {
   factory _$$ProfileStateImplCopyWith(
-          _$ProfileStateImpl value, $Res Function(_$ProfileStateImpl) then) =
-      __$$ProfileStateImplCopyWithImpl<$Res>;
+    _$ProfileStateImpl value,
+    $Res Function(_$ProfileStateImpl) then,
+  ) = __$$ProfileStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      UserModel? user,
-      String? updatedFullName,
-      String? updatedPhone,
-      String? updatedEmail,
-      String? updatedBirthDate,
-      File? updtedImage,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    UserModel? user,
+    String? updatedFullName,
+    String? updatedPhone,
+    String? updatedEmail,
+    String? updatedBirthDate,
+    File? updtedImage,
+    String? errorMsg,
+  });
 
   @override
   $UserModelCopyWith<$Res>? get user;
@@ -892,8 +906,9 @@ class __$$ProfileStateImplCopyWithImpl<$Res>
     extends _$ProfileStateCopyWithImpl<$Res, _$ProfileStateImpl>
     implements _$$ProfileStateImplCopyWith<$Res> {
   __$$ProfileStateImplCopyWithImpl(
-      _$ProfileStateImpl _value, $Res Function(_$ProfileStateImpl) _then)
-      : super(_value, _then);
+    _$ProfileStateImpl _value,
+    $Res Function(_$ProfileStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProfileState
   /// with the given fields replaced by the non-null parameter values.
@@ -909,55 +924,58 @@ class __$$ProfileStateImplCopyWithImpl<$Res>
     Object? updtedImage = freezed,
     Object? errorMsg = freezed,
   }) {
-    return _then(_$ProfileStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      user: freezed == user
-          ? _value.user
-          : user // ignore: cast_nullable_to_non_nullable
-              as UserModel?,
-      updatedFullName: freezed == updatedFullName
-          ? _value.updatedFullName
-          : updatedFullName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedPhone: freezed == updatedPhone
-          ? _value.updatedPhone
-          : updatedPhone // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedEmail: freezed == updatedEmail
-          ? _value.updatedEmail
-          : updatedEmail // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedBirthDate: freezed == updatedBirthDate
-          ? _value.updatedBirthDate
-          : updatedBirthDate // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updtedImage: freezed == updtedImage
-          ? _value.updtedImage
-          : updtedImage // ignore: cast_nullable_to_non_nullable
-              as File?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$ProfileStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        user: freezed == user
+            ? _value.user
+            : user // ignore: cast_nullable_to_non_nullable
+                  as UserModel?,
+        updatedFullName: freezed == updatedFullName
+            ? _value.updatedFullName
+            : updatedFullName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedPhone: freezed == updatedPhone
+            ? _value.updatedPhone
+            : updatedPhone // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedEmail: freezed == updatedEmail
+            ? _value.updatedEmail
+            : updatedEmail // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedBirthDate: freezed == updatedBirthDate
+            ? _value.updatedBirthDate
+            : updatedBirthDate // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updtedImage: freezed == updtedImage
+            ? _value.updtedImage
+            : updtedImage // ignore: cast_nullable_to_non_nullable
+                  as File?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$ProfileStateImpl implements _ProfileState {
-  const _$ProfileStateImpl(
-      {this.requestState = RequestState.init,
-      this.user,
-      this.updatedFullName,
-      this.updatedPhone,
-      this.updatedEmail,
-      this.updatedBirthDate,
-      this.updtedImage,
-      this.errorMsg});
+  const _$ProfileStateImpl({
+    this.requestState = RequestState.init,
+    this.user,
+    this.updatedFullName,
+    this.updatedPhone,
+    this.updatedEmail,
+    this.updatedBirthDate,
+    this.updtedImage,
+    this.errorMsg,
+  });
 
   @override
   @JsonKey()
@@ -1006,15 +1024,16 @@ class _$ProfileStateImpl implements _ProfileState {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      requestState,
-      user,
-      updatedFullName,
-      updatedPhone,
-      updatedEmail,
-      updatedBirthDate,
-      updtedImage,
-      errorMsg);
+    runtimeType,
+    requestState,
+    user,
+    updatedFullName,
+    updatedPhone,
+    updatedEmail,
+    updatedBirthDate,
+    updtedImage,
+    errorMsg,
+  );
 
   /// Create a copy of ProfileState
   /// with the given fields replaced by the non-null parameter values.
@@ -1026,15 +1045,16 @@ class _$ProfileStateImpl implements _ProfileState {
 }
 
 abstract class _ProfileState implements ProfileState {
-  const factory _ProfileState(
-      {final RequestState requestState,
-      final UserModel? user,
-      final String? updatedFullName,
-      final String? updatedPhone,
-      final String? updatedEmail,
-      final String? updatedBirthDate,
-      final File? updtedImage,
-      final String? errorMsg}) = _$ProfileStateImpl;
+  const factory _ProfileState({
+    RequestState requestState,
+    UserModel? user,
+    String? updatedFullName,
+    String? updatedPhone,
+    String? updatedEmail,
+    String? updatedBirthDate,
+    File? updtedImage,
+    String? errorMsg,
+  }) = _$ProfileStateImpl;
 
   @override
   RequestState get requestState;

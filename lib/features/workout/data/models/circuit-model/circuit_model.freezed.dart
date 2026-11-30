@@ -12,7 +12,8 @@ part of 'circuit_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 CircuitModel _$CircuitModelFromJson(Map<String, dynamic> json) {
   return _CircuitModel.fromJson(json);
@@ -50,19 +51,19 @@ mixin _$CircuitModel {
 /// @nodoc
 abstract class $CircuitModelCopyWith<$Res> {
   factory $CircuitModelCopyWith(
-          CircuitModel value, $Res Function(CircuitModel) then) =
-      _$CircuitModelCopyWithImpl<$Res, CircuitModel>;
+    CircuitModel value,
+    $Res Function(CircuitModel) then,
+  ) = _$CircuitModelCopyWithImpl<$Res, CircuitModel>;
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? name,
-      @HiveField(2) String? label,
-      @HiveField(3) bool isNormalSet,
-      @HiveField(4) String? createdAt,
-      @HiveField(5) String? updatedAt,
-      @HiveField(6)
-      @JsonKey(name: "workouts")
-      List<ExerciseModel> exerciseList});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? name,
+    @HiveField(2) String? label,
+    @HiveField(3) bool isNormalSet,
+    @HiveField(4) String? createdAt,
+    @HiveField(5) String? updatedAt,
+    @HiveField(6) @JsonKey(name: "workouts") List<ExerciseModel> exerciseList,
+  });
 }
 
 /// @nodoc
@@ -88,36 +89,38 @@ class _$CircuitModelCopyWithImpl<$Res, $Val extends CircuitModel>
     Object? updatedAt = freezed,
     Object? exerciseList = null,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      label: freezed == label
-          ? _value.label
-          : label // ignore: cast_nullable_to_non_nullable
-              as String?,
-      isNormalSet: null == isNormalSet
-          ? _value.isNormalSet
-          : isNormalSet // ignore: cast_nullable_to_non_nullable
-              as bool,
-      createdAt: freezed == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedAt: freezed == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      exerciseList: null == exerciseList
-          ? _value.exerciseList
-          : exerciseList // ignore: cast_nullable_to_non_nullable
-              as List<ExerciseModel>,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        label: freezed == label
+            ? _value.label
+            : label // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        isNormalSet: null == isNormalSet
+            ? _value.isNormalSet
+            : isNormalSet // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        createdAt: freezed == createdAt
+            ? _value.createdAt
+            : createdAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedAt: freezed == updatedAt
+            ? _value.updatedAt
+            : updatedAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        exerciseList: null == exerciseList
+            ? _value.exerciseList
+            : exerciseList // ignore: cast_nullable_to_non_nullable
+                  as List<ExerciseModel>,
+      ) as $Val,
+    );
   }
 }
 
@@ -125,20 +128,20 @@ class _$CircuitModelCopyWithImpl<$Res, $Val extends CircuitModel>
 abstract class _$$CircuitModelImplCopyWith<$Res>
     implements $CircuitModelCopyWith<$Res> {
   factory _$$CircuitModelImplCopyWith(
-          _$CircuitModelImpl value, $Res Function(_$CircuitModelImpl) then) =
-      __$$CircuitModelImplCopyWithImpl<$Res>;
+    _$CircuitModelImpl value,
+    $Res Function(_$CircuitModelImpl) then,
+  ) = __$$CircuitModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? name,
-      @HiveField(2) String? label,
-      @HiveField(3) bool isNormalSet,
-      @HiveField(4) String? createdAt,
-      @HiveField(5) String? updatedAt,
-      @HiveField(6)
-      @JsonKey(name: "workouts")
-      List<ExerciseModel> exerciseList});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? name,
+    @HiveField(2) String? label,
+    @HiveField(3) bool isNormalSet,
+    @HiveField(4) String? createdAt,
+    @HiveField(5) String? updatedAt,
+    @HiveField(6) @JsonKey(name: "workouts") List<ExerciseModel> exerciseList,
+  });
 }
 
 /// @nodoc
@@ -146,8 +149,9 @@ class __$$CircuitModelImplCopyWithImpl<$Res>
     extends _$CircuitModelCopyWithImpl<$Res, _$CircuitModelImpl>
     implements _$$CircuitModelImplCopyWith<$Res> {
   __$$CircuitModelImplCopyWithImpl(
-      _$CircuitModelImpl _value, $Res Function(_$CircuitModelImpl) _then)
-      : super(_value, _then);
+    _$CircuitModelImpl _value,
+    $Res Function(_$CircuitModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of CircuitModel
   /// with the given fields replaced by the non-null parameter values.
@@ -162,54 +166,56 @@ class __$$CircuitModelImplCopyWithImpl<$Res>
     Object? updatedAt = freezed,
     Object? exerciseList = null,
   }) {
-    return _then(_$CircuitModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      label: freezed == label
-          ? _value.label
-          : label // ignore: cast_nullable_to_non_nullable
-              as String?,
-      isNormalSet: null == isNormalSet
-          ? _value.isNormalSet
-          : isNormalSet // ignore: cast_nullable_to_non_nullable
-              as bool,
-      createdAt: freezed == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedAt: freezed == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      exerciseList: null == exerciseList
-          ? _value._exerciseList
-          : exerciseList // ignore: cast_nullable_to_non_nullable
-              as List<ExerciseModel>,
-    ));
+    return _then(
+      _$CircuitModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        label: freezed == label
+            ? _value.label
+            : label // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        isNormalSet: null == isNormalSet
+            ? _value.isNormalSet
+            : isNormalSet // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        createdAt: freezed == createdAt
+            ? _value.createdAt
+            : createdAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedAt: freezed == updatedAt
+            ? _value.updatedAt
+            : updatedAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        exerciseList: null == exerciseList
+            ? _value._exerciseList
+            : exerciseList // ignore: cast_nullable_to_non_nullable
+                  as List<ExerciseModel>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$CircuitModelImpl extends _CircuitModel {
-  const _$CircuitModelImpl(
-      {@HiveField(0) @JsonKey(name: "_id") this.id,
-      @HiveField(1) this.name,
-      @HiveField(2) this.label,
-      @HiveField(3) this.isNormalSet = false,
-      @HiveField(4) this.createdAt = "created_at",
-      @HiveField(5) this.updatedAt = "updated_at",
-      @HiveField(6)
-      @JsonKey(name: "workouts")
-      final List<ExerciseModel> exerciseList = const []})
-      : _exerciseList = exerciseList,
-        super._();
+  const _$CircuitModelImpl({
+    @HiveField(0) @JsonKey(name: "_id") this.id,
+    @HiveField(1) this.name,
+    @HiveField(2) this.label,
+    @HiveField(3) this.isNormalSet = false,
+    @HiveField(4) this.createdAt = "created_at",
+    @HiveField(5) this.updatedAt = "updated_at",
+    @HiveField(6)
+    @JsonKey(name: "workouts")
+    List<ExerciseModel> exerciseList = const [],
+  }) : _exerciseList = exerciseList,
+       super._();
 
   factory _$CircuitModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$CircuitModelImplFromJson(json);
@@ -265,14 +271,24 @@ class _$CircuitModelImpl extends _CircuitModel {
                 other.createdAt == createdAt) &&
             (identical(other.updatedAt, updatedAt) ||
                 other.updatedAt == updatedAt) &&
-            const DeepCollectionEquality()
-                .equals(other._exerciseList, _exerciseList));
+            const DeepCollectionEquality().equals(
+              other._exerciseList,
+              _exerciseList,
+            ));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, id, name, label, isNormalSet,
-      createdAt, updatedAt, const DeepCollectionEquality().hash(_exerciseList));
+  int get hashCode => Object.hash(
+    runtimeType,
+    id,
+    name,
+    label,
+    isNormalSet,
+    createdAt,
+    updatedAt,
+    const DeepCollectionEquality().hash(_exerciseList),
+  );
 
   /// Create a copy of CircuitModel
   /// with the given fields replaced by the non-null parameter values.
@@ -284,23 +300,20 @@ class _$CircuitModelImpl extends _CircuitModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$CircuitModelImplToJson(
-      this,
-    );
+    return _$$CircuitModelImplToJson(this);
   }
 }
 
 abstract class _CircuitModel extends CircuitModel {
-  const factory _CircuitModel(
-      {@HiveField(0) @JsonKey(name: "_id") final String? id,
-      @HiveField(1) final String? name,
-      @HiveField(2) final String? label,
-      @HiveField(3) final bool isNormalSet,
-      @HiveField(4) final String? createdAt,
-      @HiveField(5) final String? updatedAt,
-      @HiveField(6)
-      @JsonKey(name: "workouts")
-      final List<ExerciseModel> exerciseList}) = _$CircuitModelImpl;
+  const factory _CircuitModel({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? name,
+    @HiveField(2) String? label,
+    @HiveField(3) bool isNormalSet,
+    @HiveField(4) String? createdAt,
+    @HiveField(5) String? updatedAt,
+    @HiveField(6) @JsonKey(name: "workouts") List<ExerciseModel> exerciseList,
+  }) = _$CircuitModelImpl;
   const _CircuitModel._() : super._();
 
   factory _CircuitModel.fromJson(Map<String, dynamic> json) =

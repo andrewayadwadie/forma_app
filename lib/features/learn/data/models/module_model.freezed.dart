@@ -12,7 +12,8 @@ part of 'module_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 ModuleModel _$ModuleModelFromJson(Map<String, dynamic> json) {
   return _ModuleModel.fromJson(json);
@@ -38,14 +39,16 @@ mixin _$ModuleModel {
 /// @nodoc
 abstract class $ModuleModelCopyWith<$Res> {
   factory $ModuleModelCopyWith(
-          ModuleModel value, $Res Function(ModuleModel) then) =
-      _$ModuleModelCopyWithImpl<$Res, ModuleModel>;
+    ModuleModel value,
+    $Res Function(ModuleModel) then,
+  ) = _$ModuleModelCopyWithImpl<$Res, ModuleModel>;
   @useResult
-  $Res call(
-      {int? id,
-      String? title,
-      List<ModuleVideoModel> videosList,
-      List<ModuleStoryModel> storiesList});
+  $Res call({
+    int? id,
+    String? title,
+    List<ModuleVideoModel> videosList,
+    List<ModuleStoryModel> storiesList,
+  });
 }
 
 /// @nodoc
@@ -68,24 +71,26 @@ class _$ModuleModelCopyWithImpl<$Res, $Val extends ModuleModel>
     Object? videosList = null,
     Object? storiesList = null,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      videosList: null == videosList
-          ? _value.videosList
-          : videosList // ignore: cast_nullable_to_non_nullable
-              as List<ModuleVideoModel>,
-      storiesList: null == storiesList
-          ? _value.storiesList
-          : storiesList // ignore: cast_nullable_to_non_nullable
-              as List<ModuleStoryModel>,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        title: freezed == title
+            ? _value.title
+            : title // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        videosList: null == videosList
+            ? _value.videosList
+            : videosList // ignore: cast_nullable_to_non_nullable
+                  as List<ModuleVideoModel>,
+        storiesList: null == storiesList
+            ? _value.storiesList
+            : storiesList // ignore: cast_nullable_to_non_nullable
+                  as List<ModuleStoryModel>,
+      ) as $Val,
+    );
   }
 }
 
@@ -93,15 +98,17 @@ class _$ModuleModelCopyWithImpl<$Res, $Val extends ModuleModel>
 abstract class _$$ModuleModelImplCopyWith<$Res>
     implements $ModuleModelCopyWith<$Res> {
   factory _$$ModuleModelImplCopyWith(
-          _$ModuleModelImpl value, $Res Function(_$ModuleModelImpl) then) =
-      __$$ModuleModelImplCopyWithImpl<$Res>;
+    _$ModuleModelImpl value,
+    $Res Function(_$ModuleModelImpl) then,
+  ) = __$$ModuleModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {int? id,
-      String? title,
-      List<ModuleVideoModel> videosList,
-      List<ModuleStoryModel> storiesList});
+  $Res call({
+    int? id,
+    String? title,
+    List<ModuleVideoModel> videosList,
+    List<ModuleStoryModel> storiesList,
+  });
 }
 
 /// @nodoc
@@ -109,8 +116,9 @@ class __$$ModuleModelImplCopyWithImpl<$Res>
     extends _$ModuleModelCopyWithImpl<$Res, _$ModuleModelImpl>
     implements _$$ModuleModelImplCopyWith<$Res> {
   __$$ModuleModelImplCopyWithImpl(
-      _$ModuleModelImpl _value, $Res Function(_$ModuleModelImpl) _then)
-      : super(_value, _then);
+    _$ModuleModelImpl _value,
+    $Res Function(_$ModuleModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ModuleModel
   /// with the given fields replaced by the non-null parameter values.
@@ -122,38 +130,40 @@ class __$$ModuleModelImplCopyWithImpl<$Res>
     Object? videosList = null,
     Object? storiesList = null,
   }) {
-    return _then(_$ModuleModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      videosList: null == videosList
-          ? _value._videosList
-          : videosList // ignore: cast_nullable_to_non_nullable
-              as List<ModuleVideoModel>,
-      storiesList: null == storiesList
-          ? _value._storiesList
-          : storiesList // ignore: cast_nullable_to_non_nullable
-              as List<ModuleStoryModel>,
-    ));
+    return _then(
+      _$ModuleModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        title: freezed == title
+            ? _value.title
+            : title // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        videosList: null == videosList
+            ? _value._videosList
+            : videosList // ignore: cast_nullable_to_non_nullable
+                  as List<ModuleVideoModel>,
+        storiesList: null == storiesList
+            ? _value._storiesList
+            : storiesList // ignore: cast_nullable_to_non_nullable
+                  as List<ModuleStoryModel>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$ModuleModelImpl extends _ModuleModel {
-  const _$ModuleModelImpl(
-      {this.id,
-      this.title,
-      final List<ModuleVideoModel> videosList = const [],
-      final List<ModuleStoryModel> storiesList = const []})
-      : _videosList = videosList,
-        _storiesList = storiesList,
-        super._();
+  const _$ModuleModelImpl({
+    this.id,
+    this.title,
+    List<ModuleVideoModel> videosList = const [],
+    List<ModuleStoryModel> storiesList = const [],
+  }) : _videosList = videosList,
+       _storiesList = storiesList,
+       super._();
 
   factory _$ModuleModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$ModuleModelImplFromJson(json);
@@ -192,20 +202,25 @@ class _$ModuleModelImpl extends _ModuleModel {
             other is _$ModuleModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
-            const DeepCollectionEquality()
-                .equals(other._videosList, _videosList) &&
-            const DeepCollectionEquality()
-                .equals(other._storiesList, _storiesList));
+            const DeepCollectionEquality().equals(
+              other._videosList,
+              _videosList,
+            ) &&
+            const DeepCollectionEquality().equals(
+              other._storiesList,
+              _storiesList,
+            ));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      title,
-      const DeepCollectionEquality().hash(_videosList),
-      const DeepCollectionEquality().hash(_storiesList));
+    runtimeType,
+    id,
+    title,
+    const DeepCollectionEquality().hash(_videosList),
+    const DeepCollectionEquality().hash(_storiesList),
+  );
 
   /// Create a copy of ModuleModel
   /// with the given fields replaced by the non-null parameter values.
@@ -217,18 +232,17 @@ class _$ModuleModelImpl extends _ModuleModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ModuleModelImplToJson(
-      this,
-    );
+    return _$$ModuleModelImplToJson(this);
   }
 }
 
 abstract class _ModuleModel extends ModuleModel {
-  const factory _ModuleModel(
-      {final int? id,
-      final String? title,
-      final List<ModuleVideoModel> videosList,
-      final List<ModuleStoryModel> storiesList}) = _$ModuleModelImpl;
+  const factory _ModuleModel({
+    int? id,
+    String? title,
+    List<ModuleVideoModel> videosList,
+    List<ModuleStoryModel> storiesList,
+  }) = _$ModuleModelImpl;
   const _ModuleModel._() : super._();
 
   factory _ModuleModel.fromJson(Map<String, dynamic> json) =
@@ -276,15 +290,17 @@ mixin _$ModuleVideoModel {
 /// @nodoc
 abstract class $ModuleVideoModelCopyWith<$Res> {
   factory $ModuleVideoModelCopyWith(
-          ModuleVideoModel value, $Res Function(ModuleVideoModel) then) =
-      _$ModuleVideoModelCopyWithImpl<$Res, ModuleVideoModel>;
+    ModuleVideoModel value,
+    $Res Function(ModuleVideoModel) then,
+  ) = _$ModuleVideoModelCopyWithImpl<$Res, ModuleVideoModel>;
   @useResult
-  $Res call(
-      {int? id,
-      String? title,
-      String? videoDuration,
-      String? image,
-      String? avatarUrl});
+  $Res call({
+    int? id,
+    String? title,
+    String? videoDuration,
+    String? image,
+    String? avatarUrl,
+  });
 }
 
 /// @nodoc
@@ -308,54 +324,59 @@ class _$ModuleVideoModelCopyWithImpl<$Res, $Val extends ModuleVideoModel>
     Object? image = freezed,
     Object? avatarUrl = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      videoDuration: freezed == videoDuration
-          ? _value.videoDuration
-          : videoDuration // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      avatarUrl: freezed == avatarUrl
-          ? _value.avatarUrl
-          : avatarUrl // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        title: freezed == title
+            ? _value.title
+            : title // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        videoDuration: freezed == videoDuration
+            ? _value.videoDuration
+            : videoDuration // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        avatarUrl: freezed == avatarUrl
+            ? _value.avatarUrl
+            : avatarUrl // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$ModuleVideoModelImplCopyWith<$Res>
     implements $ModuleVideoModelCopyWith<$Res> {
-  factory _$$ModuleVideoModelImplCopyWith(_$ModuleVideoModelImpl value,
-          $Res Function(_$ModuleVideoModelImpl) then) =
-      __$$ModuleVideoModelImplCopyWithImpl<$Res>;
+  factory _$$ModuleVideoModelImplCopyWith(
+    _$ModuleVideoModelImpl value,
+    $Res Function(_$ModuleVideoModelImpl) then,
+  ) = __$$ModuleVideoModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {int? id,
-      String? title,
-      String? videoDuration,
-      String? image,
-      String? avatarUrl});
+  $Res call({
+    int? id,
+    String? title,
+    String? videoDuration,
+    String? image,
+    String? avatarUrl,
+  });
 }
 
 /// @nodoc
 class __$$ModuleVideoModelImplCopyWithImpl<$Res>
     extends _$ModuleVideoModelCopyWithImpl<$Res, _$ModuleVideoModelImpl>
     implements _$$ModuleVideoModelImplCopyWith<$Res> {
-  __$$ModuleVideoModelImplCopyWithImpl(_$ModuleVideoModelImpl _value,
-      $Res Function(_$ModuleVideoModelImpl) _then)
-      : super(_value, _then);
+  __$$ModuleVideoModelImplCopyWithImpl(
+    _$ModuleVideoModelImpl _value,
+    $Res Function(_$ModuleVideoModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ModuleVideoModel
   /// with the given fields replaced by the non-null parameter values.
@@ -368,37 +389,43 @@ class __$$ModuleVideoModelImplCopyWithImpl<$Res>
     Object? image = freezed,
     Object? avatarUrl = freezed,
   }) {
-    return _then(_$ModuleVideoModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      videoDuration: freezed == videoDuration
-          ? _value.videoDuration
-          : videoDuration // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      avatarUrl: freezed == avatarUrl
-          ? _value.avatarUrl
-          : avatarUrl // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$ModuleVideoModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        title: freezed == title
+            ? _value.title
+            : title // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        videoDuration: freezed == videoDuration
+            ? _value.videoDuration
+            : videoDuration // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        avatarUrl: freezed == avatarUrl
+            ? _value.avatarUrl
+            : avatarUrl // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$ModuleVideoModelImpl extends _ModuleVideoModel {
-  const _$ModuleVideoModelImpl(
-      {this.id, this.title, this.videoDuration, this.image, this.avatarUrl})
-      : super._();
+  const _$ModuleVideoModelImpl({
+    this.id,
+    this.title,
+    this.videoDuration,
+    this.image,
+    this.avatarUrl,
+  }) : super._();
 
   factory _$ModuleVideoModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$ModuleVideoModelImplFromJson(json);
@@ -445,23 +472,24 @@ class _$ModuleVideoModelImpl extends _ModuleVideoModel {
   @pragma('vm:prefer-inline')
   _$$ModuleVideoModelImplCopyWith<_$ModuleVideoModelImpl> get copyWith =>
       __$$ModuleVideoModelImplCopyWithImpl<_$ModuleVideoModelImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ModuleVideoModelImplToJson(
-      this,
-    );
+    return _$$ModuleVideoModelImplToJson(this);
   }
 }
 
 abstract class _ModuleVideoModel extends ModuleVideoModel {
-  const factory _ModuleVideoModel(
-      {final int? id,
-      final String? title,
-      final String? videoDuration,
-      final String? image,
-      final String? avatarUrl}) = _$ModuleVideoModelImpl;
+  const factory _ModuleVideoModel({
+    int? id,
+    String? title,
+    String? videoDuration,
+    String? image,
+    String? avatarUrl,
+  }) = _$ModuleVideoModelImpl;
   const _ModuleVideoModel._() : super._();
 
   factory _ModuleVideoModel.fromJson(Map<String, dynamic> json) =
@@ -510,8 +538,9 @@ mixin _$ModuleStoryModel {
 /// @nodoc
 abstract class $ModuleStoryModelCopyWith<$Res> {
   factory $ModuleStoryModelCopyWith(
-          ModuleStoryModel value, $Res Function(ModuleStoryModel) then) =
-      _$ModuleStoryModelCopyWithImpl<$Res, ModuleStoryModel>;
+    ModuleStoryModel value,
+    $Res Function(ModuleStoryModel) then,
+  ) = _$ModuleStoryModelCopyWithImpl<$Res, ModuleStoryModel>;
   @useResult
   $Res call({int? id, String? text, String? thumbal, List<String> imagesUrl});
 }
@@ -536,33 +565,36 @@ class _$ModuleStoryModelCopyWithImpl<$Res, $Val extends ModuleStoryModel>
     Object? thumbal = freezed,
     Object? imagesUrl = null,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      thumbal: freezed == thumbal
-          ? _value.thumbal
-          : thumbal // ignore: cast_nullable_to_non_nullable
-              as String?,
-      imagesUrl: null == imagesUrl
-          ? _value.imagesUrl
-          : imagesUrl // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        text: freezed == text
+            ? _value.text
+            : text // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        thumbal: freezed == thumbal
+            ? _value.thumbal
+            : thumbal // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        imagesUrl: null == imagesUrl
+            ? _value.imagesUrl
+            : imagesUrl // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$ModuleStoryModelImplCopyWith<$Res>
     implements $ModuleStoryModelCopyWith<$Res> {
-  factory _$$ModuleStoryModelImplCopyWith(_$ModuleStoryModelImpl value,
-          $Res Function(_$ModuleStoryModelImpl) then) =
-      __$$ModuleStoryModelImplCopyWithImpl<$Res>;
+  factory _$$ModuleStoryModelImplCopyWith(
+    _$ModuleStoryModelImpl value,
+    $Res Function(_$ModuleStoryModelImpl) then,
+  ) = __$$ModuleStoryModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int? id, String? text, String? thumbal, List<String> imagesUrl});
@@ -572,9 +604,10 @@ abstract class _$$ModuleStoryModelImplCopyWith<$Res>
 class __$$ModuleStoryModelImplCopyWithImpl<$Res>
     extends _$ModuleStoryModelCopyWithImpl<$Res, _$ModuleStoryModelImpl>
     implements _$$ModuleStoryModelImplCopyWith<$Res> {
-  __$$ModuleStoryModelImplCopyWithImpl(_$ModuleStoryModelImpl _value,
-      $Res Function(_$ModuleStoryModelImpl) _then)
-      : super(_value, _then);
+  __$$ModuleStoryModelImplCopyWithImpl(
+    _$ModuleStoryModelImpl _value,
+    $Res Function(_$ModuleStoryModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ModuleStoryModel
   /// with the given fields replaced by the non-null parameter values.
@@ -586,37 +619,39 @@ class __$$ModuleStoryModelImplCopyWithImpl<$Res>
     Object? thumbal = freezed,
     Object? imagesUrl = null,
   }) {
-    return _then(_$ModuleStoryModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      thumbal: freezed == thumbal
-          ? _value.thumbal
-          : thumbal // ignore: cast_nullable_to_non_nullable
-              as String?,
-      imagesUrl: null == imagesUrl
-          ? _value._imagesUrl
-          : imagesUrl // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-    ));
+    return _then(
+      _$ModuleStoryModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        text: freezed == text
+            ? _value.text
+            : text // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        thumbal: freezed == thumbal
+            ? _value.thumbal
+            : thumbal // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        imagesUrl: null == imagesUrl
+            ? _value._imagesUrl
+            : imagesUrl // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$ModuleStoryModelImpl extends _ModuleStoryModel {
-  const _$ModuleStoryModelImpl(
-      {this.id,
-      this.text,
-      this.thumbal,
-      final List<String> imagesUrl = const []})
-      : _imagesUrl = imagesUrl,
-        super._();
+  const _$ModuleStoryModelImpl({
+    this.id,
+    this.text,
+    this.thumbal,
+    List<String> imagesUrl = const [],
+  }) : _imagesUrl = imagesUrl,
+       super._();
 
   factory _$ModuleStoryModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$ModuleStoryModelImplFromJson(json);
@@ -649,14 +684,21 @@ class _$ModuleStoryModelImpl extends _ModuleStoryModel {
             (identical(other.id, id) || other.id == id) &&
             (identical(other.text, text) || other.text == text) &&
             (identical(other.thumbal, thumbal) || other.thumbal == thumbal) &&
-            const DeepCollectionEquality()
-                .equals(other._imagesUrl, _imagesUrl));
+            const DeepCollectionEquality().equals(
+              other._imagesUrl,
+              _imagesUrl,
+            ));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, id, text, thumbal,
-      const DeepCollectionEquality().hash(_imagesUrl));
+  int get hashCode => Object.hash(
+    runtimeType,
+    id,
+    text,
+    thumbal,
+    const DeepCollectionEquality().hash(_imagesUrl),
+  );
 
   /// Create a copy of ModuleStoryModel
   /// with the given fields replaced by the non-null parameter values.
@@ -665,22 +707,23 @@ class _$ModuleStoryModelImpl extends _ModuleStoryModel {
   @pragma('vm:prefer-inline')
   _$$ModuleStoryModelImplCopyWith<_$ModuleStoryModelImpl> get copyWith =>
       __$$ModuleStoryModelImplCopyWithImpl<_$ModuleStoryModelImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ModuleStoryModelImplToJson(
-      this,
-    );
+    return _$$ModuleStoryModelImplToJson(this);
   }
 }
 
 abstract class _ModuleStoryModel extends ModuleStoryModel {
-  const factory _ModuleStoryModel(
-      {final int? id,
-      final String? text,
-      final String? thumbal,
-      final List<String> imagesUrl}) = _$ModuleStoryModelImpl;
+  const factory _ModuleStoryModel({
+    int? id,
+    String? text,
+    String? thumbal,
+    List<String> imagesUrl,
+  }) = _$ModuleStoryModelImpl;
   const _ModuleStoryModel._() : super._();
 
   factory _ModuleStoryModel.fromJson(Map<String, dynamic> json) =

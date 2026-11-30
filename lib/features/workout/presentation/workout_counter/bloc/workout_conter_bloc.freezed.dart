@@ -12,7 +12,8 @@ part of 'workout_conter_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$WorkoutCounterEvent {
@@ -20,47 +21,42 @@ mixin _$WorkoutCounterEvent {
   TResult when<TResult extends Object?>({
     required TResult Function() startCountdown,
     required TResult Function() tick,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? startCountdown,
     TResult? Function()? tick,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? startCountdown,
     TResult Function()? tick,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(StartCountdown value) startCountdown,
     required TResult Function(Tick value) tick,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(StartCountdown value)? startCountdown,
     TResult? Function(Tick value)? tick,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(StartCountdown value)? startCountdown,
     TResult Function(Tick value)? tick,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $WorkoutCounterEventCopyWith<$Res> {
   factory $WorkoutCounterEventCopyWith(
-          WorkoutCounterEvent value, $Res Function(WorkoutCounterEvent) then) =
-      _$WorkoutCounterEventCopyWithImpl<$Res, WorkoutCounterEvent>;
+    WorkoutCounterEvent value,
+    $Res Function(WorkoutCounterEvent) then,
+  ) = _$WorkoutCounterEventCopyWithImpl<$Res, WorkoutCounterEvent>;
 }
 
 /// @nodoc
@@ -79,9 +75,10 @@ class _$WorkoutCounterEventCopyWithImpl<$Res, $Val extends WorkoutCounterEvent>
 
 /// @nodoc
 abstract class _$$StartCountdownImplCopyWith<$Res> {
-  factory _$$StartCountdownImplCopyWith(_$StartCountdownImpl value,
-          $Res Function(_$StartCountdownImpl) then) =
-      __$$StartCountdownImplCopyWithImpl<$Res>;
+  factory _$$StartCountdownImplCopyWith(
+    _$StartCountdownImpl value,
+    $Res Function(_$StartCountdownImpl) then,
+  ) = __$$StartCountdownImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -89,8 +86,9 @@ class __$$StartCountdownImplCopyWithImpl<$Res>
     extends _$WorkoutCounterEventCopyWithImpl<$Res, _$StartCountdownImpl>
     implements _$$StartCountdownImplCopyWith<$Res> {
   __$$StartCountdownImplCopyWithImpl(
-      _$StartCountdownImpl _value, $Res Function(_$StartCountdownImpl) _then)
-      : super(_value, _then);
+    _$StartCountdownImpl _value,
+    $Res Function(_$StartCountdownImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutCounterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -185,8 +183,9 @@ abstract class StartCountdown implements WorkoutCounterEvent {
 /// @nodoc
 abstract class _$$TickImplCopyWith<$Res> {
   factory _$$TickImplCopyWith(
-          _$TickImpl value, $Res Function(_$TickImpl) then) =
-      __$$TickImplCopyWithImpl<$Res>;
+    _$TickImpl value,
+    $Res Function(_$TickImpl) then,
+  ) = __$$TickImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -194,7 +193,7 @@ class __$$TickImplCopyWithImpl<$Res>
     extends _$WorkoutCounterEventCopyWithImpl<$Res, _$TickImpl>
     implements _$$TickImplCopyWith<$Res> {
   __$$TickImplCopyWithImpl(_$TickImpl _value, $Res Function(_$TickImpl) _then)
-      : super(_value, _then);
+    : super(_value, _then);
 
   /// Create a copy of WorkoutCounterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -301,8 +300,9 @@ mixin _$WorkoutCounterState {
 /// @nodoc
 abstract class $WorkoutCounterStateCopyWith<$Res> {
   factory $WorkoutCounterStateCopyWith(
-          WorkoutCounterState value, $Res Function(WorkoutCounterState) then) =
-      _$WorkoutCounterStateCopyWithImpl<$Res, WorkoutCounterState>;
+    WorkoutCounterState value,
+    $Res Function(WorkoutCounterState) then,
+  ) = _$WorkoutCounterStateCopyWithImpl<$Res, WorkoutCounterState>;
   @useResult
   $Res call({int counter, bool isCountdownComplete});
 }
@@ -321,29 +321,29 @@ class _$WorkoutCounterStateCopyWithImpl<$Res, $Val extends WorkoutCounterState>
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? counter = null,
-    Object? isCountdownComplete = null,
-  }) {
-    return _then(_value.copyWith(
-      counter: null == counter
-          ? _value.counter
-          : counter // ignore: cast_nullable_to_non_nullable
-              as int,
-      isCountdownComplete: null == isCountdownComplete
-          ? _value.isCountdownComplete
-          : isCountdownComplete // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
+  $Res call({Object? counter = null, Object? isCountdownComplete = null}) {
+    return _then(
+      _value.copyWith(
+        counter: null == counter
+            ? _value.counter
+            : counter // ignore: cast_nullable_to_non_nullable
+                  as int,
+        isCountdownComplete: null == isCountdownComplete
+            ? _value.isCountdownComplete
+            : isCountdownComplete // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$WorkoutCounterStateImplCopyWith<$Res>
     implements $WorkoutCounterStateCopyWith<$Res> {
-  factory _$$WorkoutCounterStateImplCopyWith(_$WorkoutCounterStateImpl value,
-          $Res Function(_$WorkoutCounterStateImpl) then) =
-      __$$WorkoutCounterStateImplCopyWithImpl<$Res>;
+  factory _$$WorkoutCounterStateImplCopyWith(
+    _$WorkoutCounterStateImpl value,
+    $Res Function(_$WorkoutCounterStateImpl) then,
+  ) = __$$WorkoutCounterStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int counter, bool isCountdownComplete});
@@ -353,36 +353,38 @@ abstract class _$$WorkoutCounterStateImplCopyWith<$Res>
 class __$$WorkoutCounterStateImplCopyWithImpl<$Res>
     extends _$WorkoutCounterStateCopyWithImpl<$Res, _$WorkoutCounterStateImpl>
     implements _$$WorkoutCounterStateImplCopyWith<$Res> {
-  __$$WorkoutCounterStateImplCopyWithImpl(_$WorkoutCounterStateImpl _value,
-      $Res Function(_$WorkoutCounterStateImpl) _then)
-      : super(_value, _then);
+  __$$WorkoutCounterStateImplCopyWithImpl(
+    _$WorkoutCounterStateImpl _value,
+    $Res Function(_$WorkoutCounterStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutCounterState
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? counter = null,
-    Object? isCountdownComplete = null,
-  }) {
-    return _then(_$WorkoutCounterStateImpl(
-      counter: null == counter
-          ? _value.counter
-          : counter // ignore: cast_nullable_to_non_nullable
-              as int,
-      isCountdownComplete: null == isCountdownComplete
-          ? _value.isCountdownComplete
-          : isCountdownComplete // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+  $Res call({Object? counter = null, Object? isCountdownComplete = null}) {
+    return _then(
+      _$WorkoutCounterStateImpl(
+        counter: null == counter
+            ? _value.counter
+            : counter // ignore: cast_nullable_to_non_nullable
+                  as int,
+        isCountdownComplete: null == isCountdownComplete
+            ? _value.isCountdownComplete
+            : isCountdownComplete // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$WorkoutCounterStateImpl implements _WorkoutCounterState {
-  const _$WorkoutCounterStateImpl(
-      {this.counter = 3, this.isCountdownComplete = false});
+  const _$WorkoutCounterStateImpl({
+    this.counter = 3,
+    this.isCountdownComplete = false,
+  });
 
   @override
   @JsonKey()
@@ -416,13 +418,14 @@ class _$WorkoutCounterStateImpl implements _WorkoutCounterState {
   @pragma('vm:prefer-inline')
   _$$WorkoutCounterStateImplCopyWith<_$WorkoutCounterStateImpl> get copyWith =>
       __$$WorkoutCounterStateImplCopyWithImpl<_$WorkoutCounterStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _WorkoutCounterState implements WorkoutCounterState {
-  const factory _WorkoutCounterState(
-      {final int counter,
-      final bool isCountdownComplete}) = _$WorkoutCounterStateImpl;
+  const factory _WorkoutCounterState({int counter, bool isCountdownComplete}) =
+      _$WorkoutCounterStateImpl;
 
   @override
   int get counter;

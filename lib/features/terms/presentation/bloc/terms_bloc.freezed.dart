@@ -12,49 +12,45 @@ part of 'terms_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$TermsEvent {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $TermsEventCopyWith<$Res> {
   factory $TermsEventCopyWith(
-          TermsEvent value, $Res Function(TermsEvent) then) =
-      _$TermsEventCopyWithImpl<$Res, TermsEvent>;
+    TermsEvent value,
+    $Res Function(TermsEvent) then,
+  ) = _$TermsEventCopyWithImpl<$Res, TermsEvent>;
 }
 
 /// @nodoc
@@ -74,8 +70,9 @@ class _$TermsEventCopyWithImpl<$Res, $Val extends TermsEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -83,8 +80,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$TermsEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of TermsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -111,17 +109,13 @@ class _$StartedImpl implements _Started {
 
   @override
   @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() started,
-  }) {
+  TResult when<TResult extends Object?>({required TResult Function() started}) {
     return started();
   }
 
   @override
   @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? started,
-  }) {
+  TResult? whenOrNull<TResult extends Object?>({TResult? Function()? started}) {
     return started?.call();
   }
 
@@ -186,8 +180,9 @@ mixin _$TermsState {
 /// @nodoc
 abstract class $TermsStateCopyWith<$Res> {
   factory $TermsStateCopyWith(
-          TermsState value, $Res Function(TermsState) then) =
-      _$TermsStateCopyWithImpl<$Res, TermsState>;
+    TermsState value,
+    $Res Function(TermsState) then,
+  ) = _$TermsStateCopyWithImpl<$Res, TermsState>;
   @useResult
   $Res call({RequestState requestState, TermsModel? terms, String? errorMsg});
 
@@ -213,20 +208,22 @@ class _$TermsStateCopyWithImpl<$Res, $Val extends TermsState>
     Object? terms = freezed,
     Object? errorMsg = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      terms: freezed == terms
-          ? _value.terms
-          : terms // ignore: cast_nullable_to_non_nullable
-              as TermsModel?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        terms: freezed == terms
+            ? _value.terms
+            : terms // ignore: cast_nullable_to_non_nullable
+                  as TermsModel?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of TermsState
@@ -248,8 +245,9 @@ class _$TermsStateCopyWithImpl<$Res, $Val extends TermsState>
 abstract class _$$TermsStateImplCopyWith<$Res>
     implements $TermsStateCopyWith<$Res> {
   factory _$$TermsStateImplCopyWith(
-          _$TermsStateImpl value, $Res Function(_$TermsStateImpl) then) =
-      __$$TermsStateImplCopyWithImpl<$Res>;
+    _$TermsStateImpl value,
+    $Res Function(_$TermsStateImpl) then,
+  ) = __$$TermsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({RequestState requestState, TermsModel? terms, String? errorMsg});
@@ -263,8 +261,9 @@ class __$$TermsStateImplCopyWithImpl<$Res>
     extends _$TermsStateCopyWithImpl<$Res, _$TermsStateImpl>
     implements _$$TermsStateImplCopyWith<$Res> {
   __$$TermsStateImplCopyWithImpl(
-      _$TermsStateImpl _value, $Res Function(_$TermsStateImpl) _then)
-      : super(_value, _then);
+    _$TermsStateImpl _value,
+    $Res Function(_$TermsStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of TermsState
   /// with the given fields replaced by the non-null parameter values.
@@ -275,28 +274,33 @@ class __$$TermsStateImplCopyWithImpl<$Res>
     Object? terms = freezed,
     Object? errorMsg = freezed,
   }) {
-    return _then(_$TermsStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      terms: freezed == terms
-          ? _value.terms
-          : terms // ignore: cast_nullable_to_non_nullable
-              as TermsModel?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$TermsStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        terms: freezed == terms
+            ? _value.terms
+            : terms // ignore: cast_nullable_to_non_nullable
+                  as TermsModel?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$TermsStateImpl implements _TermsState {
-  const _$TermsStateImpl(
-      {this.requestState = RequestState.init, this.terms, this.errorMsg});
+  const _$TermsStateImpl({
+    this.requestState = RequestState.init,
+    this.terms,
+    this.errorMsg,
+  });
 
   @override
   @JsonKey()
@@ -336,10 +340,11 @@ class _$TermsStateImpl implements _TermsState {
 }
 
 abstract class _TermsState implements TermsState {
-  const factory _TermsState(
-      {final RequestState requestState,
-      final TermsModel? terms,
-      final String? errorMsg}) = _$TermsStateImpl;
+  const factory _TermsState({
+    RequestState requestState,
+    TermsModel? terms,
+    String? errorMsg,
+  }) = _$TermsStateImpl;
 
   @override
   RequestState get requestState;

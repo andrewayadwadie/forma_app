@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -11,7 +11,6 @@ import 'package:video_player/video_player.dart';
 import '../../../../../core/enums/workout_set_state.dart';
 import '../../../../subscriptions/data/models/subscription-model/subscription_workout_completed.dart';
 import '../../../data/models/day-model/day_model.dart';
-import '../../../data/models/exercise-model/exercise_model.dart';
 import '../../../data/models/workout-model/workout_set_model.dart';
 
 import '../bloc/story_status/story_status_bloc.dart';
@@ -76,7 +75,7 @@ class FullScreenVideoPlayer extends StatefulWidget {
   });
 
   @override
-  _FullScreenVideoPlayerState createState() => _FullScreenVideoPlayerState();
+  State<FullScreenVideoPlayer> createState() => _FullScreenVideoPlayerState();
 }
 
 class _FullScreenVideoPlayerState extends State<FullScreenVideoPlayer> {

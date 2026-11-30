@@ -12,7 +12,8 @@ part of 'workout_set_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 WorkoutSetModel _$WorkoutSetModelFromJson(Map<String, dynamic> json) {
   return _WorkoutSetModel.fromJson(json);
@@ -39,11 +40,16 @@ mixin _$WorkoutSetModel {
 /// @nodoc
 abstract class $WorkoutSetModelCopyWith<$Res> {
   factory $WorkoutSetModelCopyWith(
-          WorkoutSetModel value, $Res Function(WorkoutSetModel) then) =
-      _$WorkoutSetModelCopyWithImpl<$Res, WorkoutSetModel>;
+    WorkoutSetModel value,
+    $Res Function(WorkoutSetModel) then,
+  ) = _$WorkoutSetModelCopyWithImpl<$Res, WorkoutSetModel>;
   @useResult
-  $Res call(
-      {int setNumber, int weight, int reps, @JsonKey(name: "_id") String id});
+  $Res call({
+    int setNumber,
+    int weight,
+    int reps,
+    @JsonKey(name: "_id") String id,
+  });
 }
 
 /// @nodoc
@@ -66,37 +72,44 @@ class _$WorkoutSetModelCopyWithImpl<$Res, $Val extends WorkoutSetModel>
     Object? reps = null,
     Object? id = null,
   }) {
-    return _then(_value.copyWith(
-      setNumber: null == setNumber
-          ? _value.setNumber
-          : setNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      weight: null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-      reps: null == reps
-          ? _value.reps
-          : reps // ignore: cast_nullable_to_non_nullable
-              as int,
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        setNumber: null == setNumber
+            ? _value.setNumber
+            : setNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        weight: null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+        reps: null == reps
+            ? _value.reps
+            : reps // ignore: cast_nullable_to_non_nullable
+                  as int,
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$WorkoutSetModelImplCopyWith<$Res>
     implements $WorkoutSetModelCopyWith<$Res> {
-  factory _$$WorkoutSetModelImplCopyWith(_$WorkoutSetModelImpl value,
-          $Res Function(_$WorkoutSetModelImpl) then) =
-      __$$WorkoutSetModelImplCopyWithImpl<$Res>;
+  factory _$$WorkoutSetModelImplCopyWith(
+    _$WorkoutSetModelImpl value,
+    $Res Function(_$WorkoutSetModelImpl) then,
+  ) = __$$WorkoutSetModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {int setNumber, int weight, int reps, @JsonKey(name: "_id") String id});
+  $Res call({
+    int setNumber,
+    int weight,
+    int reps,
+    @JsonKey(name: "_id") String id,
+  });
 }
 
 /// @nodoc
@@ -104,8 +117,9 @@ class __$$WorkoutSetModelImplCopyWithImpl<$Res>
     extends _$WorkoutSetModelCopyWithImpl<$Res, _$WorkoutSetModelImpl>
     implements _$$WorkoutSetModelImplCopyWith<$Res> {
   __$$WorkoutSetModelImplCopyWithImpl(
-      _$WorkoutSetModelImpl _value, $Res Function(_$WorkoutSetModelImpl) _then)
-      : super(_value, _then);
+    _$WorkoutSetModelImpl _value,
+    $Res Function(_$WorkoutSetModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutSetModel
   /// with the given fields replaced by the non-null parameter values.
@@ -117,35 +131,38 @@ class __$$WorkoutSetModelImplCopyWithImpl<$Res>
     Object? reps = null,
     Object? id = null,
   }) {
-    return _then(_$WorkoutSetModelImpl(
-      setNumber: null == setNumber
-          ? _value.setNumber
-          : setNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      weight: null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-      reps: null == reps
-          ? _value.reps
-          : reps // ignore: cast_nullable_to_non_nullable
-              as int,
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+    return _then(
+      _$WorkoutSetModelImpl(
+        setNumber: null == setNumber
+            ? _value.setNumber
+            : setNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        weight: null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+        reps: null == reps
+            ? _value.reps
+            : reps // ignore: cast_nullable_to_non_nullable
+                  as int,
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$WorkoutSetModelImpl implements _WorkoutSetModel {
-  const _$WorkoutSetModelImpl(
-      {required this.setNumber,
-      required this.weight,
-      required this.reps,
-      @JsonKey(name: "_id") required this.id});
+  const _$WorkoutSetModelImpl({
+    required this.setNumber,
+    required this.weight,
+    required this.reps,
+    @JsonKey(name: "_id") required this.id,
+  });
 
   factory _$WorkoutSetModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$WorkoutSetModelImplFromJson(json);
@@ -188,22 +205,23 @@ class _$WorkoutSetModelImpl implements _WorkoutSetModel {
   @pragma('vm:prefer-inline')
   _$$WorkoutSetModelImplCopyWith<_$WorkoutSetModelImpl> get copyWith =>
       __$$WorkoutSetModelImplCopyWithImpl<_$WorkoutSetModelImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$WorkoutSetModelImplToJson(
-      this,
-    );
+    return _$$WorkoutSetModelImplToJson(this);
   }
 }
 
 abstract class _WorkoutSetModel implements WorkoutSetModel {
-  const factory _WorkoutSetModel(
-      {required final int setNumber,
-      required final int weight,
-      required final int reps,
-      @JsonKey(name: "_id") required final String id}) = _$WorkoutSetModelImpl;
+  const factory _WorkoutSetModel({
+    required int setNumber,
+    required int weight,
+    required int reps,
+    @JsonKey(name: "_id") required String id,
+  }) = _$WorkoutSetModelImpl;
 
   factory _WorkoutSetModel.fromJson(Map<String, dynamic> json) =
       _$WorkoutSetModelImpl.fromJson;

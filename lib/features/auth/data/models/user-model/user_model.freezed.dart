@@ -12,7 +12,8 @@ part of 'user_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 UserModel _$UserModelFromJson(Map<String, dynamic> json) {
   return _UserModel.fromJson(json);
@@ -50,20 +51,21 @@ abstract class $UserModelCopyWith<$Res> {
   factory $UserModelCopyWith(UserModel value, $Res Function(UserModel) then) =
       _$UserModelCopyWithImpl<$Res, UserModel>;
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String? id,
-      String? phone,
-      String? name,
-      String? referralCode,
-      String? language,
-      String? email,
-      String? role,
-      String? token,
-      String? gender,
-      String? profileImage,
-      bool? notificationEnabled,
-      bool? receiveMarketingMessages,
-      String? birthDate});
+  $Res call({
+    @JsonKey(name: "_id") String? id,
+    String? phone,
+    String? name,
+    String? referralCode,
+    String? language,
+    String? email,
+    String? role,
+    String? token,
+    String? gender,
+    String? profileImage,
+    bool? notificationEnabled,
+    bool? receiveMarketingMessages,
+    String? birthDate,
+  });
 }
 
 /// @nodoc
@@ -95,60 +97,62 @@ class _$UserModelCopyWithImpl<$Res, $Val extends UserModel>
     Object? receiveMarketingMessages = freezed,
     Object? birthDate = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      phone: freezed == phone
-          ? _value.phone
-          : phone // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralCode: freezed == referralCode
-          ? _value.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as String?,
-      email: freezed == email
-          ? _value.email
-          : email // ignore: cast_nullable_to_non_nullable
-              as String?,
-      role: freezed == role
-          ? _value.role
-          : role // ignore: cast_nullable_to_non_nullable
-              as String?,
-      token: freezed == token
-          ? _value.token
-          : token // ignore: cast_nullable_to_non_nullable
-              as String?,
-      gender: freezed == gender
-          ? _value.gender
-          : gender // ignore: cast_nullable_to_non_nullable
-              as String?,
-      profileImage: freezed == profileImage
-          ? _value.profileImage
-          : profileImage // ignore: cast_nullable_to_non_nullable
-              as String?,
-      notificationEnabled: freezed == notificationEnabled
-          ? _value.notificationEnabled
-          : notificationEnabled // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      receiveMarketingMessages: freezed == receiveMarketingMessages
-          ? _value.receiveMarketingMessages
-          : receiveMarketingMessages // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      birthDate: freezed == birthDate
-          ? _value.birthDate
-          : birthDate // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        phone: freezed == phone
+            ? _value.phone
+            : phone // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        referralCode: freezed == referralCode
+            ? _value.referralCode
+            : referralCode // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        language: freezed == language
+            ? _value.language
+            : language // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        email: freezed == email
+            ? _value.email
+            : email // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        role: freezed == role
+            ? _value.role
+            : role // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        token: freezed == token
+            ? _value.token
+            : token // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        gender: freezed == gender
+            ? _value.gender
+            : gender // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        profileImage: freezed == profileImage
+            ? _value.profileImage
+            : profileImage // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        notificationEnabled: freezed == notificationEnabled
+            ? _value.notificationEnabled
+            : notificationEnabled // ignore: cast_nullable_to_non_nullable
+                  as bool?,
+        receiveMarketingMessages: freezed == receiveMarketingMessages
+            ? _value.receiveMarketingMessages
+            : receiveMarketingMessages // ignore: cast_nullable_to_non_nullable
+                  as bool?,
+        birthDate: freezed == birthDate
+            ? _value.birthDate
+            : birthDate // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -156,24 +160,26 @@ class _$UserModelCopyWithImpl<$Res, $Val extends UserModel>
 abstract class _$$UserModelImplCopyWith<$Res>
     implements $UserModelCopyWith<$Res> {
   factory _$$UserModelImplCopyWith(
-          _$UserModelImpl value, $Res Function(_$UserModelImpl) then) =
-      __$$UserModelImplCopyWithImpl<$Res>;
+    _$UserModelImpl value,
+    $Res Function(_$UserModelImpl) then,
+  ) = __$$UserModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String? id,
-      String? phone,
-      String? name,
-      String? referralCode,
-      String? language,
-      String? email,
-      String? role,
-      String? token,
-      String? gender,
-      String? profileImage,
-      bool? notificationEnabled,
-      bool? receiveMarketingMessages,
-      String? birthDate});
+  $Res call({
+    @JsonKey(name: "_id") String? id,
+    String? phone,
+    String? name,
+    String? referralCode,
+    String? language,
+    String? email,
+    String? role,
+    String? token,
+    String? gender,
+    String? profileImage,
+    bool? notificationEnabled,
+    bool? receiveMarketingMessages,
+    String? birthDate,
+  });
 }
 
 /// @nodoc
@@ -181,8 +187,9 @@ class __$$UserModelImplCopyWithImpl<$Res>
     extends _$UserModelCopyWithImpl<$Res, _$UserModelImpl>
     implements _$$UserModelImplCopyWith<$Res> {
   __$$UserModelImplCopyWithImpl(
-      _$UserModelImpl _value, $Res Function(_$UserModelImpl) _then)
-      : super(_value, _then);
+    _$UserModelImpl _value,
+    $Res Function(_$UserModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of UserModel
   /// with the given fields replaced by the non-null parameter values.
@@ -203,81 +210,83 @@ class __$$UserModelImplCopyWithImpl<$Res>
     Object? receiveMarketingMessages = freezed,
     Object? birthDate = freezed,
   }) {
-    return _then(_$UserModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      phone: freezed == phone
-          ? _value.phone
-          : phone // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralCode: freezed == referralCode
-          ? _value.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as String?,
-      email: freezed == email
-          ? _value.email
-          : email // ignore: cast_nullable_to_non_nullable
-              as String?,
-      role: freezed == role
-          ? _value.role
-          : role // ignore: cast_nullable_to_non_nullable
-              as String?,
-      token: freezed == token
-          ? _value.token
-          : token // ignore: cast_nullable_to_non_nullable
-              as String?,
-      gender: freezed == gender
-          ? _value.gender
-          : gender // ignore: cast_nullable_to_non_nullable
-              as String?,
-      profileImage: freezed == profileImage
-          ? _value.profileImage
-          : profileImage // ignore: cast_nullable_to_non_nullable
-              as String?,
-      notificationEnabled: freezed == notificationEnabled
-          ? _value.notificationEnabled
-          : notificationEnabled // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      receiveMarketingMessages: freezed == receiveMarketingMessages
-          ? _value.receiveMarketingMessages
-          : receiveMarketingMessages // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      birthDate: freezed == birthDate
-          ? _value.birthDate
-          : birthDate // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$UserModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        phone: freezed == phone
+            ? _value.phone
+            : phone // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        referralCode: freezed == referralCode
+            ? _value.referralCode
+            : referralCode // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        language: freezed == language
+            ? _value.language
+            : language // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        email: freezed == email
+            ? _value.email
+            : email // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        role: freezed == role
+            ? _value.role
+            : role // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        token: freezed == token
+            ? _value.token
+            : token // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        gender: freezed == gender
+            ? _value.gender
+            : gender // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        profileImage: freezed == profileImage
+            ? _value.profileImage
+            : profileImage // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        notificationEnabled: freezed == notificationEnabled
+            ? _value.notificationEnabled
+            : notificationEnabled // ignore: cast_nullable_to_non_nullable
+                  as bool?,
+        receiveMarketingMessages: freezed == receiveMarketingMessages
+            ? _value.receiveMarketingMessages
+            : receiveMarketingMessages // ignore: cast_nullable_to_non_nullable
+                  as bool?,
+        birthDate: freezed == birthDate
+            ? _value.birthDate
+            : birthDate // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$UserModelImpl extends _UserModel {
-  const _$UserModelImpl(
-      {@JsonKey(name: "_id") this.id,
-      this.phone,
-      this.name,
-      this.referralCode,
-      this.language,
-      this.email,
-      this.role,
-      this.token,
-      this.gender,
-      this.profileImage,
-      this.notificationEnabled,
-      this.receiveMarketingMessages,
-      this.birthDate})
-      : super._();
+  const _$UserModelImpl({
+    @JsonKey(name: "_id") this.id,
+    this.phone,
+    this.name,
+    this.referralCode,
+    this.language,
+    this.email,
+    this.role,
+    this.token,
+    this.gender,
+    this.profileImage,
+    this.notificationEnabled,
+    this.receiveMarketingMessages,
+    this.birthDate,
+  }) : super._();
 
   factory _$UserModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$UserModelImplFromJson(json);
@@ -336,7 +345,9 @@ class _$UserModelImpl extends _UserModel {
             (identical(other.notificationEnabled, notificationEnabled) ||
                 other.notificationEnabled == notificationEnabled) &&
             (identical(
-                    other.receiveMarketingMessages, receiveMarketingMessages) ||
+                  other.receiveMarketingMessages,
+                  receiveMarketingMessages,
+                ) ||
                 other.receiveMarketingMessages == receiveMarketingMessages) &&
             (identical(other.birthDate, birthDate) ||
                 other.birthDate == birthDate));
@@ -345,20 +356,21 @@ class _$UserModelImpl extends _UserModel {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      phone,
-      name,
-      referralCode,
-      language,
-      email,
-      role,
-      token,
-      gender,
-      profileImage,
-      notificationEnabled,
-      receiveMarketingMessages,
-      birthDate);
+    runtimeType,
+    id,
+    phone,
+    name,
+    referralCode,
+    language,
+    email,
+    role,
+    token,
+    gender,
+    profileImage,
+    notificationEnabled,
+    receiveMarketingMessages,
+    birthDate,
+  );
 
   /// Create a copy of UserModel
   /// with the given fields replaced by the non-null parameter values.
@@ -370,27 +382,26 @@ class _$UserModelImpl extends _UserModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$UserModelImplToJson(
-      this,
-    );
+    return _$$UserModelImplToJson(this);
   }
 }
 
 abstract class _UserModel extends UserModel {
-  const factory _UserModel(
-      {@JsonKey(name: "_id") final String? id,
-      final String? phone,
-      final String? name,
-      final String? referralCode,
-      final String? language,
-      final String? email,
-      final String? role,
-      final String? token,
-      final String? gender,
-      final String? profileImage,
-      final bool? notificationEnabled,
-      final bool? receiveMarketingMessages,
-      final String? birthDate}) = _$UserModelImpl;
+  const factory _UserModel({
+    @JsonKey(name: "_id") String? id,
+    String? phone,
+    String? name,
+    String? referralCode,
+    String? language,
+    String? email,
+    String? role,
+    String? token,
+    String? gender,
+    String? profileImage,
+    bool? notificationEnabled,
+    bool? receiveMarketingMessages,
+    String? birthDate,
+  }) = _$UserModelImpl;
   const _UserModel._() : super._();
 
   factory _UserModel.fromJson(Map<String, dynamic> json) =

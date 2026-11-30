@@ -12,7 +12,8 @@ part of 'login_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$LoginEvent {
@@ -20,40 +21,39 @@ mixin _$LoginEvent {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
     required TResult Function() updateTimeCounter,
     required TResult Function() login,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
     TResult? Function()? updateTimeCounter,
     TResult? Function()? login,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
     TResult Function()? updateTimeCounter,
     TResult Function()? login,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
@@ -63,8 +63,7 @@ mixin _$LoginEvent {
     required TResult Function(_ResendCode value) resendCode,
     required TResult Function(_UpdateTimeCounter value) updateTimeCounter,
     required TResult Function(_Login value) login,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
@@ -74,8 +73,7 @@ mixin _$LoginEvent {
     TResult? Function(_ResendCode value)? resendCode,
     TResult? Function(_UpdateTimeCounter value)? updateTimeCounter,
     TResult? Function(_Login value)? login,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
@@ -86,15 +84,15 @@ mixin _$LoginEvent {
     TResult Function(_UpdateTimeCounter value)? updateTimeCounter,
     TResult Function(_Login value)? login,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $LoginEventCopyWith<$Res> {
   factory $LoginEventCopyWith(
-          LoginEvent value, $Res Function(LoginEvent) then) =
-      _$LoginEventCopyWithImpl<$Res, LoginEvent>;
+    LoginEvent value,
+    $Res Function(LoginEvent) then,
+  ) = _$LoginEventCopyWithImpl<$Res, LoginEvent>;
 }
 
 /// @nodoc
@@ -114,8 +112,9 @@ class _$LoginEventCopyWithImpl<$Res, $Val extends LoginEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -123,8 +122,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -154,8 +154,10 @@ class _$StartedImpl implements _Started {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -170,7 +172,7 @@ class _$StartedImpl implements _Started {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -185,7 +187,7 @@ class _$StartedImpl implements _Started {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -253,8 +255,9 @@ abstract class _Started implements LoginEvent {
 /// @nodoc
 abstract class _$$UpdateFieldsImplCopyWith<$Res> {
   factory _$$UpdateFieldsImplCopyWith(
-          _$UpdateFieldsImpl value, $Res Function(_$UpdateFieldsImpl) then) =
-      __$$UpdateFieldsImplCopyWithImpl<$Res>;
+    _$UpdateFieldsImpl value,
+    $Res Function(_$UpdateFieldsImpl) then,
+  ) = __$$UpdateFieldsImplCopyWithImpl<$Res>;
   @useResult
   $Res call({VerificationFields verificationField, String value});
 }
@@ -264,27 +267,27 @@ class __$$UpdateFieldsImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$UpdateFieldsImpl>
     implements _$$UpdateFieldsImplCopyWith<$Res> {
   __$$UpdateFieldsImplCopyWithImpl(
-      _$UpdateFieldsImpl _value, $Res Function(_$UpdateFieldsImpl) _then)
-      : super(_value, _then);
+    _$UpdateFieldsImpl _value,
+    $Res Function(_$UpdateFieldsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? verificationField = null,
-    Object? value = null,
-  }) {
-    return _then(_$UpdateFieldsImpl(
-      null == verificationField
-          ? _value.verificationField
-          : verificationField // ignore: cast_nullable_to_non_nullable
-              as VerificationFields,
-      null == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+  $Res call({Object? verificationField = null, Object? value = null}) {
+    return _then(
+      _$UpdateFieldsImpl(
+        null == verificationField
+            ? _value.verificationField
+            : verificationField // ignore: cast_nullable_to_non_nullable
+                  as VerificationFields,
+        null == value
+            ? _value.value
+            : value // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ),
+    );
   }
 }
 
@@ -329,8 +332,10 @@ class _$UpdateFieldsImpl implements _UpdateFields {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -345,7 +350,7 @@ class _$UpdateFieldsImpl implements _UpdateFields {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -360,7 +365,7 @@ class _$UpdateFieldsImpl implements _UpdateFields {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -423,8 +428,9 @@ class _$UpdateFieldsImpl implements _UpdateFields {
 
 abstract class _UpdateFields implements LoginEvent {
   const factory _UpdateFields(
-          final VerificationFields verificationField, final String value) =
-      _$UpdateFieldsImpl;
+    VerificationFields verificationField,
+    String value,
+  ) = _$UpdateFieldsImpl;
 
   VerificationFields get verificationField;
   String get value;
@@ -439,8 +445,9 @@ abstract class _UpdateFields implements LoginEvent {
 /// @nodoc
 abstract class _$$ResetTimerImplCopyWith<$Res> {
   factory _$$ResetTimerImplCopyWith(
-          _$ResetTimerImpl value, $Res Function(_$ResetTimerImpl) then) =
-      __$$ResetTimerImplCopyWithImpl<$Res>;
+    _$ResetTimerImpl value,
+    $Res Function(_$ResetTimerImpl) then,
+  ) = __$$ResetTimerImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -448,8 +455,9 @@ class __$$ResetTimerImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$ResetTimerImpl>
     implements _$$ResetTimerImplCopyWith<$Res> {
   __$$ResetTimerImplCopyWithImpl(
-      _$ResetTimerImpl _value, $Res Function(_$ResetTimerImpl) _then)
-      : super(_value, _then);
+    _$ResetTimerImpl _value,
+    $Res Function(_$ResetTimerImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -479,8 +487,10 @@ class _$ResetTimerImpl implements _ResetTimer {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -495,7 +505,7 @@ class _$ResetTimerImpl implements _ResetTimer {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -510,7 +520,7 @@ class _$ResetTimerImpl implements _ResetTimer {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -578,8 +588,9 @@ abstract class _ResetTimer implements LoginEvent {
 /// @nodoc
 abstract class _$$ResetStateImplCopyWith<$Res> {
   factory _$$ResetStateImplCopyWith(
-          _$ResetStateImpl value, $Res Function(_$ResetStateImpl) then) =
-      __$$ResetStateImplCopyWithImpl<$Res>;
+    _$ResetStateImpl value,
+    $Res Function(_$ResetStateImpl) then,
+  ) = __$$ResetStateImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -587,8 +598,9 @@ class __$$ResetStateImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$ResetStateImpl>
     implements _$$ResetStateImplCopyWith<$Res> {
   __$$ResetStateImplCopyWithImpl(
-      _$ResetStateImpl _value, $Res Function(_$ResetStateImpl) _then)
-      : super(_value, _then);
+    _$ResetStateImpl _value,
+    $Res Function(_$ResetStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -618,8 +630,10 @@ class _$ResetStateImpl implements _ResetState {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -634,7 +648,7 @@ class _$ResetStateImpl implements _ResetState {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -649,7 +663,7 @@ class _$ResetStateImpl implements _ResetState {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -717,8 +731,9 @@ abstract class _ResetState implements LoginEvent {
 /// @nodoc
 abstract class _$$ResendCodeImplCopyWith<$Res> {
   factory _$$ResendCodeImplCopyWith(
-          _$ResendCodeImpl value, $Res Function(_$ResendCodeImpl) then) =
-      __$$ResendCodeImplCopyWithImpl<$Res>;
+    _$ResendCodeImpl value,
+    $Res Function(_$ResendCodeImpl) then,
+  ) = __$$ResendCodeImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -726,8 +741,9 @@ class __$$ResendCodeImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$ResendCodeImpl>
     implements _$$ResendCodeImplCopyWith<$Res> {
   __$$ResendCodeImplCopyWithImpl(
-      _$ResendCodeImpl _value, $Res Function(_$ResendCodeImpl) _then)
-      : super(_value, _then);
+    _$ResendCodeImpl _value,
+    $Res Function(_$ResendCodeImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -757,8 +773,10 @@ class _$ResendCodeImpl implements _ResendCode {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -773,7 +791,7 @@ class _$ResendCodeImpl implements _ResendCode {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -788,7 +806,7 @@ class _$ResendCodeImpl implements _ResendCode {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -855,18 +873,20 @@ abstract class _ResendCode implements LoginEvent {
 
 /// @nodoc
 abstract class _$$UpdateTimeCounterImplCopyWith<$Res> {
-  factory _$$UpdateTimeCounterImplCopyWith(_$UpdateTimeCounterImpl value,
-          $Res Function(_$UpdateTimeCounterImpl) then) =
-      __$$UpdateTimeCounterImplCopyWithImpl<$Res>;
+  factory _$$UpdateTimeCounterImplCopyWith(
+    _$UpdateTimeCounterImpl value,
+    $Res Function(_$UpdateTimeCounterImpl) then,
+  ) = __$$UpdateTimeCounterImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$UpdateTimeCounterImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$UpdateTimeCounterImpl>
     implements _$$UpdateTimeCounterImplCopyWith<$Res> {
-  __$$UpdateTimeCounterImplCopyWithImpl(_$UpdateTimeCounterImpl _value,
-      $Res Function(_$UpdateTimeCounterImpl) _then)
-      : super(_value, _then);
+  __$$UpdateTimeCounterImplCopyWithImpl(
+    _$UpdateTimeCounterImpl _value,
+    $Res Function(_$UpdateTimeCounterImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -896,8 +916,10 @@ class _$UpdateTimeCounterImpl implements _UpdateTimeCounter {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -912,7 +934,7 @@ class _$UpdateTimeCounterImpl implements _UpdateTimeCounter {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -927,7 +949,7 @@ class _$UpdateTimeCounterImpl implements _UpdateTimeCounter {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -995,8 +1017,9 @@ abstract class _UpdateTimeCounter implements LoginEvent {
 /// @nodoc
 abstract class _$$LoginImplCopyWith<$Res> {
   factory _$$LoginImplCopyWith(
-          _$LoginImpl value, $Res Function(_$LoginImpl) then) =
-      __$$LoginImplCopyWithImpl<$Res>;
+    _$LoginImpl value,
+    $Res Function(_$LoginImpl) then,
+  ) = __$$LoginImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -1004,8 +1027,9 @@ class __$$LoginImplCopyWithImpl<$Res>
     extends _$LoginEventCopyWithImpl<$Res, _$LoginImpl>
     implements _$$LoginImplCopyWith<$Res> {
   __$$LoginImplCopyWithImpl(
-      _$LoginImpl _value, $Res Function(_$LoginImpl) _then)
-      : super(_value, _then);
+    _$LoginImpl _value,
+    $Res Function(_$LoginImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -1035,8 +1059,10 @@ class _$LoginImpl implements _Login {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(
-            VerificationFields verificationField, String value)
-        updateFields,
+      VerificationFields verificationField,
+      String value,
+    )
+    updateFields,
     required TResult Function() resetTimer,
     required TResult Function() resetState,
     required TResult Function() resendCode,
@@ -1051,7 +1077,7 @@ class _$LoginImpl implements _Login {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? resetTimer,
     TResult? Function()? resetState,
     TResult? Function()? resendCode,
@@ -1066,7 +1092,7 @@ class _$LoginImpl implements _Login {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(VerificationFields verificationField, String value)?
-        updateFields,
+    updateFields,
     TResult Function()? resetTimer,
     TResult Function()? resetState,
     TResult Function()? resendCode,
@@ -1151,17 +1177,19 @@ mixin _$LoginState {
 /// @nodoc
 abstract class $LoginStateCopyWith<$Res> {
   factory $LoginStateCopyWith(
-          LoginState value, $Res Function(LoginState) then) =
-      _$LoginStateCopyWithImpl<$Res, LoginState>;
+    LoginState value,
+    $Res Function(LoginState) then,
+  ) = _$LoginStateCopyWithImpl<$Res, LoginState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      int seconds,
-      String? verifyId,
-      String? phoneNumber,
-      String? verificationCode,
-      String? errorMsg,
-      UserModel? user});
+  $Res call({
+    RequestState requestState,
+    int seconds,
+    String? verifyId,
+    String? phoneNumber,
+    String? verificationCode,
+    String? errorMsg,
+    UserModel? user,
+  });
 
   $UserModelCopyWith<$Res>? get user;
 }
@@ -1189,36 +1217,38 @@ class _$LoginStateCopyWithImpl<$Res, $Val extends LoginState>
     Object? errorMsg = freezed,
     Object? user = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      seconds: null == seconds
-          ? _value.seconds
-          : seconds // ignore: cast_nullable_to_non_nullable
-              as int,
-      verifyId: freezed == verifyId
-          ? _value.verifyId
-          : verifyId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      phoneNumber: freezed == phoneNumber
-          ? _value.phoneNumber
-          : phoneNumber // ignore: cast_nullable_to_non_nullable
-              as String?,
-      verificationCode: freezed == verificationCode
-          ? _value.verificationCode
-          : verificationCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      user: freezed == user
-          ? _value.user
-          : user // ignore: cast_nullable_to_non_nullable
-              as UserModel?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        seconds: null == seconds
+            ? _value.seconds
+            : seconds // ignore: cast_nullable_to_non_nullable
+                  as int,
+        verifyId: freezed == verifyId
+            ? _value.verifyId
+            : verifyId // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        phoneNumber: freezed == phoneNumber
+            ? _value.phoneNumber
+            : phoneNumber // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        verificationCode: freezed == verificationCode
+            ? _value.verificationCode
+            : verificationCode // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        user: freezed == user
+            ? _value.user
+            : user // ignore: cast_nullable_to_non_nullable
+                  as UserModel?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of LoginState
@@ -1240,18 +1270,20 @@ class _$LoginStateCopyWithImpl<$Res, $Val extends LoginState>
 abstract class _$$LoginStateImplCopyWith<$Res>
     implements $LoginStateCopyWith<$Res> {
   factory _$$LoginStateImplCopyWith(
-          _$LoginStateImpl value, $Res Function(_$LoginStateImpl) then) =
-      __$$LoginStateImplCopyWithImpl<$Res>;
+    _$LoginStateImpl value,
+    $Res Function(_$LoginStateImpl) then,
+  ) = __$$LoginStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      int seconds,
-      String? verifyId,
-      String? phoneNumber,
-      String? verificationCode,
-      String? errorMsg,
-      UserModel? user});
+  $Res call({
+    RequestState requestState,
+    int seconds,
+    String? verifyId,
+    String? phoneNumber,
+    String? verificationCode,
+    String? errorMsg,
+    UserModel? user,
+  });
 
   @override
   $UserModelCopyWith<$Res>? get user;
@@ -1262,8 +1294,9 @@ class __$$LoginStateImplCopyWithImpl<$Res>
     extends _$LoginStateCopyWithImpl<$Res, _$LoginStateImpl>
     implements _$$LoginStateImplCopyWith<$Res> {
   __$$LoginStateImplCopyWithImpl(
-      _$LoginStateImpl _value, $Res Function(_$LoginStateImpl) _then)
-      : super(_value, _then);
+    _$LoginStateImpl _value,
+    $Res Function(_$LoginStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of LoginState
   /// with the given fields replaced by the non-null parameter values.
@@ -1278,50 +1311,53 @@ class __$$LoginStateImplCopyWithImpl<$Res>
     Object? errorMsg = freezed,
     Object? user = freezed,
   }) {
-    return _then(_$LoginStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      seconds: null == seconds
-          ? _value.seconds
-          : seconds // ignore: cast_nullable_to_non_nullable
-              as int,
-      verifyId: freezed == verifyId
-          ? _value.verifyId
-          : verifyId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      phoneNumber: freezed == phoneNumber
-          ? _value.phoneNumber
-          : phoneNumber // ignore: cast_nullable_to_non_nullable
-              as String?,
-      verificationCode: freezed == verificationCode
-          ? _value.verificationCode
-          : verificationCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      user: freezed == user
-          ? _value.user
-          : user // ignore: cast_nullable_to_non_nullable
-              as UserModel?,
-    ));
+    return _then(
+      _$LoginStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        seconds: null == seconds
+            ? _value.seconds
+            : seconds // ignore: cast_nullable_to_non_nullable
+                  as int,
+        verifyId: freezed == verifyId
+            ? _value.verifyId
+            : verifyId // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        phoneNumber: freezed == phoneNumber
+            ? _value.phoneNumber
+            : phoneNumber // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        verificationCode: freezed == verificationCode
+            ? _value.verificationCode
+            : verificationCode // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        user: freezed == user
+            ? _value.user
+            : user // ignore: cast_nullable_to_non_nullable
+                  as UserModel?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$LoginStateImpl implements _LoginState {
-  const _$LoginStateImpl(
-      {this.requestState = RequestState.init,
-      this.seconds = 59,
-      this.verifyId,
-      this.phoneNumber,
-      this.verificationCode,
-      this.errorMsg,
-      this.user});
+  const _$LoginStateImpl({
+    this.requestState = RequestState.init,
+    this.seconds = 59,
+    this.verifyId,
+    this.phoneNumber,
+    this.verificationCode,
+    this.errorMsg,
+    this.user,
+  });
 
   @override
   @JsonKey()
@@ -1365,8 +1401,16 @@ class _$LoginStateImpl implements _LoginState {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, requestState, seconds, verifyId,
-      phoneNumber, verificationCode, errorMsg, user);
+  int get hashCode => Object.hash(
+    runtimeType,
+    requestState,
+    seconds,
+    verifyId,
+    phoneNumber,
+    verificationCode,
+    errorMsg,
+    user,
+  );
 
   /// Create a copy of LoginState
   /// with the given fields replaced by the non-null parameter values.
@@ -1378,14 +1422,15 @@ class _$LoginStateImpl implements _LoginState {
 }
 
 abstract class _LoginState implements LoginState {
-  const factory _LoginState(
-      {final RequestState requestState,
-      final int seconds,
-      final String? verifyId,
-      final String? phoneNumber,
-      final String? verificationCode,
-      final String? errorMsg,
-      final UserModel? user}) = _$LoginStateImpl;
+  const factory _LoginState({
+    RequestState requestState,
+    int seconds,
+    String? verifyId,
+    String? phoneNumber,
+    String? verificationCode,
+    String? errorMsg,
+    UserModel? user,
+  }) = _$LoginStateImpl;
 
   @override
   RequestState get requestState;

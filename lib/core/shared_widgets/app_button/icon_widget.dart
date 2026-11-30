@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/svg.dart';
 
 import '/core/shared_widgets/rounded_image.dart';
@@ -42,7 +42,9 @@ class IconWidget extends StatelessWidget {
       return iconConfig.name.endsWith(".svg")
           ? SvgPicture.asset(
               iconConfig.name,
-              color: iconConfig.color,
+              colorFilter: iconConfig.color == null
+                  ? null
+                  : ColorFilter.mode(iconConfig.color!, BlendMode.srcIn),
               height: iconConfig.height,
               width: iconConfig.width,
             )

@@ -12,7 +12,8 @@ part of 'story_status_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$StoryStatusEvent {
@@ -21,52 +22,47 @@ mixin _$StoryStatusEvent {
     required TResult Function(bool isPaused) changeStoryStatus,
     required TResult Function() startTimer,
     required TResult Function() stopTimer,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(bool isPaused)? changeStoryStatus,
     TResult? Function()? startTimer,
     TResult? Function()? stopTimer,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(bool isPaused)? changeStoryStatus,
     TResult Function()? startTimer,
     TResult Function()? stopTimer,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_ChangeStoryStatus value) changeStoryStatus,
     required TResult Function(_StartTimer value) startTimer,
     required TResult Function(_StopTimer value) stopTimer,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_ChangeStoryStatus value)? changeStoryStatus,
     TResult? Function(_StartTimer value)? startTimer,
     TResult? Function(_StopTimer value)? stopTimer,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_ChangeStoryStatus value)? changeStoryStatus,
     TResult Function(_StartTimer value)? startTimer,
     TResult Function(_StopTimer value)? stopTimer,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $StoryStatusEventCopyWith<$Res> {
   factory $StoryStatusEventCopyWith(
-          StoryStatusEvent value, $Res Function(StoryStatusEvent) then) =
-      _$StoryStatusEventCopyWithImpl<$Res, StoryStatusEvent>;
+    StoryStatusEvent value,
+    $Res Function(StoryStatusEvent) then,
+  ) = _$StoryStatusEventCopyWithImpl<$Res, StoryStatusEvent>;
 }
 
 /// @nodoc
@@ -85,9 +81,10 @@ class _$StoryStatusEventCopyWithImpl<$Res, $Val extends StoryStatusEvent>
 
 /// @nodoc
 abstract class _$$ChangeStoryStatusImplCopyWith<$Res> {
-  factory _$$ChangeStoryStatusImplCopyWith(_$ChangeStoryStatusImpl value,
-          $Res Function(_$ChangeStoryStatusImpl) then) =
-      __$$ChangeStoryStatusImplCopyWithImpl<$Res>;
+  factory _$$ChangeStoryStatusImplCopyWith(
+    _$ChangeStoryStatusImpl value,
+    $Res Function(_$ChangeStoryStatusImpl) then,
+  ) = __$$ChangeStoryStatusImplCopyWithImpl<$Res>;
   @useResult
   $Res call({bool isPaused});
 }
@@ -96,23 +93,24 @@ abstract class _$$ChangeStoryStatusImplCopyWith<$Res> {
 class __$$ChangeStoryStatusImplCopyWithImpl<$Res>
     extends _$StoryStatusEventCopyWithImpl<$Res, _$ChangeStoryStatusImpl>
     implements _$$ChangeStoryStatusImplCopyWith<$Res> {
-  __$$ChangeStoryStatusImplCopyWithImpl(_$ChangeStoryStatusImpl _value,
-      $Res Function(_$ChangeStoryStatusImpl) _then)
-      : super(_value, _then);
+  __$$ChangeStoryStatusImplCopyWithImpl(
+    _$ChangeStoryStatusImpl _value,
+    $Res Function(_$ChangeStoryStatusImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of StoryStatusEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? isPaused = null,
-  }) {
-    return _then(_$ChangeStoryStatusImpl(
-      null == isPaused
-          ? _value.isPaused
-          : isPaused // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+  $Res call({Object? isPaused = null}) {
+    return _then(
+      _$ChangeStoryStatusImpl(
+        null == isPaused
+            ? _value.isPaused
+            : isPaused // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
@@ -148,7 +146,9 @@ class _$ChangeStoryStatusImpl implements _ChangeStoryStatus {
   @pragma('vm:prefer-inline')
   _$$ChangeStoryStatusImplCopyWith<_$ChangeStoryStatusImpl> get copyWith =>
       __$$ChangeStoryStatusImplCopyWithImpl<_$ChangeStoryStatusImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
@@ -220,8 +220,7 @@ class _$ChangeStoryStatusImpl implements _ChangeStoryStatus {
 }
 
 abstract class _ChangeStoryStatus implements StoryStatusEvent {
-  const factory _ChangeStoryStatus(final bool isPaused) =
-      _$ChangeStoryStatusImpl;
+  const factory _ChangeStoryStatus(bool isPaused) = _$ChangeStoryStatusImpl;
 
   bool get isPaused;
 
@@ -235,8 +234,9 @@ abstract class _ChangeStoryStatus implements StoryStatusEvent {
 /// @nodoc
 abstract class _$$StartTimerImplCopyWith<$Res> {
   factory _$$StartTimerImplCopyWith(
-          _$StartTimerImpl value, $Res Function(_$StartTimerImpl) then) =
-      __$$StartTimerImplCopyWithImpl<$Res>;
+    _$StartTimerImpl value,
+    $Res Function(_$StartTimerImpl) then,
+  ) = __$$StartTimerImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -244,8 +244,9 @@ class __$$StartTimerImplCopyWithImpl<$Res>
     extends _$StoryStatusEventCopyWithImpl<$Res, _$StartTimerImpl>
     implements _$$StartTimerImplCopyWith<$Res> {
   __$$StartTimerImplCopyWithImpl(
-      _$StartTimerImpl _value, $Res Function(_$StartTimerImpl) _then)
-      : super(_value, _then);
+    _$StartTimerImpl _value,
+    $Res Function(_$StartTimerImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of StoryStatusEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -346,8 +347,9 @@ abstract class _StartTimer implements StoryStatusEvent {
 /// @nodoc
 abstract class _$$StopTimerImplCopyWith<$Res> {
   factory _$$StopTimerImplCopyWith(
-          _$StopTimerImpl value, $Res Function(_$StopTimerImpl) then) =
-      __$$StopTimerImplCopyWithImpl<$Res>;
+    _$StopTimerImpl value,
+    $Res Function(_$StopTimerImpl) then,
+  ) = __$$StopTimerImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -355,8 +357,9 @@ class __$$StopTimerImplCopyWithImpl<$Res>
     extends _$StoryStatusEventCopyWithImpl<$Res, _$StopTimerImpl>
     implements _$$StopTimerImplCopyWith<$Res> {
   __$$StopTimerImplCopyWithImpl(
-      _$StopTimerImpl _value, $Res Function(_$StopTimerImpl) _then)
-      : super(_value, _then);
+    _$StopTimerImpl _value,
+    $Res Function(_$StopTimerImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of StoryStatusEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -469,8 +472,9 @@ mixin _$StoryStatusState {
 /// @nodoc
 abstract class $StoryStatusStateCopyWith<$Res> {
   factory $StoryStatusStateCopyWith(
-          StoryStatusState value, $Res Function(StoryStatusState) then) =
-      _$StoryStatusStateCopyWithImpl<$Res, StoryStatusState>;
+    StoryStatusState value,
+    $Res Function(StoryStatusState) then,
+  ) = _$StoryStatusStateCopyWithImpl<$Res, StoryStatusState>;
   @useResult
   $Res call({bool isPaused, int elapsedTime});
 }
@@ -489,29 +493,29 @@ class _$StoryStatusStateCopyWithImpl<$Res, $Val extends StoryStatusState>
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? isPaused = null,
-    Object? elapsedTime = null,
-  }) {
-    return _then(_value.copyWith(
-      isPaused: null == isPaused
-          ? _value.isPaused
-          : isPaused // ignore: cast_nullable_to_non_nullable
-              as bool,
-      elapsedTime: null == elapsedTime
-          ? _value.elapsedTime
-          : elapsedTime // ignore: cast_nullable_to_non_nullable
-              as int,
-    ) as $Val);
+  $Res call({Object? isPaused = null, Object? elapsedTime = null}) {
+    return _then(
+      _value.copyWith(
+        isPaused: null == isPaused
+            ? _value.isPaused
+            : isPaused // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        elapsedTime: null == elapsedTime
+            ? _value.elapsedTime
+            : elapsedTime // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$StoryStatusStateImplCopyWith<$Res>
     implements $StoryStatusStateCopyWith<$Res> {
-  factory _$$StoryStatusStateImplCopyWith(_$StoryStatusStateImpl value,
-          $Res Function(_$StoryStatusStateImpl) then) =
-      __$$StoryStatusStateImplCopyWithImpl<$Res>;
+  factory _$$StoryStatusStateImplCopyWith(
+    _$StoryStatusStateImpl value,
+    $Res Function(_$StoryStatusStateImpl) then,
+  ) = __$$StoryStatusStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({bool isPaused, int elapsedTime});
@@ -521,28 +525,28 @@ abstract class _$$StoryStatusStateImplCopyWith<$Res>
 class __$$StoryStatusStateImplCopyWithImpl<$Res>
     extends _$StoryStatusStateCopyWithImpl<$Res, _$StoryStatusStateImpl>
     implements _$$StoryStatusStateImplCopyWith<$Res> {
-  __$$StoryStatusStateImplCopyWithImpl(_$StoryStatusStateImpl _value,
-      $Res Function(_$StoryStatusStateImpl) _then)
-      : super(_value, _then);
+  __$$StoryStatusStateImplCopyWithImpl(
+    _$StoryStatusStateImpl _value,
+    $Res Function(_$StoryStatusStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of StoryStatusState
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? isPaused = null,
-    Object? elapsedTime = null,
-  }) {
-    return _then(_$StoryStatusStateImpl(
-      isPaused: null == isPaused
-          ? _value.isPaused
-          : isPaused // ignore: cast_nullable_to_non_nullable
-              as bool,
-      elapsedTime: null == elapsedTime
-          ? _value.elapsedTime
-          : elapsedTime // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? isPaused = null, Object? elapsedTime = null}) {
+    return _then(
+      _$StoryStatusStateImpl(
+        isPaused: null == isPaused
+            ? _value.isPaused
+            : isPaused // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        elapsedTime: null == elapsedTime
+            ? _value.elapsedTime
+            : elapsedTime // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
@@ -584,12 +588,14 @@ class _$StoryStatusStateImpl implements _StoryStatusState {
   @pragma('vm:prefer-inline')
   _$$StoryStatusStateImplCopyWith<_$StoryStatusStateImpl> get copyWith =>
       __$$StoryStatusStateImplCopyWithImpl<_$StoryStatusStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _StoryStatusState implements StoryStatusState {
-  const factory _StoryStatusState(
-      {final bool isPaused, final int elapsedTime}) = _$StoryStatusStateImpl;
+  const factory _StoryStatusState({bool isPaused, int elapsedTime}) =
+      _$StoryStatusStateImpl;
 
   @override
   bool get isPaused;

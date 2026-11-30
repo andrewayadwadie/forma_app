@@ -12,10 +12,12 @@ part of 'progress_response_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 ProgressResponseModel _$ProgressResponseModelFromJson(
-    Map<String, dynamic> json) {
+  Map<String, dynamic> json,
+) {
   return _ProgressResponseModel.fromJson(json);
 }
 
@@ -36,16 +38,19 @@ mixin _$ProgressResponseModel {
 
 /// @nodoc
 abstract class $ProgressResponseModelCopyWith<$Res> {
-  factory $ProgressResponseModelCopyWith(ProgressResponseModel value,
-          $Res Function(ProgressResponseModel) then) =
-      _$ProgressResponseModelCopyWithImpl<$Res, ProgressResponseModel>;
+  factory $ProgressResponseModelCopyWith(
+    ProgressResponseModel value,
+    $Res Function(ProgressResponseModel) then,
+  ) = _$ProgressResponseModelCopyWithImpl<$Res, ProgressResponseModel>;
   @useResult
   $Res call({bool? success, String? message});
 }
 
 /// @nodoc
-class _$ProgressResponseModelCopyWithImpl<$Res,
-        $Val extends ProgressResponseModel>
+class _$ProgressResponseModelCopyWithImpl<
+  $Res,
+  $Val extends ProgressResponseModel
+>
     implements $ProgressResponseModelCopyWith<$Res> {
   _$ProgressResponseModelCopyWithImpl(this._value, this._then);
 
@@ -58,20 +63,19 @@ class _$ProgressResponseModelCopyWithImpl<$Res,
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? success = freezed,
-    Object? message = freezed,
-  }) {
-    return _then(_value.copyWith(
-      success: freezed == success
-          ? _value.success
-          : success // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      message: freezed == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+  $Res call({Object? success = freezed, Object? message = freezed}) {
+    return _then(
+      _value.copyWith(
+        success: freezed == success
+            ? _value.success
+            : success // ignore: cast_nullable_to_non_nullable
+                  as bool?,
+        message: freezed == message
+            ? _value.message
+            : message // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -79,9 +83,9 @@ class _$ProgressResponseModelCopyWithImpl<$Res,
 abstract class _$$ProgressResponseModelImplCopyWith<$Res>
     implements $ProgressResponseModelCopyWith<$Res> {
   factory _$$ProgressResponseModelImplCopyWith(
-          _$ProgressResponseModelImpl value,
-          $Res Function(_$ProgressResponseModelImpl) then) =
-      __$$ProgressResponseModelImplCopyWithImpl<$Res>;
+    _$ProgressResponseModelImpl value,
+    $Res Function(_$ProgressResponseModelImpl) then,
+  ) = __$$ProgressResponseModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({bool? success, String? message});
@@ -89,31 +93,31 @@ abstract class _$$ProgressResponseModelImplCopyWith<$Res>
 
 /// @nodoc
 class __$$ProgressResponseModelImplCopyWithImpl<$Res>
-    extends _$ProgressResponseModelCopyWithImpl<$Res,
-        _$ProgressResponseModelImpl>
+    extends
+        _$ProgressResponseModelCopyWithImpl<$Res, _$ProgressResponseModelImpl>
     implements _$$ProgressResponseModelImplCopyWith<$Res> {
-  __$$ProgressResponseModelImplCopyWithImpl(_$ProgressResponseModelImpl _value,
-      $Res Function(_$ProgressResponseModelImpl) _then)
-      : super(_value, _then);
+  __$$ProgressResponseModelImplCopyWithImpl(
+    _$ProgressResponseModelImpl _value,
+    $Res Function(_$ProgressResponseModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ProgressResponseModel
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? success = freezed,
-    Object? message = freezed,
-  }) {
-    return _then(_$ProgressResponseModelImpl(
-      success: freezed == success
-          ? _value.success
-          : success // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      message: freezed == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+  $Res call({Object? success = freezed, Object? message = freezed}) {
+    return _then(
+      _$ProgressResponseModelImpl(
+        success: freezed == success
+            ? _value.success
+            : success // ignore: cast_nullable_to_non_nullable
+                  as bool?,
+        message: freezed == message
+            ? _value.message
+            : message // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
@@ -154,21 +158,21 @@ class _$ProgressResponseModelImpl extends _ProgressResponseModel {
   @override
   @pragma('vm:prefer-inline')
   _$$ProgressResponseModelImplCopyWith<_$ProgressResponseModelImpl>
-      get copyWith => __$$ProgressResponseModelImplCopyWithImpl<
-          _$ProgressResponseModelImpl>(this, _$identity);
+  get copyWith =>
+      __$$ProgressResponseModelImplCopyWithImpl<_$ProgressResponseModelImpl>(
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ProgressResponseModelImplToJson(
-      this,
-    );
+    return _$$ProgressResponseModelImplToJson(this);
   }
 }
 
 abstract class _ProgressResponseModel extends ProgressResponseModel {
-  const factory _ProgressResponseModel(
-      {final bool? success,
-      final String? message}) = _$ProgressResponseModelImpl;
+  const factory _ProgressResponseModel({bool? success, String? message}) =
+      _$ProgressResponseModelImpl;
   const _ProgressResponseModel._() : super._();
 
   factory _ProgressResponseModel.fromJson(Map<String, dynamic> json) =
@@ -184,5 +188,5 @@ abstract class _ProgressResponseModel extends ProgressResponseModel {
   @override
   @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProgressResponseModelImplCopyWith<_$ProgressResponseModelImpl>
-      get copyWith => throw _privateConstructorUsedError;
+  get copyWith => throw _privateConstructorUsedError;
 }

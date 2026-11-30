@@ -33,10 +33,8 @@ class FormaRepositoryImpl implements BaseFormaRepository {
       }).toList();
       return Right(programs);
     } on Exception catch (e) {
-      rethrow;
       return e.handleException<List<ProgramModel>>();
     } catch (e) {
-      rethrow;
       return Left(Failure(message: e.toString()));
     }
   }

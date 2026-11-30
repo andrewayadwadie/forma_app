@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../core/shared_widgets/app-bars/defualt_app_bar.dart';
 import 'widgets/progress_buttons_builder.dart';
 import '../../../generated/translations.g.dart';

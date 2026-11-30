@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:dotted_border/dotted_border.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constants/app_icons.dart';
@@ -31,7 +31,7 @@ class AddPictureCardBuilder extends StatelessWidget {
         return GestureDetector(
           onTap: () async {
             File? file = await MediaUtils.getImage();
-            if (file != null) {
+            if (file != null && context.mounted) {
               context
                   .read<CompareProgressBloc>()
                   .add(CompareProgressEvent.selectImage(index, file));

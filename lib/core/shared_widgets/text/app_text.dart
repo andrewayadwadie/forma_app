@@ -1,5 +1,5 @@
 import 'package:easy_localization/easy_localization.dart' as easy;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../extentions/app_themes_extensions.dart';
 
 import 'app_text_style_enum.dart';
@@ -9,8 +9,6 @@ class AppText extends StatelessWidget {
   final AppTextStyle style;
   final String title;
   final bool isTranslated;
-  @override
-  Key? key;
   StrutStyle? strutStyle;
   TextAlign? textAlign;
   TextDirection? textDirection;
@@ -35,7 +33,7 @@ class AppText extends StatelessWidget {
     required this.title,
     required this.style,
     this.isTranslated = true,
-    this.key,
+    super.key,
     this.strutStyle,
     this.textAlign,
     this.textDirection,
@@ -47,7 +45,7 @@ class AppText extends StatelessWidget {
     this.semanticsLabel,
     this.textWidthBasis,
     this.textHeightBehavior,
-  }) : super(key: null);
+  });
 
   modifyStyle({required TextStyle modifiedStyle}) {
     _modifiedStyle = modifiedStyle;
@@ -297,9 +295,8 @@ class AppText extends StatelessWidget {
     return Text(
       isTranslated ? easy.tr(title) : title,
       textAlign: textAlign,
-      textScaleFactor: textScaleFactor ?? 1,
+      textScaler: TextScaler.linear(textScaleFactor ?? 1),
       style: modifiedStyle,
-      key: key,
       strutStyle: strutStyle,
       textDirection: textDirection,
       locale: locale,

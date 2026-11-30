@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constants/app_icons.dart';
@@ -110,6 +110,7 @@ class ProfileImageBuilder extends StatelessWidget {
                 ),
                 onTap: () async {
                   File? file = await MediaUtils.getImage(useCamera: true);
+                  if (!context.mounted) return;
                   context.router.maybePop();
                   if (file != null) {
                     context.read<ProfileBloc>().add(
@@ -129,6 +130,7 @@ class ProfileImageBuilder extends StatelessWidget {
                 title: LocaleKeys.gallery,
                 onTap: () async {
                   File? file = await MediaUtils.getImage();
+                  if (!context.mounted) return;
                   context.router.maybePop();
                   if (file != null) {
                     context.read<ProfileBloc>().add(

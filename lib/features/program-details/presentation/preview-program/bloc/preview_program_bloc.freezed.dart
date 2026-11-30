@@ -12,7 +12,8 @@ part of 'preview_program_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$PreviewProgramEvent {
@@ -21,52 +22,47 @@ mixin _$PreviewProgramEvent {
     required TResult Function(String id, bool isGymVideo) started,
     required TResult Function(int newIndex) toggleIndex,
     required TResult Function(int newIndex) toggleWeekIndex,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(String id, bool isGymVideo)? started,
     TResult? Function(int newIndex)? toggleIndex,
     TResult? Function(int newIndex)? toggleWeekIndex,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(String id, bool isGymVideo)? started,
     TResult Function(int newIndex)? toggleIndex,
     TResult Function(int newIndex)? toggleWeekIndex,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_ToggleIndex value) toggleIndex,
     required TResult Function(_ToggleWeekIndex value) toggleWeekIndex,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_ToggleIndex value)? toggleIndex,
     TResult? Function(_ToggleWeekIndex value)? toggleWeekIndex,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     TResult Function(_ToggleIndex value)? toggleIndex,
     TResult Function(_ToggleWeekIndex value)? toggleWeekIndex,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $PreviewProgramEventCopyWith<$Res> {
   factory $PreviewProgramEventCopyWith(
-          PreviewProgramEvent value, $Res Function(PreviewProgramEvent) then) =
-      _$PreviewProgramEventCopyWithImpl<$Res, PreviewProgramEvent>;
+    PreviewProgramEvent value,
+    $Res Function(PreviewProgramEvent) then,
+  ) = _$PreviewProgramEventCopyWithImpl<$Res, PreviewProgramEvent>;
 }
 
 /// @nodoc
@@ -86,8 +82,9 @@ class _$PreviewProgramEventCopyWithImpl<$Res, $Val extends PreviewProgramEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String id, bool isGymVideo});
 }
@@ -97,27 +94,27 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$PreviewProgramEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of PreviewProgramEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? id = null,
-    Object? isGymVideo = null,
-  }) {
-    return _then(_$StartedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      null == isGymVideo
-          ? _value.isGymVideo
-          : isGymVideo // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+  $Res call({Object? id = null, Object? isGymVideo = null}) {
+    return _then(
+      _$StartedImpl(
+        null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        null == isGymVideo
+            ? _value.isGymVideo
+            : isGymVideo // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
@@ -227,8 +224,7 @@ class _$StartedImpl implements _Started {
 }
 
 abstract class _Started implements PreviewProgramEvent {
-  const factory _Started(final String id, final bool isGymVideo) =
-      _$StartedImpl;
+  const factory _Started(String id, bool isGymVideo) = _$StartedImpl;
 
   String get id;
   bool get isGymVideo;
@@ -243,8 +239,9 @@ abstract class _Started implements PreviewProgramEvent {
 /// @nodoc
 abstract class _$$ToggleIndexImplCopyWith<$Res> {
   factory _$$ToggleIndexImplCopyWith(
-          _$ToggleIndexImpl value, $Res Function(_$ToggleIndexImpl) then) =
-      __$$ToggleIndexImplCopyWithImpl<$Res>;
+    _$ToggleIndexImpl value,
+    $Res Function(_$ToggleIndexImpl) then,
+  ) = __$$ToggleIndexImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int newIndex});
 }
@@ -254,22 +251,23 @@ class __$$ToggleIndexImplCopyWithImpl<$Res>
     extends _$PreviewProgramEventCopyWithImpl<$Res, _$ToggleIndexImpl>
     implements _$$ToggleIndexImplCopyWith<$Res> {
   __$$ToggleIndexImplCopyWithImpl(
-      _$ToggleIndexImpl _value, $Res Function(_$ToggleIndexImpl) _then)
-      : super(_value, _then);
+    _$ToggleIndexImpl _value,
+    $Res Function(_$ToggleIndexImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of PreviewProgramEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? newIndex = null,
-  }) {
-    return _then(_$ToggleIndexImpl(
-      null == newIndex
-          ? _value.newIndex
-          : newIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? newIndex = null}) {
+    return _then(
+      _$ToggleIndexImpl(
+        null == newIndex
+            ? _value.newIndex
+            : newIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
@@ -376,7 +374,7 @@ class _$ToggleIndexImpl implements _ToggleIndex {
 }
 
 abstract class _ToggleIndex implements PreviewProgramEvent {
-  const factory _ToggleIndex(final int newIndex) = _$ToggleIndexImpl;
+  const factory _ToggleIndex(int newIndex) = _$ToggleIndexImpl;
 
   int get newIndex;
 
@@ -389,9 +387,10 @@ abstract class _ToggleIndex implements PreviewProgramEvent {
 
 /// @nodoc
 abstract class _$$ToggleWeekIndexImplCopyWith<$Res> {
-  factory _$$ToggleWeekIndexImplCopyWith(_$ToggleWeekIndexImpl value,
-          $Res Function(_$ToggleWeekIndexImpl) then) =
-      __$$ToggleWeekIndexImplCopyWithImpl<$Res>;
+  factory _$$ToggleWeekIndexImplCopyWith(
+    _$ToggleWeekIndexImpl value,
+    $Res Function(_$ToggleWeekIndexImpl) then,
+  ) = __$$ToggleWeekIndexImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int newIndex});
 }
@@ -401,22 +400,23 @@ class __$$ToggleWeekIndexImplCopyWithImpl<$Res>
     extends _$PreviewProgramEventCopyWithImpl<$Res, _$ToggleWeekIndexImpl>
     implements _$$ToggleWeekIndexImplCopyWith<$Res> {
   __$$ToggleWeekIndexImplCopyWithImpl(
-      _$ToggleWeekIndexImpl _value, $Res Function(_$ToggleWeekIndexImpl) _then)
-      : super(_value, _then);
+    _$ToggleWeekIndexImpl _value,
+    $Res Function(_$ToggleWeekIndexImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of PreviewProgramEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? newIndex = null,
-  }) {
-    return _then(_$ToggleWeekIndexImpl(
-      null == newIndex
-          ? _value.newIndex
-          : newIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? newIndex = null}) {
+    return _then(
+      _$ToggleWeekIndexImpl(
+        null == newIndex
+            ? _value.newIndex
+            : newIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
@@ -452,7 +452,9 @@ class _$ToggleWeekIndexImpl implements _ToggleWeekIndex {
   @pragma('vm:prefer-inline')
   _$$ToggleWeekIndexImplCopyWith<_$ToggleWeekIndexImpl> get copyWith =>
       __$$ToggleWeekIndexImplCopyWithImpl<_$ToggleWeekIndexImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
@@ -524,7 +526,7 @@ class _$ToggleWeekIndexImpl implements _ToggleWeekIndex {
 }
 
 abstract class _ToggleWeekIndex implements PreviewProgramEvent {
-  const factory _ToggleWeekIndex(final int newIndex) = _$ToggleWeekIndexImpl;
+  const factory _ToggleWeekIndex(int newIndex) = _$ToggleWeekIndexImpl;
 
   int get newIndex;
 
@@ -555,17 +557,19 @@ mixin _$PreviewProgramState {
 /// @nodoc
 abstract class $PreviewProgramStateCopyWith<$Res> {
   factory $PreviewProgramStateCopyWith(
-          PreviewProgramState value, $Res Function(PreviewProgramState) then) =
-      _$PreviewProgramStateCopyWithImpl<$Res, PreviewProgramState>;
+    PreviewProgramState value,
+    $Res Function(PreviewProgramState) then,
+  ) = _$PreviewProgramStateCopyWithImpl<$Res, PreviewProgramState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      ProgramModel? program,
-      int activeIndex,
-      String? errorMsg,
-      List<String> weeks,
-      int selectedWeekIndex,
-      bool gymVideo});
+  $Res call({
+    RequestState requestState,
+    ProgramModel? program,
+    int activeIndex,
+    String? errorMsg,
+    List<String> weeks,
+    int selectedWeekIndex,
+    bool gymVideo,
+  });
 
   $ProgramModelCopyWith<$Res>? get program;
 }
@@ -593,36 +597,38 @@ class _$PreviewProgramStateCopyWithImpl<$Res, $Val extends PreviewProgramState>
     Object? selectedWeekIndex = null,
     Object? gymVideo = null,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      program: freezed == program
-          ? _value.program
-          : program // ignore: cast_nullable_to_non_nullable
-              as ProgramModel?,
-      activeIndex: null == activeIndex
-          ? _value.activeIndex
-          : activeIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      weeks: null == weeks
-          ? _value.weeks
-          : weeks // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      selectedWeekIndex: null == selectedWeekIndex
-          ? _value.selectedWeekIndex
-          : selectedWeekIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      gymVideo: null == gymVideo
-          ? _value.gymVideo
-          : gymVideo // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        program: freezed == program
+            ? _value.program
+            : program // ignore: cast_nullable_to_non_nullable
+                  as ProgramModel?,
+        activeIndex: null == activeIndex
+            ? _value.activeIndex
+            : activeIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        weeks: null == weeks
+            ? _value.weeks
+            : weeks // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+        selectedWeekIndex: null == selectedWeekIndex
+            ? _value.selectedWeekIndex
+            : selectedWeekIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        gymVideo: null == gymVideo
+            ? _value.gymVideo
+            : gymVideo // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of PreviewProgramState
@@ -643,19 +649,21 @@ class _$PreviewProgramStateCopyWithImpl<$Res, $Val extends PreviewProgramState>
 /// @nodoc
 abstract class _$$PreviewProgramStateImplCopyWith<$Res>
     implements $PreviewProgramStateCopyWith<$Res> {
-  factory _$$PreviewProgramStateImplCopyWith(_$PreviewProgramStateImpl value,
-          $Res Function(_$PreviewProgramStateImpl) then) =
-      __$$PreviewProgramStateImplCopyWithImpl<$Res>;
+  factory _$$PreviewProgramStateImplCopyWith(
+    _$PreviewProgramStateImpl value,
+    $Res Function(_$PreviewProgramStateImpl) then,
+  ) = __$$PreviewProgramStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      ProgramModel? program,
-      int activeIndex,
-      String? errorMsg,
-      List<String> weeks,
-      int selectedWeekIndex,
-      bool gymVideo});
+  $Res call({
+    RequestState requestState,
+    ProgramModel? program,
+    int activeIndex,
+    String? errorMsg,
+    List<String> weeks,
+    int selectedWeekIndex,
+    bool gymVideo,
+  });
 
   @override
   $ProgramModelCopyWith<$Res>? get program;
@@ -665,9 +673,10 @@ abstract class _$$PreviewProgramStateImplCopyWith<$Res>
 class __$$PreviewProgramStateImplCopyWithImpl<$Res>
     extends _$PreviewProgramStateCopyWithImpl<$Res, _$PreviewProgramStateImpl>
     implements _$$PreviewProgramStateImplCopyWith<$Res> {
-  __$$PreviewProgramStateImplCopyWithImpl(_$PreviewProgramStateImpl _value,
-      $Res Function(_$PreviewProgramStateImpl) _then)
-      : super(_value, _then);
+  __$$PreviewProgramStateImplCopyWithImpl(
+    _$PreviewProgramStateImpl _value,
+    $Res Function(_$PreviewProgramStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of PreviewProgramState
   /// with the given fields replaced by the non-null parameter values.
@@ -682,51 +691,53 @@ class __$$PreviewProgramStateImplCopyWithImpl<$Res>
     Object? selectedWeekIndex = null,
     Object? gymVideo = null,
   }) {
-    return _then(_$PreviewProgramStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      program: freezed == program
-          ? _value.program
-          : program // ignore: cast_nullable_to_non_nullable
-              as ProgramModel?,
-      activeIndex: null == activeIndex
-          ? _value.activeIndex
-          : activeIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      weeks: null == weeks
-          ? _value._weeks
-          : weeks // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      selectedWeekIndex: null == selectedWeekIndex
-          ? _value.selectedWeekIndex
-          : selectedWeekIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      gymVideo: null == gymVideo
-          ? _value.gymVideo
-          : gymVideo // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+    return _then(
+      _$PreviewProgramStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        program: freezed == program
+            ? _value.program
+            : program // ignore: cast_nullable_to_non_nullable
+                  as ProgramModel?,
+        activeIndex: null == activeIndex
+            ? _value.activeIndex
+            : activeIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        weeks: null == weeks
+            ? _value._weeks
+            : weeks // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+        selectedWeekIndex: null == selectedWeekIndex
+            ? _value.selectedWeekIndex
+            : selectedWeekIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        gymVideo: null == gymVideo
+            ? _value.gymVideo
+            : gymVideo // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$PreviewProgramStateImpl implements _PreviewProgramState {
-  const _$PreviewProgramStateImpl(
-      {this.requestState = RequestState.init,
-      this.program,
-      this.activeIndex = 0,
-      this.errorMsg,
-      final List<String> weeks = const ["Week 1", "Week 2", "Week 3", "week 4"],
-      this.selectedWeekIndex = 0,
-      this.gymVideo = false})
-      : _weeks = weeks;
+  const _$PreviewProgramStateImpl({
+    this.requestState = RequestState.init,
+    this.program,
+    this.activeIndex = 0,
+    this.errorMsg,
+    List<String> weeks = const ["Week 1", "Week 2", "Week 3", "week 4"],
+    this.selectedWeekIndex = 0,
+    this.gymVideo = false,
+  }) : _weeks = weeks;
 
   @override
   @JsonKey()
@@ -780,14 +791,15 @@ class _$PreviewProgramStateImpl implements _PreviewProgramState {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      requestState,
-      program,
-      activeIndex,
-      errorMsg,
-      const DeepCollectionEquality().hash(_weeks),
-      selectedWeekIndex,
-      gymVideo);
+    runtimeType,
+    requestState,
+    program,
+    activeIndex,
+    errorMsg,
+    const DeepCollectionEquality().hash(_weeks),
+    selectedWeekIndex,
+    gymVideo,
+  );
 
   /// Create a copy of PreviewProgramState
   /// with the given fields replaced by the non-null parameter values.
@@ -796,18 +808,21 @@ class _$PreviewProgramStateImpl implements _PreviewProgramState {
   @pragma('vm:prefer-inline')
   _$$PreviewProgramStateImplCopyWith<_$PreviewProgramStateImpl> get copyWith =>
       __$$PreviewProgramStateImplCopyWithImpl<_$PreviewProgramStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _PreviewProgramState implements PreviewProgramState {
-  const factory _PreviewProgramState(
-      {final RequestState requestState,
-      final ProgramModel? program,
-      final int activeIndex,
-      final String? errorMsg,
-      final List<String> weeks,
-      final int selectedWeekIndex,
-      final bool gymVideo}) = _$PreviewProgramStateImpl;
+  const factory _PreviewProgramState({
+    RequestState requestState,
+    ProgramModel? program,
+    int activeIndex,
+    String? errorMsg,
+    List<String> weeks,
+    int selectedWeekIndex,
+    bool gymVideo,
+  }) = _$PreviewProgramStateImpl;
 
   @override
   RequestState get requestState;

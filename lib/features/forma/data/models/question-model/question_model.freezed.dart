@@ -12,7 +12,8 @@ part of 'question_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 QuestionModel _$QuestionModelFromJson(Map<String, dynamic> json) {
   return _QuestionModel.fromJson(json);
@@ -38,14 +39,16 @@ mixin _$QuestionModel {
 /// @nodoc
 abstract class $QuestionModelCopyWith<$Res> {
   factory $QuestionModelCopyWith(
-          QuestionModel value, $Res Function(QuestionModel) then) =
-      _$QuestionModelCopyWithImpl<$Res, QuestionModel>;
+    QuestionModel value,
+    $Res Function(QuestionModel) then,
+  ) = _$QuestionModelCopyWithImpl<$Res, QuestionModel>;
   @useResult
-  $Res call(
-      {int? id,
-      String? questionText,
-      String? questiondesc,
-      List<ChoiceModel> choices});
+  $Res call({
+    int? id,
+    String? questionText,
+    String? questiondesc,
+    List<ChoiceModel> choices,
+  });
 }
 
 /// @nodoc
@@ -68,24 +71,26 @@ class _$QuestionModelCopyWithImpl<$Res, $Val extends QuestionModel>
     Object? questiondesc = freezed,
     Object? choices = null,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      questionText: freezed == questionText
-          ? _value.questionText
-          : questionText // ignore: cast_nullable_to_non_nullable
-              as String?,
-      questiondesc: freezed == questiondesc
-          ? _value.questiondesc
-          : questiondesc // ignore: cast_nullable_to_non_nullable
-              as String?,
-      choices: null == choices
-          ? _value.choices
-          : choices // ignore: cast_nullable_to_non_nullable
-              as List<ChoiceModel>,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        questionText: freezed == questionText
+            ? _value.questionText
+            : questionText // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        questiondesc: freezed == questiondesc
+            ? _value.questiondesc
+            : questiondesc // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        choices: null == choices
+            ? _value.choices
+            : choices // ignore: cast_nullable_to_non_nullable
+                  as List<ChoiceModel>,
+      ) as $Val,
+    );
   }
 }
 
@@ -93,15 +98,17 @@ class _$QuestionModelCopyWithImpl<$Res, $Val extends QuestionModel>
 abstract class _$$QuestionModelImplCopyWith<$Res>
     implements $QuestionModelCopyWith<$Res> {
   factory _$$QuestionModelImplCopyWith(
-          _$QuestionModelImpl value, $Res Function(_$QuestionModelImpl) then) =
-      __$$QuestionModelImplCopyWithImpl<$Res>;
+    _$QuestionModelImpl value,
+    $Res Function(_$QuestionModelImpl) then,
+  ) = __$$QuestionModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {int? id,
-      String? questionText,
-      String? questiondesc,
-      List<ChoiceModel> choices});
+  $Res call({
+    int? id,
+    String? questionText,
+    String? questiondesc,
+    List<ChoiceModel> choices,
+  });
 }
 
 /// @nodoc
@@ -109,8 +116,9 @@ class __$$QuestionModelImplCopyWithImpl<$Res>
     extends _$QuestionModelCopyWithImpl<$Res, _$QuestionModelImpl>
     implements _$$QuestionModelImplCopyWith<$Res> {
   __$$QuestionModelImplCopyWithImpl(
-      _$QuestionModelImpl _value, $Res Function(_$QuestionModelImpl) _then)
-      : super(_value, _then);
+    _$QuestionModelImpl _value,
+    $Res Function(_$QuestionModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of QuestionModel
   /// with the given fields replaced by the non-null parameter values.
@@ -122,37 +130,39 @@ class __$$QuestionModelImplCopyWithImpl<$Res>
     Object? questiondesc = freezed,
     Object? choices = null,
   }) {
-    return _then(_$QuestionModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      questionText: freezed == questionText
-          ? _value.questionText
-          : questionText // ignore: cast_nullable_to_non_nullable
-              as String?,
-      questiondesc: freezed == questiondesc
-          ? _value.questiondesc
-          : questiondesc // ignore: cast_nullable_to_non_nullable
-              as String?,
-      choices: null == choices
-          ? _value._choices
-          : choices // ignore: cast_nullable_to_non_nullable
-              as List<ChoiceModel>,
-    ));
+    return _then(
+      _$QuestionModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        questionText: freezed == questionText
+            ? _value.questionText
+            : questionText // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        questiondesc: freezed == questiondesc
+            ? _value.questiondesc
+            : questiondesc // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        choices: null == choices
+            ? _value._choices
+            : choices // ignore: cast_nullable_to_non_nullable
+                  as List<ChoiceModel>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$QuestionModelImpl extends _QuestionModel {
-  const _$QuestionModelImpl(
-      {this.id,
-      this.questionText,
-      this.questiondesc,
-      final List<ChoiceModel> choices = const []})
-      : _choices = choices,
-        super._();
+  const _$QuestionModelImpl({
+    this.id,
+    this.questionText,
+    this.questiondesc,
+    List<ChoiceModel> choices = const [],
+  }) : _choices = choices,
+       super._();
 
   factory _$QuestionModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$QuestionModelImplFromJson(json);
@@ -192,8 +202,13 @@ class _$QuestionModelImpl extends _QuestionModel {
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, id, questionText, questiondesc,
-      const DeepCollectionEquality().hash(_choices));
+  int get hashCode => Object.hash(
+    runtimeType,
+    id,
+    questionText,
+    questiondesc,
+    const DeepCollectionEquality().hash(_choices),
+  );
 
   /// Create a copy of QuestionModel
   /// with the given fields replaced by the non-null parameter values.
@@ -205,18 +220,17 @@ class _$QuestionModelImpl extends _QuestionModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$QuestionModelImplToJson(
-      this,
-    );
+    return _$$QuestionModelImplToJson(this);
   }
 }
 
 abstract class _QuestionModel extends QuestionModel {
-  const factory _QuestionModel(
-      {final int? id,
-      final String? questionText,
-      final String? questiondesc,
-      final List<ChoiceModel> choices}) = _$QuestionModelImpl;
+  const factory _QuestionModel({
+    int? id,
+    String? questionText,
+    String? questiondesc,
+    List<ChoiceModel> choices,
+  }) = _$QuestionModelImpl;
   const _QuestionModel._() : super._();
 
   factory _QuestionModel.fromJson(Map<String, dynamic> json) =
@@ -261,8 +275,9 @@ mixin _$ChoiceModel {
 /// @nodoc
 abstract class $ChoiceModelCopyWith<$Res> {
   factory $ChoiceModelCopyWith(
-          ChoiceModel value, $Res Function(ChoiceModel) then) =
-      _$ChoiceModelCopyWithImpl<$Res, ChoiceModel>;
+    ChoiceModel value,
+    $Res Function(ChoiceModel) then,
+  ) = _$ChoiceModelCopyWithImpl<$Res, ChoiceModel>;
   @useResult
   $Res call({int? id, String? answerText});
 }
@@ -281,20 +296,19 @@ class _$ChoiceModelCopyWithImpl<$Res, $Val extends ChoiceModel>
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? id = freezed,
-    Object? answerText = freezed,
-  }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      answerText: freezed == answerText
-          ? _value.answerText
-          : answerText // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+  $Res call({Object? id = freezed, Object? answerText = freezed}) {
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        answerText: freezed == answerText
+            ? _value.answerText
+            : answerText // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -302,8 +316,9 @@ class _$ChoiceModelCopyWithImpl<$Res, $Val extends ChoiceModel>
 abstract class _$$ChoiceModelImplCopyWith<$Res>
     implements $ChoiceModelCopyWith<$Res> {
   factory _$$ChoiceModelImplCopyWith(
-          _$ChoiceModelImpl value, $Res Function(_$ChoiceModelImpl) then) =
-      __$$ChoiceModelImplCopyWithImpl<$Res>;
+    _$ChoiceModelImpl value,
+    $Res Function(_$ChoiceModelImpl) then,
+  ) = __$$ChoiceModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int? id, String? answerText});
@@ -314,27 +329,27 @@ class __$$ChoiceModelImplCopyWithImpl<$Res>
     extends _$ChoiceModelCopyWithImpl<$Res, _$ChoiceModelImpl>
     implements _$$ChoiceModelImplCopyWith<$Res> {
   __$$ChoiceModelImplCopyWithImpl(
-      _$ChoiceModelImpl _value, $Res Function(_$ChoiceModelImpl) _then)
-      : super(_value, _then);
+    _$ChoiceModelImpl _value,
+    $Res Function(_$ChoiceModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ChoiceModel
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? id = freezed,
-    Object? answerText = freezed,
-  }) {
-    return _then(_$ChoiceModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int?,
-      answerText: freezed == answerText
-          ? _value.answerText
-          : answerText // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+  $Res call({Object? id = freezed, Object? answerText = freezed}) {
+    return _then(
+      _$ChoiceModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        answerText: freezed == answerText
+            ? _value.answerText
+            : answerText // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
@@ -380,15 +395,12 @@ class _$ChoiceModelImpl extends _ChoiceModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ChoiceModelImplToJson(
-      this,
-    );
+    return _$$ChoiceModelImplToJson(this);
   }
 }
 
 abstract class _ChoiceModel extends ChoiceModel {
-  const factory _ChoiceModel({final int? id, final String? answerText}) =
-      _$ChoiceModelImpl;
+  const factory _ChoiceModel({int? id, String? answerText}) = _$ChoiceModelImpl;
   const _ChoiceModel._() : super._();
 
   factory _ChoiceModel.fromJson(Map<String, dynamic> json) =

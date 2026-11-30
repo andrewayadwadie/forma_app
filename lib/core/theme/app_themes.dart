@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_colors.dart';
 
@@ -12,8 +12,7 @@ abstract class AppThemes {
     appBarTheme: const AppBarTheme(
       shadowColor: tabBarShadow,
     ),
-    dialogBackgroundColor: Colors.white,
-    tabBarTheme: TabBarTheme(
+    tabBarTheme: TabBarThemeData(
       labelColor: Colors.pink[800],
       labelStyle: TextStyle(color: Colors.pink[800]),
       indicator: const UnderlineTabIndicator(
@@ -24,9 +23,8 @@ abstract class AppThemes {
       shape: CircleBorder(),
       backgroundColor: AppColors.secondaryColor,
     ),
-    colorScheme: ColorScheme.fromSwatch()
-        .copyWith(secondary: Colors.cyan[600]) // deprecated,
-    ,
+    dialogTheme: const DialogThemeData(backgroundColor: Colors.white),
+    colorScheme: ColorScheme.fromSwatch().copyWith(secondary: Colors.cyan[600]),
   );
   static ThemeData darkTheme = ThemeData(
     brightness: Brightness.dark,

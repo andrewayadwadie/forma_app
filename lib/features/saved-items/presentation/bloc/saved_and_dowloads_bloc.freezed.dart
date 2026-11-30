@@ -12,7 +12,8 @@ part of 'saved_and_dowloads_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$SavedAndDowloadsEvent {
@@ -21,57 +22,54 @@ mixin _$SavedAndDowloadsEvent {
     required TResult Function() started,
     required TResult Function() getSavedItems,
     required TResult Function() getDownloadItems,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function()? getSavedItems,
     TResult? Function()? getDownloadItems,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function()? getSavedItems,
     TResult Function()? getDownloadItems,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_GetSavedItems value) getSavedItems,
     required TResult Function(_GetDownloadItems value) getDownloadItems,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_GetSavedItems value)? getSavedItems,
     TResult? Function(_GetDownloadItems value)? getDownloadItems,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     TResult Function(_GetSavedItems value)? getSavedItems,
     TResult Function(_GetDownloadItems value)? getDownloadItems,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $SavedAndDowloadsEventCopyWith<$Res> {
-  factory $SavedAndDowloadsEventCopyWith(SavedAndDowloadsEvent value,
-          $Res Function(SavedAndDowloadsEvent) then) =
-      _$SavedAndDowloadsEventCopyWithImpl<$Res, SavedAndDowloadsEvent>;
+  factory $SavedAndDowloadsEventCopyWith(
+    SavedAndDowloadsEvent value,
+    $Res Function(SavedAndDowloadsEvent) then,
+  ) = _$SavedAndDowloadsEventCopyWithImpl<$Res, SavedAndDowloadsEvent>;
 }
 
 /// @nodoc
-class _$SavedAndDowloadsEventCopyWithImpl<$Res,
-        $Val extends SavedAndDowloadsEvent>
+class _$SavedAndDowloadsEventCopyWithImpl<
+  $Res,
+  $Val extends SavedAndDowloadsEvent
+>
     implements $SavedAndDowloadsEventCopyWith<$Res> {
   _$SavedAndDowloadsEventCopyWithImpl(this._value, this._then);
 
@@ -87,8 +85,9 @@ class _$SavedAndDowloadsEventCopyWithImpl<$Res,
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -96,8 +95,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$SavedAndDowloadsEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SavedAndDowloadsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -198,8 +198,9 @@ abstract class _Started implements SavedAndDowloadsEvent {
 /// @nodoc
 abstract class _$$GetSavedItemsImplCopyWith<$Res> {
   factory _$$GetSavedItemsImplCopyWith(
-          _$GetSavedItemsImpl value, $Res Function(_$GetSavedItemsImpl) then) =
-      __$$GetSavedItemsImplCopyWithImpl<$Res>;
+    _$GetSavedItemsImpl value,
+    $Res Function(_$GetSavedItemsImpl) then,
+  ) = __$$GetSavedItemsImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -207,8 +208,9 @@ class __$$GetSavedItemsImplCopyWithImpl<$Res>
     extends _$SavedAndDowloadsEventCopyWithImpl<$Res, _$GetSavedItemsImpl>
     implements _$$GetSavedItemsImplCopyWith<$Res> {
   __$$GetSavedItemsImplCopyWithImpl(
-      _$GetSavedItemsImpl _value, $Res Function(_$GetSavedItemsImpl) _then)
-      : super(_value, _then);
+    _$GetSavedItemsImpl _value,
+    $Res Function(_$GetSavedItemsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SavedAndDowloadsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -308,18 +310,20 @@ abstract class _GetSavedItems implements SavedAndDowloadsEvent {
 
 /// @nodoc
 abstract class _$$GetDownloadItemsImplCopyWith<$Res> {
-  factory _$$GetDownloadItemsImplCopyWith(_$GetDownloadItemsImpl value,
-          $Res Function(_$GetDownloadItemsImpl) then) =
-      __$$GetDownloadItemsImplCopyWithImpl<$Res>;
+  factory _$$GetDownloadItemsImplCopyWith(
+    _$GetDownloadItemsImpl value,
+    $Res Function(_$GetDownloadItemsImpl) then,
+  ) = __$$GetDownloadItemsImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$GetDownloadItemsImplCopyWithImpl<$Res>
     extends _$SavedAndDowloadsEventCopyWithImpl<$Res, _$GetDownloadItemsImpl>
     implements _$$GetDownloadItemsImplCopyWith<$Res> {
-  __$$GetDownloadItemsImplCopyWithImpl(_$GetDownloadItemsImpl _value,
-      $Res Function(_$GetDownloadItemsImpl) _then)
-      : super(_value, _then);
+  __$$GetDownloadItemsImplCopyWithImpl(
+    _$GetDownloadItemsImpl _value,
+    $Res Function(_$GetDownloadItemsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SavedAndDowloadsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -433,20 +437,24 @@ mixin _$SavedAndDowloadsState {
 
 /// @nodoc
 abstract class $SavedAndDowloadsStateCopyWith<$Res> {
-  factory $SavedAndDowloadsStateCopyWith(SavedAndDowloadsState value,
-          $Res Function(SavedAndDowloadsState) then) =
-      _$SavedAndDowloadsStateCopyWithImpl<$Res, SavedAndDowloadsState>;
+  factory $SavedAndDowloadsStateCopyWith(
+    SavedAndDowloadsState value,
+    $Res Function(SavedAndDowloadsState) then,
+  ) = _$SavedAndDowloadsStateCopyWithImpl<$Res, SavedAndDowloadsState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      List<DayModel> savedItems,
-      List<DayModel> dowloadItems,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    List<DayModel> savedItems,
+    List<DayModel> dowloadItems,
+    String? errorMsg,
+  });
 }
 
 /// @nodoc
-class _$SavedAndDowloadsStateCopyWithImpl<$Res,
-        $Val extends SavedAndDowloadsState>
+class _$SavedAndDowloadsStateCopyWithImpl<
+  $Res,
+  $Val extends SavedAndDowloadsState
+>
     implements $SavedAndDowloadsStateCopyWith<$Res> {
   _$SavedAndDowloadsStateCopyWithImpl(this._value, this._then);
 
@@ -465,24 +473,26 @@ class _$SavedAndDowloadsStateCopyWithImpl<$Res,
     Object? dowloadItems = null,
     Object? errorMsg = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      savedItems: null == savedItems
-          ? _value.savedItems
-          : savedItems // ignore: cast_nullable_to_non_nullable
-              as List<DayModel>,
-      dowloadItems: null == dowloadItems
-          ? _value.dowloadItems
-          : dowloadItems // ignore: cast_nullable_to_non_nullable
-              as List<DayModel>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        savedItems: null == savedItems
+            ? _value.savedItems
+            : savedItems // ignore: cast_nullable_to_non_nullable
+                  as List<DayModel>,
+        dowloadItems: null == dowloadItems
+            ? _value.dowloadItems
+            : dowloadItems // ignore: cast_nullable_to_non_nullable
+                  as List<DayModel>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -490,26 +500,28 @@ class _$SavedAndDowloadsStateCopyWithImpl<$Res,
 abstract class _$$SavedAndDowloadsStateImplCopyWith<$Res>
     implements $SavedAndDowloadsStateCopyWith<$Res> {
   factory _$$SavedAndDowloadsStateImplCopyWith(
-          _$SavedAndDowloadsStateImpl value,
-          $Res Function(_$SavedAndDowloadsStateImpl) then) =
-      __$$SavedAndDowloadsStateImplCopyWithImpl<$Res>;
+    _$SavedAndDowloadsStateImpl value,
+    $Res Function(_$SavedAndDowloadsStateImpl) then,
+  ) = __$$SavedAndDowloadsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      List<DayModel> savedItems,
-      List<DayModel> dowloadItems,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    List<DayModel> savedItems,
+    List<DayModel> dowloadItems,
+    String? errorMsg,
+  });
 }
 
 /// @nodoc
 class __$$SavedAndDowloadsStateImplCopyWithImpl<$Res>
-    extends _$SavedAndDowloadsStateCopyWithImpl<$Res,
-        _$SavedAndDowloadsStateImpl>
+    extends
+        _$SavedAndDowloadsStateCopyWithImpl<$Res, _$SavedAndDowloadsStateImpl>
     implements _$$SavedAndDowloadsStateImplCopyWith<$Res> {
-  __$$SavedAndDowloadsStateImplCopyWithImpl(_$SavedAndDowloadsStateImpl _value,
-      $Res Function(_$SavedAndDowloadsStateImpl) _then)
-      : super(_value, _then);
+  __$$SavedAndDowloadsStateImplCopyWithImpl(
+    _$SavedAndDowloadsStateImpl _value,
+    $Res Function(_$SavedAndDowloadsStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SavedAndDowloadsState
   /// with the given fields replaced by the non-null parameter values.
@@ -521,37 +533,39 @@ class __$$SavedAndDowloadsStateImplCopyWithImpl<$Res>
     Object? dowloadItems = null,
     Object? errorMsg = freezed,
   }) {
-    return _then(_$SavedAndDowloadsStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      savedItems: null == savedItems
-          ? _value._savedItems
-          : savedItems // ignore: cast_nullable_to_non_nullable
-              as List<DayModel>,
-      dowloadItems: null == dowloadItems
-          ? _value._dowloadItems
-          : dowloadItems // ignore: cast_nullable_to_non_nullable
-              as List<DayModel>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$SavedAndDowloadsStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        savedItems: null == savedItems
+            ? _value._savedItems
+            : savedItems // ignore: cast_nullable_to_non_nullable
+                  as List<DayModel>,
+        dowloadItems: null == dowloadItems
+            ? _value._dowloadItems
+            : dowloadItems // ignore: cast_nullable_to_non_nullable
+                  as List<DayModel>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$SavedAndDowloadsStateImpl implements _SavedAndDowloadsState {
-  const _$SavedAndDowloadsStateImpl(
-      {this.requestState = RequestState.init,
-      final List<DayModel> savedItems = const [],
-      final List<DayModel> dowloadItems = const [],
-      this.errorMsg})
-      : _savedItems = savedItems,
-        _dowloadItems = dowloadItems;
+  const _$SavedAndDowloadsStateImpl({
+    this.requestState = RequestState.init,
+    List<DayModel> savedItems = const [],
+    List<DayModel> dowloadItems = const [],
+    this.errorMsg,
+  }) : _savedItems = savedItems,
+       _dowloadItems = dowloadItems;
 
   @override
   @JsonKey()
@@ -589,21 +603,26 @@ class _$SavedAndDowloadsStateImpl implements _SavedAndDowloadsState {
             other is _$SavedAndDowloadsStateImpl &&
             (identical(other.requestState, requestState) ||
                 other.requestState == requestState) &&
-            const DeepCollectionEquality()
-                .equals(other._savedItems, _savedItems) &&
-            const DeepCollectionEquality()
-                .equals(other._dowloadItems, _dowloadItems) &&
+            const DeepCollectionEquality().equals(
+              other._savedItems,
+              _savedItems,
+            ) &&
+            const DeepCollectionEquality().equals(
+              other._dowloadItems,
+              _dowloadItems,
+            ) &&
             (identical(other.errorMsg, errorMsg) ||
                 other.errorMsg == errorMsg));
   }
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      requestState,
-      const DeepCollectionEquality().hash(_savedItems),
-      const DeepCollectionEquality().hash(_dowloadItems),
-      errorMsg);
+    runtimeType,
+    requestState,
+    const DeepCollectionEquality().hash(_savedItems),
+    const DeepCollectionEquality().hash(_dowloadItems),
+    errorMsg,
+  );
 
   /// Create a copy of SavedAndDowloadsState
   /// with the given fields replaced by the non-null parameter values.
@@ -611,16 +630,20 @@ class _$SavedAndDowloadsStateImpl implements _SavedAndDowloadsState {
   @override
   @pragma('vm:prefer-inline')
   _$$SavedAndDowloadsStateImplCopyWith<_$SavedAndDowloadsStateImpl>
-      get copyWith => __$$SavedAndDowloadsStateImplCopyWithImpl<
-          _$SavedAndDowloadsStateImpl>(this, _$identity);
+  get copyWith =>
+      __$$SavedAndDowloadsStateImplCopyWithImpl<_$SavedAndDowloadsStateImpl>(
+        this,
+        _$identity,
+      );
 }
 
 abstract class _SavedAndDowloadsState implements SavedAndDowloadsState {
-  const factory _SavedAndDowloadsState(
-      {final RequestState requestState,
-      final List<DayModel> savedItems,
-      final List<DayModel> dowloadItems,
-      final String? errorMsg}) = _$SavedAndDowloadsStateImpl;
+  const factory _SavedAndDowloadsState({
+    RequestState requestState,
+    List<DayModel> savedItems,
+    List<DayModel> dowloadItems,
+    String? errorMsg,
+  }) = _$SavedAndDowloadsStateImpl;
 
   @override
   RequestState get requestState;
@@ -636,5 +659,5 @@ abstract class _SavedAndDowloadsState implements SavedAndDowloadsState {
   @override
   @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SavedAndDowloadsStateImplCopyWith<_$SavedAndDowloadsStateImpl>
-      get copyWith => throw _privateConstructorUsedError;
+  get copyWith => throw _privateConstructorUsedError;
 }

@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import '../../constants/app_icons.dart';
@@ -45,7 +45,8 @@ class _NoConnectionScreenState extends State<NoConnectionScreen>
             SvgPicture.asset(
               AppImages.logo,
               width: 140.w,
-              color: Colors.black,
+              colorFilter:
+                  const ColorFilter.mode(Colors.black, BlendMode.srcIn),
               height: 30.h,
             ),
             Gif(

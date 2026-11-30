@@ -12,10 +12,12 @@ part of 'subscription_workout_completed.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 SubscriptionWorkoutCompleted _$SubscriptionWorkoutCompletedFromJson(
-    Map<String, dynamic> json) {
+  Map<String, dynamic> json,
+) {
   return _SubscriptionWorkoutCompleted.fromJson(json);
 }
 
@@ -37,30 +39,36 @@ mixin _$SubscriptionWorkoutCompleted {
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
   $SubscriptionWorkoutCompletedCopyWith<SubscriptionWorkoutCompleted>
-      get copyWith => throw _privateConstructorUsedError;
+  get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $SubscriptionWorkoutCompletedCopyWith<$Res> {
   factory $SubscriptionWorkoutCompletedCopyWith(
-          SubscriptionWorkoutCompleted value,
-          $Res Function(SubscriptionWorkoutCompleted) then) =
-      _$SubscriptionWorkoutCompletedCopyWithImpl<$Res,
-          SubscriptionWorkoutCompleted>;
+    SubscriptionWorkoutCompleted value,
+    $Res Function(SubscriptionWorkoutCompleted) then,
+  ) =
+      _$SubscriptionWorkoutCompletedCopyWithImpl<
+        $Res,
+        SubscriptionWorkoutCompleted
+      >;
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String id,
-      int weekNumber,
-      int dayNumber,
-      int circuitIndex,
-      int workoutIndex,
-      bool isCompleted,
-      List<SubscriptionSet>? sets});
+  $Res call({
+    @JsonKey(name: "_id") String id,
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    bool isCompleted,
+    List<SubscriptionSet>? sets,
+  });
 }
 
 /// @nodoc
-class _$SubscriptionWorkoutCompletedCopyWithImpl<$Res,
-        $Val extends SubscriptionWorkoutCompleted>
+class _$SubscriptionWorkoutCompletedCopyWithImpl<
+  $Res,
+  $Val extends SubscriptionWorkoutCompleted
+>
     implements $SubscriptionWorkoutCompletedCopyWith<$Res> {
   _$SubscriptionWorkoutCompletedCopyWithImpl(this._value, this._then);
 
@@ -82,36 +90,38 @@ class _$SubscriptionWorkoutCompletedCopyWithImpl<$Res,
     Object? isCompleted = null,
     Object? sets = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      weekNumber: null == weekNumber
-          ? _value.weekNumber
-          : weekNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      dayNumber: null == dayNumber
-          ? _value.dayNumber
-          : dayNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      circuitIndex: null == circuitIndex
-          ? _value.circuitIndex
-          : circuitIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      workoutIndex: null == workoutIndex
-          ? _value.workoutIndex
-          : workoutIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      isCompleted: null == isCompleted
-          ? _value.isCompleted
-          : isCompleted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      sets: freezed == sets
-          ? _value.sets
-          : sets // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionSet>?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        weekNumber: null == weekNumber
+            ? _value.weekNumber
+            : weekNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        dayNumber: null == dayNumber
+            ? _value.dayNumber
+            : dayNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        circuitIndex: null == circuitIndex
+            ? _value.circuitIndex
+            : circuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        workoutIndex: null == workoutIndex
+            ? _value.workoutIndex
+            : workoutIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        isCompleted: null == isCompleted
+            ? _value.isCompleted
+            : isCompleted // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        sets: freezed == sets
+            ? _value.sets
+            : sets // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionSet>?,
+      ) as $Val,
+    );
   }
 }
 
@@ -119,30 +129,34 @@ class _$SubscriptionWorkoutCompletedCopyWithImpl<$Res,
 abstract class _$$SubscriptionWorkoutCompletedImplCopyWith<$Res>
     implements $SubscriptionWorkoutCompletedCopyWith<$Res> {
   factory _$$SubscriptionWorkoutCompletedImplCopyWith(
-          _$SubscriptionWorkoutCompletedImpl value,
-          $Res Function(_$SubscriptionWorkoutCompletedImpl) then) =
-      __$$SubscriptionWorkoutCompletedImplCopyWithImpl<$Res>;
+    _$SubscriptionWorkoutCompletedImpl value,
+    $Res Function(_$SubscriptionWorkoutCompletedImpl) then,
+  ) = __$$SubscriptionWorkoutCompletedImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String id,
-      int weekNumber,
-      int dayNumber,
-      int circuitIndex,
-      int workoutIndex,
-      bool isCompleted,
-      List<SubscriptionSet>? sets});
+  $Res call({
+    @JsonKey(name: "_id") String id,
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    bool isCompleted,
+    List<SubscriptionSet>? sets,
+  });
 }
 
 /// @nodoc
 class __$$SubscriptionWorkoutCompletedImplCopyWithImpl<$Res>
-    extends _$SubscriptionWorkoutCompletedCopyWithImpl<$Res,
-        _$SubscriptionWorkoutCompletedImpl>
+    extends
+        _$SubscriptionWorkoutCompletedCopyWithImpl<
+          $Res,
+          _$SubscriptionWorkoutCompletedImpl
+        >
     implements _$$SubscriptionWorkoutCompletedImplCopyWith<$Res> {
   __$$SubscriptionWorkoutCompletedImplCopyWithImpl(
-      _$SubscriptionWorkoutCompletedImpl _value,
-      $Res Function(_$SubscriptionWorkoutCompletedImpl) _then)
-      : super(_value, _then);
+    _$SubscriptionWorkoutCompletedImpl _value,
+    $Res Function(_$SubscriptionWorkoutCompletedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SubscriptionWorkoutCompleted
   /// with the given fields replaced by the non-null parameter values.
@@ -157,56 +171,58 @@ class __$$SubscriptionWorkoutCompletedImplCopyWithImpl<$Res>
     Object? isCompleted = null,
     Object? sets = freezed,
   }) {
-    return _then(_$SubscriptionWorkoutCompletedImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      weekNumber: null == weekNumber
-          ? _value.weekNumber
-          : weekNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      dayNumber: null == dayNumber
-          ? _value.dayNumber
-          : dayNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-      circuitIndex: null == circuitIndex
-          ? _value.circuitIndex
-          : circuitIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      workoutIndex: null == workoutIndex
-          ? _value.workoutIndex
-          : workoutIndex // ignore: cast_nullable_to_non_nullable
-              as int,
-      isCompleted: null == isCompleted
-          ? _value.isCompleted
-          : isCompleted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      sets: freezed == sets
-          ? _value._sets
-          : sets // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionSet>?,
-    ));
+    return _then(
+      _$SubscriptionWorkoutCompletedImpl(
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        weekNumber: null == weekNumber
+            ? _value.weekNumber
+            : weekNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        dayNumber: null == dayNumber
+            ? _value.dayNumber
+            : dayNumber // ignore: cast_nullable_to_non_nullable
+                  as int,
+        circuitIndex: null == circuitIndex
+            ? _value.circuitIndex
+            : circuitIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        workoutIndex: null == workoutIndex
+            ? _value.workoutIndex
+            : workoutIndex // ignore: cast_nullable_to_non_nullable
+                  as int,
+        isCompleted: null == isCompleted
+            ? _value.isCompleted
+            : isCompleted // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        sets: freezed == sets
+            ? _value._sets
+            : sets // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionSet>?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$SubscriptionWorkoutCompletedImpl extends _SubscriptionWorkoutCompleted {
-  const _$SubscriptionWorkoutCompletedImpl(
-      {@JsonKey(name: "_id") required this.id,
-      this.weekNumber = 0,
-      this.dayNumber = 0,
-      this.circuitIndex = 0,
-      this.workoutIndex = 0,
-      this.isCompleted = true,
-      final List<SubscriptionSet>? sets})
-      : _sets = sets,
-        super._();
+  const _$SubscriptionWorkoutCompletedImpl({
+    @JsonKey(name: "_id") required this.id,
+    this.weekNumber = 0,
+    this.dayNumber = 0,
+    this.circuitIndex = 0,
+    this.workoutIndex = 0,
+    this.isCompleted = true,
+    List<SubscriptionSet>? sets,
+  }) : _sets = sets,
+       super._();
 
   factory _$SubscriptionWorkoutCompletedImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$SubscriptionWorkoutCompletedImplFromJson(json);
+    Map<String, dynamic> json,
+  ) => _$$SubscriptionWorkoutCompletedImplFromJson(json);
 
   @override
   @JsonKey(name: "_id")
@@ -263,14 +279,15 @@ class _$SubscriptionWorkoutCompletedImpl extends _SubscriptionWorkoutCompleted {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      weekNumber,
-      dayNumber,
-      circuitIndex,
-      workoutIndex,
-      isCompleted,
-      const DeepCollectionEquality().hash(_sets));
+    runtimeType,
+    id,
+    weekNumber,
+    dayNumber,
+    circuitIndex,
+    workoutIndex,
+    isCompleted,
+    const DeepCollectionEquality().hash(_sets),
+  );
 
   /// Create a copy of SubscriptionWorkoutCompleted
   /// with the given fields replaced by the non-null parameter values.
@@ -278,28 +295,30 @@ class _$SubscriptionWorkoutCompletedImpl extends _SubscriptionWorkoutCompleted {
   @override
   @pragma('vm:prefer-inline')
   _$$SubscriptionWorkoutCompletedImplCopyWith<
-          _$SubscriptionWorkoutCompletedImpl>
-      get copyWith => __$$SubscriptionWorkoutCompletedImplCopyWithImpl<
-          _$SubscriptionWorkoutCompletedImpl>(this, _$identity);
+    _$SubscriptionWorkoutCompletedImpl
+  >
+  get copyWith =>
+      __$$SubscriptionWorkoutCompletedImplCopyWithImpl<
+        _$SubscriptionWorkoutCompletedImpl
+      >(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$SubscriptionWorkoutCompletedImplToJson(
-      this,
-    );
+    return _$$SubscriptionWorkoutCompletedImplToJson(this);
   }
 }
 
 abstract class _SubscriptionWorkoutCompleted
     extends SubscriptionWorkoutCompleted {
-  const factory _SubscriptionWorkoutCompleted(
-      {@JsonKey(name: "_id") required final String id,
-      final int weekNumber,
-      final int dayNumber,
-      final int circuitIndex,
-      final int workoutIndex,
-      final bool isCompleted,
-      final List<SubscriptionSet>? sets}) = _$SubscriptionWorkoutCompletedImpl;
+  const factory _SubscriptionWorkoutCompleted({
+    @JsonKey(name: "_id") required String id,
+    int weekNumber,
+    int dayNumber,
+    int circuitIndex,
+    int workoutIndex,
+    bool isCompleted,
+    List<SubscriptionSet>? sets,
+  }) = _$SubscriptionWorkoutCompletedImpl;
   const _SubscriptionWorkoutCompleted._() : super._();
 
   factory _SubscriptionWorkoutCompleted.fromJson(Map<String, dynamic> json) =
@@ -326,6 +345,7 @@ abstract class _SubscriptionWorkoutCompleted
   @override
   @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SubscriptionWorkoutCompletedImplCopyWith<
-          _$SubscriptionWorkoutCompletedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+    _$SubscriptionWorkoutCompletedImpl
+  >
+  get copyWith => throw _privateConstructorUsedError;
 }

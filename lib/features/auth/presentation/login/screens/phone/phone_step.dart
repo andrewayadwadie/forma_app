@@ -1,7 +1,7 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -66,6 +66,7 @@ class PhoneStepScreen extends StatelessWidget {
           onTap: () async {
             String? errorMsg = await AppValidatior.isVaildPhoneNumber(
                 context.read<LoginBloc>().state.phoneNumber);
+            if (!context.mounted) return;
             if (errorMsg != null) {
               AppToast.showErrorToast(context, errorMsg);
             } else {

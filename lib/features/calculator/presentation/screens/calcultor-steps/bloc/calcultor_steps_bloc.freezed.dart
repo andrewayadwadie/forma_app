@@ -12,7 +12,8 @@ part of 'calcultor_steps_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$CalcultorStepsEvent {
@@ -20,54 +21,49 @@ mixin _$CalcultorStepsEvent {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(CalcultorFieldsEnum field, dynamic value)
-        updateField,
+    updateField,
     required TResult Function() submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(CalcultorFieldsEnum field, dynamic value)? updateField,
     TResult? Function()? submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(CalcultorFieldsEnum field, dynamic value)? updateField,
     TResult Function()? submit,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateField value) updateField,
     required TResult Function(_Submit value) submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateField value)? updateField,
     TResult? Function(_Submit value)? submit,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     TResult Function(_UpdateField value)? updateField,
     TResult Function(_Submit value)? submit,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $CalcultorStepsEventCopyWith<$Res> {
   factory $CalcultorStepsEventCopyWith(
-          CalcultorStepsEvent value, $Res Function(CalcultorStepsEvent) then) =
-      _$CalcultorStepsEventCopyWithImpl<$Res, CalcultorStepsEvent>;
+    CalcultorStepsEvent value,
+    $Res Function(CalcultorStepsEvent) then,
+  ) = _$CalcultorStepsEventCopyWithImpl<$Res, CalcultorStepsEvent>;
 }
 
 /// @nodoc
@@ -87,8 +83,9 @@ class _$CalcultorStepsEventCopyWithImpl<$Res, $Val extends CalcultorStepsEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -96,8 +93,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$CalcultorStepsEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of CalcultorStepsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -127,7 +125,7 @@ class _$StartedImpl implements _Started {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(CalcultorFieldsEnum field, dynamic value)
-        updateField,
+    updateField,
     required TResult Function() submit,
   }) {
     return started();
@@ -199,8 +197,9 @@ abstract class _Started implements CalcultorStepsEvent {
 /// @nodoc
 abstract class _$$UpdateFieldImplCopyWith<$Res> {
   factory _$$UpdateFieldImplCopyWith(
-          _$UpdateFieldImpl value, $Res Function(_$UpdateFieldImpl) then) =
-      __$$UpdateFieldImplCopyWithImpl<$Res>;
+    _$UpdateFieldImpl value,
+    $Res Function(_$UpdateFieldImpl) then,
+  ) = __$$UpdateFieldImplCopyWithImpl<$Res>;
   @useResult
   $Res call({CalcultorFieldsEnum field, dynamic value});
 }
@@ -210,27 +209,27 @@ class __$$UpdateFieldImplCopyWithImpl<$Res>
     extends _$CalcultorStepsEventCopyWithImpl<$Res, _$UpdateFieldImpl>
     implements _$$UpdateFieldImplCopyWith<$Res> {
   __$$UpdateFieldImplCopyWithImpl(
-      _$UpdateFieldImpl _value, $Res Function(_$UpdateFieldImpl) _then)
-      : super(_value, _then);
+    _$UpdateFieldImpl _value,
+    $Res Function(_$UpdateFieldImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of CalcultorStepsEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? field = null,
-    Object? value = freezed,
-  }) {
-    return _then(_$UpdateFieldImpl(
-      null == field
-          ? _value.field
-          : field // ignore: cast_nullable_to_non_nullable
-              as CalcultorFieldsEnum,
-      freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as dynamic,
-    ));
+  $Res call({Object? field = null, Object? value = freezed}) {
+    return _then(
+      _$UpdateFieldImpl(
+        null == field
+            ? _value.field
+            : field // ignore: cast_nullable_to_non_nullable
+                  as CalcultorFieldsEnum,
+        freezed == value
+            ? _value.value
+            : value // ignore: cast_nullable_to_non_nullable
+                  as dynamic,
+      ),
+    );
   }
 }
 
@@ -260,7 +259,10 @@ class _$UpdateFieldImpl implements _UpdateField {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType, field, const DeepCollectionEquality().hash(value));
+    runtimeType,
+    field,
+    const DeepCollectionEquality().hash(value),
+  );
 
   /// Create a copy of CalcultorStepsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -275,7 +277,7 @@ class _$UpdateFieldImpl implements _UpdateField {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(CalcultorFieldsEnum field, dynamic value)
-        updateField,
+    updateField,
     required TResult Function() submit,
   }) {
     return updateField(field, value);
@@ -341,8 +343,8 @@ class _$UpdateFieldImpl implements _UpdateField {
 }
 
 abstract class _UpdateField implements CalcultorStepsEvent {
-  const factory _UpdateField(
-      final CalcultorFieldsEnum field, final dynamic value) = _$UpdateFieldImpl;
+  const factory _UpdateField(CalcultorFieldsEnum field, dynamic value) =
+      _$UpdateFieldImpl;
 
   CalcultorFieldsEnum get field;
   dynamic get value;
@@ -357,8 +359,9 @@ abstract class _UpdateField implements CalcultorStepsEvent {
 /// @nodoc
 abstract class _$$SubmitImplCopyWith<$Res> {
   factory _$$SubmitImplCopyWith(
-          _$SubmitImpl value, $Res Function(_$SubmitImpl) then) =
-      __$$SubmitImplCopyWithImpl<$Res>;
+    _$SubmitImpl value,
+    $Res Function(_$SubmitImpl) then,
+  ) = __$$SubmitImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -366,8 +369,9 @@ class __$$SubmitImplCopyWithImpl<$Res>
     extends _$CalcultorStepsEventCopyWithImpl<$Res, _$SubmitImpl>
     implements _$$SubmitImplCopyWith<$Res> {
   __$$SubmitImplCopyWithImpl(
-      _$SubmitImpl _value, $Res Function(_$SubmitImpl) _then)
-      : super(_value, _then);
+    _$SubmitImpl _value,
+    $Res Function(_$SubmitImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of CalcultorStepsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -397,7 +401,7 @@ class _$SubmitImpl implements _Submit {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(CalcultorFieldsEnum field, dynamic value)
-        updateField,
+    updateField,
     required TResult Function() submit,
   }) {
     return submit();
@@ -487,18 +491,20 @@ mixin _$CalcultorStepsState {
 /// @nodoc
 abstract class $CalcultorStepsStateCopyWith<$Res> {
   factory $CalcultorStepsStateCopyWith(
-          CalcultorStepsState value, $Res Function(CalcultorStepsState) then) =
-      _$CalcultorStepsStateCopyWithImpl<$Res, CalcultorStepsState>;
+    CalcultorStepsState value,
+    $Res Function(CalcultorStepsState) then,
+  ) = _$CalcultorStepsStateCopyWithImpl<$Res, CalcultorStepsState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      int age,
-      int weight,
-      int height,
-      ActivityLevelsEnum activityLevels,
-      GoalEnum goal,
-      TdeeModel? resultModel,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    int age,
+    int weight,
+    int height,
+    ActivityLevelsEnum activityLevels,
+    GoalEnum goal,
+    TdeeModel? resultModel,
+    String? errorMsg,
+  });
 
   $TdeeModelCopyWith<$Res>? get resultModel;
 }
@@ -527,40 +533,42 @@ class _$CalcultorStepsStateCopyWithImpl<$Res, $Val extends CalcultorStepsState>
     Object? resultModel = freezed,
     Object? errorMsg = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      age: null == age
-          ? _value.age
-          : age // ignore: cast_nullable_to_non_nullable
-              as int,
-      weight: null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-      height: null == height
-          ? _value.height
-          : height // ignore: cast_nullable_to_non_nullable
-              as int,
-      activityLevels: null == activityLevels
-          ? _value.activityLevels
-          : activityLevels // ignore: cast_nullable_to_non_nullable
-              as ActivityLevelsEnum,
-      goal: null == goal
-          ? _value.goal
-          : goal // ignore: cast_nullable_to_non_nullable
-              as GoalEnum,
-      resultModel: freezed == resultModel
-          ? _value.resultModel
-          : resultModel // ignore: cast_nullable_to_non_nullable
-              as TdeeModel?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        age: null == age
+            ? _value.age
+            : age // ignore: cast_nullable_to_non_nullable
+                  as int,
+        weight: null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+        height: null == height
+            ? _value.height
+            : height // ignore: cast_nullable_to_non_nullable
+                  as int,
+        activityLevels: null == activityLevels
+            ? _value.activityLevels
+            : activityLevels // ignore: cast_nullable_to_non_nullable
+                  as ActivityLevelsEnum,
+        goal: null == goal
+            ? _value.goal
+            : goal // ignore: cast_nullable_to_non_nullable
+                  as GoalEnum,
+        resultModel: freezed == resultModel
+            ? _value.resultModel
+            : resultModel // ignore: cast_nullable_to_non_nullable
+                  as TdeeModel?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of CalcultorStepsState
@@ -581,20 +589,22 @@ class _$CalcultorStepsStateCopyWithImpl<$Res, $Val extends CalcultorStepsState>
 /// @nodoc
 abstract class _$$CalcultorStepsStateImplCopyWith<$Res>
     implements $CalcultorStepsStateCopyWith<$Res> {
-  factory _$$CalcultorStepsStateImplCopyWith(_$CalcultorStepsStateImpl value,
-          $Res Function(_$CalcultorStepsStateImpl) then) =
-      __$$CalcultorStepsStateImplCopyWithImpl<$Res>;
+  factory _$$CalcultorStepsStateImplCopyWith(
+    _$CalcultorStepsStateImpl value,
+    $Res Function(_$CalcultorStepsStateImpl) then,
+  ) = __$$CalcultorStepsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      int age,
-      int weight,
-      int height,
-      ActivityLevelsEnum activityLevels,
-      GoalEnum goal,
-      TdeeModel? resultModel,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    int age,
+    int weight,
+    int height,
+    ActivityLevelsEnum activityLevels,
+    GoalEnum goal,
+    TdeeModel? resultModel,
+    String? errorMsg,
+  });
 
   @override
   $TdeeModelCopyWith<$Res>? get resultModel;
@@ -604,9 +614,10 @@ abstract class _$$CalcultorStepsStateImplCopyWith<$Res>
 class __$$CalcultorStepsStateImplCopyWithImpl<$Res>
     extends _$CalcultorStepsStateCopyWithImpl<$Res, _$CalcultorStepsStateImpl>
     implements _$$CalcultorStepsStateImplCopyWith<$Res> {
-  __$$CalcultorStepsStateImplCopyWithImpl(_$CalcultorStepsStateImpl _value,
-      $Res Function(_$CalcultorStepsStateImpl) _then)
-      : super(_value, _then);
+  __$$CalcultorStepsStateImplCopyWithImpl(
+    _$CalcultorStepsStateImpl _value,
+    $Res Function(_$CalcultorStepsStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of CalcultorStepsState
   /// with the given fields replaced by the non-null parameter values.
@@ -622,55 +633,58 @@ class __$$CalcultorStepsStateImplCopyWithImpl<$Res>
     Object? resultModel = freezed,
     Object? errorMsg = freezed,
   }) {
-    return _then(_$CalcultorStepsStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      age: null == age
-          ? _value.age
-          : age // ignore: cast_nullable_to_non_nullable
-              as int,
-      weight: null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-      height: null == height
-          ? _value.height
-          : height // ignore: cast_nullable_to_non_nullable
-              as int,
-      activityLevels: null == activityLevels
-          ? _value.activityLevels
-          : activityLevels // ignore: cast_nullable_to_non_nullable
-              as ActivityLevelsEnum,
-      goal: null == goal
-          ? _value.goal
-          : goal // ignore: cast_nullable_to_non_nullable
-              as GoalEnum,
-      resultModel: freezed == resultModel
-          ? _value.resultModel
-          : resultModel // ignore: cast_nullable_to_non_nullable
-              as TdeeModel?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$CalcultorStepsStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        age: null == age
+            ? _value.age
+            : age // ignore: cast_nullable_to_non_nullable
+                  as int,
+        weight: null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+        height: null == height
+            ? _value.height
+            : height // ignore: cast_nullable_to_non_nullable
+                  as int,
+        activityLevels: null == activityLevels
+            ? _value.activityLevels
+            : activityLevels // ignore: cast_nullable_to_non_nullable
+                  as ActivityLevelsEnum,
+        goal: null == goal
+            ? _value.goal
+            : goal // ignore: cast_nullable_to_non_nullable
+                  as GoalEnum,
+        resultModel: freezed == resultModel
+            ? _value.resultModel
+            : resultModel // ignore: cast_nullable_to_non_nullable
+                  as TdeeModel?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$CalcultorStepsStateImpl implements _CalcultorStepsState {
-  const _$CalcultorStepsStateImpl(
-      {this.requestState = RequestState.init,
-      this.age = 18,
-      this.weight = 128,
-      this.height = 175,
-      this.activityLevels = ActivityLevelsEnum.light,
-      this.goal = GoalEnum.fattLoss,
-      this.resultModel,
-      this.errorMsg});
+  const _$CalcultorStepsStateImpl({
+    this.requestState = RequestState.init,
+    this.age = 18,
+    this.weight = 128,
+    this.height = 175,
+    this.activityLevels = ActivityLevelsEnum.light,
+    this.goal = GoalEnum.fattLoss,
+    this.resultModel,
+    this.errorMsg,
+  });
 
   @override
   @JsonKey()
@@ -720,8 +734,17 @@ class _$CalcultorStepsStateImpl implements _CalcultorStepsState {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, requestState, age, weight,
-      height, activityLevels, goal, resultModel, errorMsg);
+  int get hashCode => Object.hash(
+    runtimeType,
+    requestState,
+    age,
+    weight,
+    height,
+    activityLevels,
+    goal,
+    resultModel,
+    errorMsg,
+  );
 
   /// Create a copy of CalcultorStepsState
   /// with the given fields replaced by the non-null parameter values.
@@ -730,19 +753,22 @@ class _$CalcultorStepsStateImpl implements _CalcultorStepsState {
   @pragma('vm:prefer-inline')
   _$$CalcultorStepsStateImplCopyWith<_$CalcultorStepsStateImpl> get copyWith =>
       __$$CalcultorStepsStateImplCopyWithImpl<_$CalcultorStepsStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _CalcultorStepsState implements CalcultorStepsState {
-  const factory _CalcultorStepsState(
-      {final RequestState requestState,
-      final int age,
-      final int weight,
-      final int height,
-      final ActivityLevelsEnum activityLevels,
-      final GoalEnum goal,
-      final TdeeModel? resultModel,
-      final String? errorMsg}) = _$CalcultorStepsStateImpl;
+  const factory _CalcultorStepsState({
+    RequestState requestState,
+    int age,
+    int weight,
+    int height,
+    ActivityLevelsEnum activityLevels,
+    GoalEnum goal,
+    TdeeModel? resultModel,
+    String? errorMsg,
+  }) = _$CalcultorStepsStateImpl;
 
   @override
   RequestState get requestState;

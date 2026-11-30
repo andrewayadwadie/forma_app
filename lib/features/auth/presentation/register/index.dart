@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../core/constants/app_icons.dart';
@@ -201,7 +201,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       Spacer(),
                       Switch.adaptive(
                         value: state.receivemarketingMessages,
-                        activeColor: AppColors.primaryColor,
+                        activeTrackColor: AppColors.primaryColor,
                         inactiveTrackColor:
                             AppColors.grey500.withValues(alpha: 0.4),
                         thumbColor: WidgetStateProperty.all(Colors.white),
@@ -228,6 +228,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 onTap: () async {
                   String? errorMsg =
                       await context.read<RegisterBloc>().vaildate();
+                  if (!context.mounted) return;
                   if (errorMsg == null) {
                     context.read<RegisterBloc>().add(RegisterEvent.register());
                     //  context.router.replace(SuccessRoute());

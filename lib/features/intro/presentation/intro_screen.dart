@@ -1,6 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import '../../../core/theme/app_colors.dart';
@@ -23,7 +23,7 @@ class _IntroScreenState extends State<IntroScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff00000033).withValues(alpha: 0.2),
+      backgroundColor: Color(0x00000033).withValues(alpha: 0.2),
       appBar: PreferredSize(
         preferredSize: Size.fromHeight(40.h),
         child: SafeArea(

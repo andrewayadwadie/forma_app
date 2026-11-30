@@ -12,7 +12,8 @@ part of 'terms_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 TermsModel _$TermsModelFromJson(Map<String, dynamic> json) {
   return _TermsModel.fromJson(json);
@@ -36,8 +37,9 @@ mixin _$TermsModel {
 /// @nodoc
 abstract class $TermsModelCopyWith<$Res> {
   factory $TermsModelCopyWith(
-          TermsModel value, $Res Function(TermsModel) then) =
-      _$TermsModelCopyWithImpl<$Res, TermsModel>;
+    TermsModel value,
+    $Res Function(TermsModel) then,
+  ) = _$TermsModelCopyWithImpl<$Res, TermsModel>;
   @useResult
   $Res call({String? privacyPolicy, String? termsAndConditions});
 }
@@ -60,16 +62,18 @@ class _$TermsModelCopyWithImpl<$Res, $Val extends TermsModel>
     Object? privacyPolicy = freezed,
     Object? termsAndConditions = freezed,
   }) {
-    return _then(_value.copyWith(
-      privacyPolicy: freezed == privacyPolicy
-          ? _value.privacyPolicy
-          : privacyPolicy // ignore: cast_nullable_to_non_nullable
-              as String?,
-      termsAndConditions: freezed == termsAndConditions
-          ? _value.termsAndConditions
-          : termsAndConditions // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        privacyPolicy: freezed == privacyPolicy
+            ? _value.privacyPolicy
+            : privacyPolicy // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        termsAndConditions: freezed == termsAndConditions
+            ? _value.termsAndConditions
+            : termsAndConditions // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -77,8 +81,9 @@ class _$TermsModelCopyWithImpl<$Res, $Val extends TermsModel>
 abstract class _$$TermsModelImplCopyWith<$Res>
     implements $TermsModelCopyWith<$Res> {
   factory _$$TermsModelImplCopyWith(
-          _$TermsModelImpl value, $Res Function(_$TermsModelImpl) then) =
-      __$$TermsModelImplCopyWithImpl<$Res>;
+    _$TermsModelImpl value,
+    $Res Function(_$TermsModelImpl) then,
+  ) = __$$TermsModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String? privacyPolicy, String? termsAndConditions});
@@ -89,8 +94,9 @@ class __$$TermsModelImplCopyWithImpl<$Res>
     extends _$TermsModelCopyWithImpl<$Res, _$TermsModelImpl>
     implements _$$TermsModelImplCopyWith<$Res> {
   __$$TermsModelImplCopyWithImpl(
-      _$TermsModelImpl _value, $Res Function(_$TermsModelImpl) _then)
-      : super(_value, _then);
+    _$TermsModelImpl _value,
+    $Res Function(_$TermsModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of TermsModel
   /// with the given fields replaced by the non-null parameter values.
@@ -100,16 +106,18 @@ class __$$TermsModelImplCopyWithImpl<$Res>
     Object? privacyPolicy = freezed,
     Object? termsAndConditions = freezed,
   }) {
-    return _then(_$TermsModelImpl(
-      privacyPolicy: freezed == privacyPolicy
-          ? _value.privacyPolicy
-          : privacyPolicy // ignore: cast_nullable_to_non_nullable
-              as String?,
-      termsAndConditions: freezed == termsAndConditions
-          ? _value.termsAndConditions
-          : termsAndConditions // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$TermsModelImpl(
+        privacyPolicy: freezed == privacyPolicy
+            ? _value.privacyPolicy
+            : privacyPolicy // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        termsAndConditions: freezed == termsAndConditions
+            ? _value.termsAndConditions
+            : termsAndConditions // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
@@ -117,7 +125,7 @@ class __$$TermsModelImplCopyWithImpl<$Res>
 @JsonSerializable()
 class _$TermsModelImpl extends _TermsModel {
   const _$TermsModelImpl({this.privacyPolicy, this.termsAndConditions})
-      : super._();
+    : super._();
 
   factory _$TermsModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$TermsModelImplFromJson(json);
@@ -158,16 +166,15 @@ class _$TermsModelImpl extends _TermsModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$TermsModelImplToJson(
-      this,
-    );
+    return _$$TermsModelImplToJson(this);
   }
 }
 
 abstract class _TermsModel extends TermsModel {
-  const factory _TermsModel(
-      {final String? privacyPolicy,
-      final String? termsAndConditions}) = _$TermsModelImpl;
+  const factory _TermsModel({
+    String? privacyPolicy,
+    String? termsAndConditions,
+  }) = _$TermsModelImpl;
   const _TermsModel._() : super._();
 
   factory _TermsModel.fromJson(Map<String, dynamic> json) =

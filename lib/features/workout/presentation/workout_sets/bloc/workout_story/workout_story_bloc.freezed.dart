@@ -12,20 +12,20 @@ part of 'workout_story_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$WorkoutStoryEvent {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(SubscriptionModel subscription)
-        setStoriesSetsModels,
+    setStoriesSetsModels,
     required TResult Function(DayModel day) getTotalNumberOfSets,
     required TResult Function(bool isFinish) changeFinishStatus,
     required TResult Function(bool isPaused) changeStoryStatus,
     required TResult Function(int index, int weight) updateSetWeight,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(SubscriptionModel subscription)? setStoriesSetsModels,
@@ -33,8 +33,7 @@ mixin _$WorkoutStoryEvent {
     TResult? Function(bool isFinish)? changeFinishStatus,
     TResult? Function(bool isPaused)? changeStoryStatus,
     TResult? Function(int index, int weight)? updateSetWeight,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(SubscriptionModel subscription)? setStoriesSetsModels,
@@ -43,8 +42,7 @@ mixin _$WorkoutStoryEvent {
     TResult Function(bool isPaused)? changeStoryStatus,
     TResult Function(int index, int weight)? updateSetWeight,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_SetStoriesSetsModels value) setStoriesSetsModels,
@@ -52,8 +50,7 @@ mixin _$WorkoutStoryEvent {
     required TResult Function(_ChangeFinishStatus value) changeFinishStatus,
     required TResult Function(_ChangeStoryStatus value) changeStoryStatus,
     required TResult Function(_UpdateSetWeight value) updateSetWeight,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_SetStoriesSetsModels value)? setStoriesSetsModels,
@@ -61,8 +58,7 @@ mixin _$WorkoutStoryEvent {
     TResult? Function(_ChangeFinishStatus value)? changeFinishStatus,
     TResult? Function(_ChangeStoryStatus value)? changeStoryStatus,
     TResult? Function(_UpdateSetWeight value)? updateSetWeight,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_SetStoriesSetsModels value)? setStoriesSetsModels,
@@ -71,15 +67,15 @@ mixin _$WorkoutStoryEvent {
     TResult Function(_ChangeStoryStatus value)? changeStoryStatus,
     TResult Function(_UpdateSetWeight value)? updateSetWeight,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $WorkoutStoryEventCopyWith<$Res> {
   factory $WorkoutStoryEventCopyWith(
-          WorkoutStoryEvent value, $Res Function(WorkoutStoryEvent) then) =
-      _$WorkoutStoryEventCopyWithImpl<$Res, WorkoutStoryEvent>;
+    WorkoutStoryEvent value,
+    $Res Function(WorkoutStoryEvent) then,
+  ) = _$WorkoutStoryEventCopyWithImpl<$Res, WorkoutStoryEvent>;
 }
 
 /// @nodoc
@@ -98,9 +94,10 @@ class _$WorkoutStoryEventCopyWithImpl<$Res, $Val extends WorkoutStoryEvent>
 
 /// @nodoc
 abstract class _$$SetStoriesSetsModelsImplCopyWith<$Res> {
-  factory _$$SetStoriesSetsModelsImplCopyWith(_$SetStoriesSetsModelsImpl value,
-          $Res Function(_$SetStoriesSetsModelsImpl) then) =
-      __$$SetStoriesSetsModelsImplCopyWithImpl<$Res>;
+  factory _$$SetStoriesSetsModelsImplCopyWith(
+    _$SetStoriesSetsModelsImpl value,
+    $Res Function(_$SetStoriesSetsModelsImpl) then,
+  ) = __$$SetStoriesSetsModelsImplCopyWithImpl<$Res>;
   @useResult
   $Res call({SubscriptionModel subscription});
 
@@ -111,23 +108,24 @@ abstract class _$$SetStoriesSetsModelsImplCopyWith<$Res> {
 class __$$SetStoriesSetsModelsImplCopyWithImpl<$Res>
     extends _$WorkoutStoryEventCopyWithImpl<$Res, _$SetStoriesSetsModelsImpl>
     implements _$$SetStoriesSetsModelsImplCopyWith<$Res> {
-  __$$SetStoriesSetsModelsImplCopyWithImpl(_$SetStoriesSetsModelsImpl _value,
-      $Res Function(_$SetStoriesSetsModelsImpl) _then)
-      : super(_value, _then);
+  __$$SetStoriesSetsModelsImplCopyWithImpl(
+    _$SetStoriesSetsModelsImpl _value,
+    $Res Function(_$SetStoriesSetsModelsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutStoryEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? subscription = null,
-  }) {
-    return _then(_$SetStoriesSetsModelsImpl(
-      null == subscription
-          ? _value.subscription
-          : subscription // ignore: cast_nullable_to_non_nullable
-              as SubscriptionModel,
-    ));
+  $Res call({Object? subscription = null}) {
+    return _then(
+      _$SetStoriesSetsModelsImpl(
+        null == subscription
+            ? _value.subscription
+            : subscription // ignore: cast_nullable_to_non_nullable
+                  as SubscriptionModel,
+      ),
+    );
   }
 
   /// Create a copy of WorkoutStoryEvent
@@ -172,15 +170,17 @@ class _$SetStoriesSetsModelsImpl implements _SetStoriesSetsModels {
   @override
   @pragma('vm:prefer-inline')
   _$$SetStoriesSetsModelsImplCopyWith<_$SetStoriesSetsModelsImpl>
-      get copyWith =>
-          __$$SetStoriesSetsModelsImplCopyWithImpl<_$SetStoriesSetsModelsImpl>(
-              this, _$identity);
+  get copyWith =>
+      __$$SetStoriesSetsModelsImplCopyWithImpl<_$SetStoriesSetsModelsImpl>(
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(SubscriptionModel subscription)
-        setStoriesSetsModels,
+    setStoriesSetsModels,
     required TResult Function(DayModel day) getTotalNumberOfSets,
     required TResult Function(bool isFinish) changeFinishStatus,
     required TResult Function(bool isPaused) changeStoryStatus,
@@ -259,7 +259,7 @@ class _$SetStoriesSetsModelsImpl implements _SetStoriesSetsModels {
 }
 
 abstract class _SetStoriesSetsModels implements WorkoutStoryEvent {
-  const factory _SetStoriesSetsModels(final SubscriptionModel subscription) =
+  const factory _SetStoriesSetsModels(SubscriptionModel subscription) =
       _$SetStoriesSetsModelsImpl;
 
   SubscriptionModel get subscription;
@@ -268,14 +268,15 @@ abstract class _SetStoriesSetsModels implements WorkoutStoryEvent {
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SetStoriesSetsModelsImplCopyWith<_$SetStoriesSetsModelsImpl>
-      get copyWith => throw _privateConstructorUsedError;
+  get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class _$$GetTotalNumberOfSetsImplCopyWith<$Res> {
-  factory _$$GetTotalNumberOfSetsImplCopyWith(_$GetTotalNumberOfSetsImpl value,
-          $Res Function(_$GetTotalNumberOfSetsImpl) then) =
-      __$$GetTotalNumberOfSetsImplCopyWithImpl<$Res>;
+  factory _$$GetTotalNumberOfSetsImplCopyWith(
+    _$GetTotalNumberOfSetsImpl value,
+    $Res Function(_$GetTotalNumberOfSetsImpl) then,
+  ) = __$$GetTotalNumberOfSetsImplCopyWithImpl<$Res>;
   @useResult
   $Res call({DayModel day});
 
@@ -286,23 +287,24 @@ abstract class _$$GetTotalNumberOfSetsImplCopyWith<$Res> {
 class __$$GetTotalNumberOfSetsImplCopyWithImpl<$Res>
     extends _$WorkoutStoryEventCopyWithImpl<$Res, _$GetTotalNumberOfSetsImpl>
     implements _$$GetTotalNumberOfSetsImplCopyWith<$Res> {
-  __$$GetTotalNumberOfSetsImplCopyWithImpl(_$GetTotalNumberOfSetsImpl _value,
-      $Res Function(_$GetTotalNumberOfSetsImpl) _then)
-      : super(_value, _then);
+  __$$GetTotalNumberOfSetsImplCopyWithImpl(
+    _$GetTotalNumberOfSetsImpl _value,
+    $Res Function(_$GetTotalNumberOfSetsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutStoryEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? day = null,
-  }) {
-    return _then(_$GetTotalNumberOfSetsImpl(
-      null == day
-          ? _value.day
-          : day // ignore: cast_nullable_to_non_nullable
-              as DayModel,
-    ));
+  $Res call({Object? day = null}) {
+    return _then(
+      _$GetTotalNumberOfSetsImpl(
+        null == day
+            ? _value.day
+            : day // ignore: cast_nullable_to_non_nullable
+                  as DayModel,
+      ),
+    );
   }
 
   /// Create a copy of WorkoutStoryEvent
@@ -346,15 +348,17 @@ class _$GetTotalNumberOfSetsImpl implements _GetTotalNumberOfSets {
   @override
   @pragma('vm:prefer-inline')
   _$$GetTotalNumberOfSetsImplCopyWith<_$GetTotalNumberOfSetsImpl>
-      get copyWith =>
-          __$$GetTotalNumberOfSetsImplCopyWithImpl<_$GetTotalNumberOfSetsImpl>(
-              this, _$identity);
+  get copyWith =>
+      __$$GetTotalNumberOfSetsImplCopyWithImpl<_$GetTotalNumberOfSetsImpl>(
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(SubscriptionModel subscription)
-        setStoriesSetsModels,
+    setStoriesSetsModels,
     required TResult Function(DayModel day) getTotalNumberOfSets,
     required TResult Function(bool isFinish) changeFinishStatus,
     required TResult Function(bool isPaused) changeStoryStatus,
@@ -433,7 +437,7 @@ class _$GetTotalNumberOfSetsImpl implements _GetTotalNumberOfSets {
 }
 
 abstract class _GetTotalNumberOfSets implements WorkoutStoryEvent {
-  const factory _GetTotalNumberOfSets(final DayModel day) =
+  const factory _GetTotalNumberOfSets(DayModel day) =
       _$GetTotalNumberOfSetsImpl;
 
   DayModel get day;
@@ -442,14 +446,15 @@ abstract class _GetTotalNumberOfSets implements WorkoutStoryEvent {
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
   _$$GetTotalNumberOfSetsImplCopyWith<_$GetTotalNumberOfSetsImpl>
-      get copyWith => throw _privateConstructorUsedError;
+  get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class _$$ChangeFinishStatusImplCopyWith<$Res> {
-  factory _$$ChangeFinishStatusImplCopyWith(_$ChangeFinishStatusImpl value,
-          $Res Function(_$ChangeFinishStatusImpl) then) =
-      __$$ChangeFinishStatusImplCopyWithImpl<$Res>;
+  factory _$$ChangeFinishStatusImplCopyWith(
+    _$ChangeFinishStatusImpl value,
+    $Res Function(_$ChangeFinishStatusImpl) then,
+  ) = __$$ChangeFinishStatusImplCopyWithImpl<$Res>;
   @useResult
   $Res call({bool isFinish});
 }
@@ -458,23 +463,24 @@ abstract class _$$ChangeFinishStatusImplCopyWith<$Res> {
 class __$$ChangeFinishStatusImplCopyWithImpl<$Res>
     extends _$WorkoutStoryEventCopyWithImpl<$Res, _$ChangeFinishStatusImpl>
     implements _$$ChangeFinishStatusImplCopyWith<$Res> {
-  __$$ChangeFinishStatusImplCopyWithImpl(_$ChangeFinishStatusImpl _value,
-      $Res Function(_$ChangeFinishStatusImpl) _then)
-      : super(_value, _then);
+  __$$ChangeFinishStatusImplCopyWithImpl(
+    _$ChangeFinishStatusImpl _value,
+    $Res Function(_$ChangeFinishStatusImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutStoryEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? isFinish = null,
-  }) {
-    return _then(_$ChangeFinishStatusImpl(
-      null == isFinish
-          ? _value.isFinish
-          : isFinish // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+  $Res call({Object? isFinish = null}) {
+    return _then(
+      _$ChangeFinishStatusImpl(
+        null == isFinish
+            ? _value.isFinish
+            : isFinish // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
@@ -510,13 +516,15 @@ class _$ChangeFinishStatusImpl implements _ChangeFinishStatus {
   @pragma('vm:prefer-inline')
   _$$ChangeFinishStatusImplCopyWith<_$ChangeFinishStatusImpl> get copyWith =>
       __$$ChangeFinishStatusImplCopyWithImpl<_$ChangeFinishStatusImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(SubscriptionModel subscription)
-        setStoriesSetsModels,
+    setStoriesSetsModels,
     required TResult Function(DayModel day) getTotalNumberOfSets,
     required TResult Function(bool isFinish) changeFinishStatus,
     required TResult Function(bool isPaused) changeStoryStatus,
@@ -595,8 +603,7 @@ class _$ChangeFinishStatusImpl implements _ChangeFinishStatus {
 }
 
 abstract class _ChangeFinishStatus implements WorkoutStoryEvent {
-  const factory _ChangeFinishStatus(final bool isFinish) =
-      _$ChangeFinishStatusImpl;
+  const factory _ChangeFinishStatus(bool isFinish) = _$ChangeFinishStatusImpl;
 
   bool get isFinish;
 
@@ -609,9 +616,10 @@ abstract class _ChangeFinishStatus implements WorkoutStoryEvent {
 
 /// @nodoc
 abstract class _$$ChangeStoryStatusImplCopyWith<$Res> {
-  factory _$$ChangeStoryStatusImplCopyWith(_$ChangeStoryStatusImpl value,
-          $Res Function(_$ChangeStoryStatusImpl) then) =
-      __$$ChangeStoryStatusImplCopyWithImpl<$Res>;
+  factory _$$ChangeStoryStatusImplCopyWith(
+    _$ChangeStoryStatusImpl value,
+    $Res Function(_$ChangeStoryStatusImpl) then,
+  ) = __$$ChangeStoryStatusImplCopyWithImpl<$Res>;
   @useResult
   $Res call({bool isPaused});
 }
@@ -620,23 +628,24 @@ abstract class _$$ChangeStoryStatusImplCopyWith<$Res> {
 class __$$ChangeStoryStatusImplCopyWithImpl<$Res>
     extends _$WorkoutStoryEventCopyWithImpl<$Res, _$ChangeStoryStatusImpl>
     implements _$$ChangeStoryStatusImplCopyWith<$Res> {
-  __$$ChangeStoryStatusImplCopyWithImpl(_$ChangeStoryStatusImpl _value,
-      $Res Function(_$ChangeStoryStatusImpl) _then)
-      : super(_value, _then);
+  __$$ChangeStoryStatusImplCopyWithImpl(
+    _$ChangeStoryStatusImpl _value,
+    $Res Function(_$ChangeStoryStatusImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutStoryEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? isPaused = null,
-  }) {
-    return _then(_$ChangeStoryStatusImpl(
-      null == isPaused
-          ? _value.isPaused
-          : isPaused // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+  $Res call({Object? isPaused = null}) {
+    return _then(
+      _$ChangeStoryStatusImpl(
+        null == isPaused
+            ? _value.isPaused
+            : isPaused // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
@@ -672,13 +681,15 @@ class _$ChangeStoryStatusImpl implements _ChangeStoryStatus {
   @pragma('vm:prefer-inline')
   _$$ChangeStoryStatusImplCopyWith<_$ChangeStoryStatusImpl> get copyWith =>
       __$$ChangeStoryStatusImplCopyWithImpl<_$ChangeStoryStatusImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(SubscriptionModel subscription)
-        setStoriesSetsModels,
+    setStoriesSetsModels,
     required TResult Function(DayModel day) getTotalNumberOfSets,
     required TResult Function(bool isFinish) changeFinishStatus,
     required TResult Function(bool isPaused) changeStoryStatus,
@@ -757,8 +768,7 @@ class _$ChangeStoryStatusImpl implements _ChangeStoryStatus {
 }
 
 abstract class _ChangeStoryStatus implements WorkoutStoryEvent {
-  const factory _ChangeStoryStatus(final bool isPaused) =
-      _$ChangeStoryStatusImpl;
+  const factory _ChangeStoryStatus(bool isPaused) = _$ChangeStoryStatusImpl;
 
   bool get isPaused;
 
@@ -771,9 +781,10 @@ abstract class _ChangeStoryStatus implements WorkoutStoryEvent {
 
 /// @nodoc
 abstract class _$$UpdateSetWeightImplCopyWith<$Res> {
-  factory _$$UpdateSetWeightImplCopyWith(_$UpdateSetWeightImpl value,
-          $Res Function(_$UpdateSetWeightImpl) then) =
-      __$$UpdateSetWeightImplCopyWithImpl<$Res>;
+  factory _$$UpdateSetWeightImplCopyWith(
+    _$UpdateSetWeightImpl value,
+    $Res Function(_$UpdateSetWeightImpl) then,
+  ) = __$$UpdateSetWeightImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int index, int weight});
 }
@@ -783,27 +794,27 @@ class __$$UpdateSetWeightImplCopyWithImpl<$Res>
     extends _$WorkoutStoryEventCopyWithImpl<$Res, _$UpdateSetWeightImpl>
     implements _$$UpdateSetWeightImplCopyWith<$Res> {
   __$$UpdateSetWeightImplCopyWithImpl(
-      _$UpdateSetWeightImpl _value, $Res Function(_$UpdateSetWeightImpl) _then)
-      : super(_value, _then);
+    _$UpdateSetWeightImpl _value,
+    $Res Function(_$UpdateSetWeightImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutStoryEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? index = null,
-    Object? weight = null,
-  }) {
-    return _then(_$UpdateSetWeightImpl(
-      null == index
-          ? _value.index
-          : index // ignore: cast_nullable_to_non_nullable
-              as int,
-      null == weight
-          ? _value.weight
-          : weight // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
+  $Res call({Object? index = null, Object? weight = null}) {
+    return _then(
+      _$UpdateSetWeightImpl(
+        null == index
+            ? _value.index
+            : index // ignore: cast_nullable_to_non_nullable
+                  as int,
+        null == weight
+            ? _value.weight
+            : weight // ignore: cast_nullable_to_non_nullable
+                  as int,
+      ),
+    );
   }
 }
 
@@ -841,13 +852,15 @@ class _$UpdateSetWeightImpl implements _UpdateSetWeight {
   @pragma('vm:prefer-inline')
   _$$UpdateSetWeightImplCopyWith<_$UpdateSetWeightImpl> get copyWith =>
       __$$UpdateSetWeightImplCopyWithImpl<_$UpdateSetWeightImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function(SubscriptionModel subscription)
-        setStoriesSetsModels,
+    setStoriesSetsModels,
     required TResult Function(DayModel day) getTotalNumberOfSets,
     required TResult Function(bool isFinish) changeFinishStatus,
     required TResult Function(bool isPaused) changeStoryStatus,
@@ -926,8 +939,7 @@ class _$UpdateSetWeightImpl implements _UpdateSetWeight {
 }
 
 abstract class _UpdateSetWeight implements WorkoutStoryEvent {
-  const factory _UpdateSetWeight(final int index, final int weight) =
-      _$UpdateSetWeightImpl;
+  const factory _UpdateSetWeight(int index, int weight) = _$UpdateSetWeightImpl;
 
   int get index;
   int get weight;
@@ -956,14 +968,16 @@ mixin _$WorkoutStoryState {
 /// @nodoc
 abstract class $WorkoutStoryStateCopyWith<$Res> {
   factory $WorkoutStoryStateCopyWith(
-          WorkoutStoryState value, $Res Function(WorkoutStoryState) then) =
-      _$WorkoutStoryStateCopyWithImpl<$Res, WorkoutStoryState>;
+    WorkoutStoryState value,
+    $Res Function(WorkoutStoryState) then,
+  ) = _$WorkoutStoryStateCopyWithImpl<$Res, WorkoutStoryState>;
   @useResult
-  $Res call(
-      {List<SetModel> stories,
-      int? totalNumberOfSets,
-      bool isFinish,
-      bool isPaused});
+  $Res call({
+    List<SetModel> stories,
+    int? totalNumberOfSets,
+    bool isFinish,
+    bool isPaused,
+  });
 }
 
 /// @nodoc
@@ -986,49 +1000,54 @@ class _$WorkoutStoryStateCopyWithImpl<$Res, $Val extends WorkoutStoryState>
     Object? isFinish = null,
     Object? isPaused = null,
   }) {
-    return _then(_value.copyWith(
-      stories: null == stories
-          ? _value.stories
-          : stories // ignore: cast_nullable_to_non_nullable
-              as List<SetModel>,
-      totalNumberOfSets: freezed == totalNumberOfSets
-          ? _value.totalNumberOfSets
-          : totalNumberOfSets // ignore: cast_nullable_to_non_nullable
-              as int?,
-      isFinish: null == isFinish
-          ? _value.isFinish
-          : isFinish // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isPaused: null == isPaused
-          ? _value.isPaused
-          : isPaused // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        stories: null == stories
+            ? _value.stories
+            : stories // ignore: cast_nullable_to_non_nullable
+                  as List<SetModel>,
+        totalNumberOfSets: freezed == totalNumberOfSets
+            ? _value.totalNumberOfSets
+            : totalNumberOfSets // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        isFinish: null == isFinish
+            ? _value.isFinish
+            : isFinish // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isPaused: null == isPaused
+            ? _value.isPaused
+            : isPaused // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$WorkoutStoryStateImplCopyWith<$Res>
     implements $WorkoutStoryStateCopyWith<$Res> {
-  factory _$$WorkoutStoryStateImplCopyWith(_$WorkoutStoryStateImpl value,
-          $Res Function(_$WorkoutStoryStateImpl) then) =
-      __$$WorkoutStoryStateImplCopyWithImpl<$Res>;
+  factory _$$WorkoutStoryStateImplCopyWith(
+    _$WorkoutStoryStateImpl value,
+    $Res Function(_$WorkoutStoryStateImpl) then,
+  ) = __$$WorkoutStoryStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {List<SetModel> stories,
-      int? totalNumberOfSets,
-      bool isFinish,
-      bool isPaused});
+  $Res call({
+    List<SetModel> stories,
+    int? totalNumberOfSets,
+    bool isFinish,
+    bool isPaused,
+  });
 }
 
 /// @nodoc
 class __$$WorkoutStoryStateImplCopyWithImpl<$Res>
     extends _$WorkoutStoryStateCopyWithImpl<$Res, _$WorkoutStoryStateImpl>
     implements _$$WorkoutStoryStateImplCopyWith<$Res> {
-  __$$WorkoutStoryStateImplCopyWithImpl(_$WorkoutStoryStateImpl _value,
-      $Res Function(_$WorkoutStoryStateImpl) _then)
-      : super(_value, _then);
+  __$$WorkoutStoryStateImplCopyWithImpl(
+    _$WorkoutStoryStateImpl _value,
+    $Res Function(_$WorkoutStoryStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutStoryState
   /// with the given fields replaced by the non-null parameter values.
@@ -1040,36 +1059,38 @@ class __$$WorkoutStoryStateImplCopyWithImpl<$Res>
     Object? isFinish = null,
     Object? isPaused = null,
   }) {
-    return _then(_$WorkoutStoryStateImpl(
-      stories: null == stories
-          ? _value._stories
-          : stories // ignore: cast_nullable_to_non_nullable
-              as List<SetModel>,
-      totalNumberOfSets: freezed == totalNumberOfSets
-          ? _value.totalNumberOfSets
-          : totalNumberOfSets // ignore: cast_nullable_to_non_nullable
-              as int?,
-      isFinish: null == isFinish
-          ? _value.isFinish
-          : isFinish // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isPaused: null == isPaused
-          ? _value.isPaused
-          : isPaused // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
+    return _then(
+      _$WorkoutStoryStateImpl(
+        stories: null == stories
+            ? _value._stories
+            : stories // ignore: cast_nullable_to_non_nullable
+                  as List<SetModel>,
+        totalNumberOfSets: freezed == totalNumberOfSets
+            ? _value.totalNumberOfSets
+            : totalNumberOfSets // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        isFinish: null == isFinish
+            ? _value.isFinish
+            : isFinish // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isPaused: null == isPaused
+            ? _value.isPaused
+            : isPaused // ignore: cast_nullable_to_non_nullable
+                  as bool,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$WorkoutStoryStateImpl implements _WorkoutStoryState {
-  const _$WorkoutStoryStateImpl(
-      {final List<SetModel> stories = const [],
-      this.totalNumberOfSets,
-      this.isFinish = false,
-      this.isPaused = false})
-      : _stories = stories;
+  const _$WorkoutStoryStateImpl({
+    List<SetModel> stories = const [],
+    this.totalNumberOfSets,
+    this.isFinish = false,
+    this.isPaused = false,
+  }) : _stories = stories;
 
   final List<SetModel> _stories;
   @override
@@ -1110,11 +1131,12 @@ class _$WorkoutStoryStateImpl implements _WorkoutStoryState {
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_stories),
-      totalNumberOfSets,
-      isFinish,
-      isPaused);
+    runtimeType,
+    const DeepCollectionEquality().hash(_stories),
+    totalNumberOfSets,
+    isFinish,
+    isPaused,
+  );
 
   /// Create a copy of WorkoutStoryState
   /// with the given fields replaced by the non-null parameter values.
@@ -1123,15 +1145,18 @@ class _$WorkoutStoryStateImpl implements _WorkoutStoryState {
   @pragma('vm:prefer-inline')
   _$$WorkoutStoryStateImplCopyWith<_$WorkoutStoryStateImpl> get copyWith =>
       __$$WorkoutStoryStateImplCopyWithImpl<_$WorkoutStoryStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _WorkoutStoryState implements WorkoutStoryState {
-  const factory _WorkoutStoryState(
-      {final List<SetModel> stories,
-      final int? totalNumberOfSets,
-      final bool isFinish,
-      final bool isPaused}) = _$WorkoutStoryStateImpl;
+  const factory _WorkoutStoryState({
+    List<SetModel> stories,
+    int? totalNumberOfSets,
+    bool isFinish,
+    bool isPaused,
+  }) = _$WorkoutStoryStateImpl;
 
   @override
   List<SetModel> get stories;

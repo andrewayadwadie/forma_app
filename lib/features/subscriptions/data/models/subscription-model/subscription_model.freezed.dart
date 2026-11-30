@@ -12,7 +12,8 @@ part of 'subscription_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 SubscriptionModel _$SubscriptionModelFromJson(Map<String, dynamic> json) {
   return _SubscriptionModel.fromJson(json);
@@ -44,18 +45,20 @@ mixin _$SubscriptionModel {
 /// @nodoc
 abstract class $SubscriptionModelCopyWith<$Res> {
   factory $SubscriptionModelCopyWith(
-          SubscriptionModel value, $Res Function(SubscriptionModel) then) =
-      _$SubscriptionModelCopyWithImpl<$Res, SubscriptionModel>;
+    SubscriptionModel value,
+    $Res Function(SubscriptionModel) then,
+  ) = _$SubscriptionModelCopyWithImpl<$Res, SubscriptionModel>;
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String id,
-      String? date,
-      int progress,
-      bool isFreeTrial,
-      bool isActive,
-      String? type,
-      ProgramModel? package,
-      List<SubscriptionWorkoutCompleted>? workoutsCompleted});
+  $Res call({
+    @JsonKey(name: "_id") String id,
+    String? date,
+    int progress,
+    bool isFreeTrial,
+    bool isActive,
+    String? type,
+    ProgramModel? package,
+    List<SubscriptionWorkoutCompleted>? workoutsCompleted,
+  });
 
   $ProgramModelCopyWith<$Res>? get package;
 }
@@ -84,40 +87,42 @@ class _$SubscriptionModelCopyWithImpl<$Res, $Val extends SubscriptionModel>
     Object? package = freezed,
     Object? workoutsCompleted = freezed,
   }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as String?,
-      progress: null == progress
-          ? _value.progress
-          : progress // ignore: cast_nullable_to_non_nullable
-              as int,
-      isFreeTrial: null == isFreeTrial
-          ? _value.isFreeTrial
-          : isFreeTrial // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isActive: null == isActive
-          ? _value.isActive
-          : isActive // ignore: cast_nullable_to_non_nullable
-              as bool,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as String?,
-      package: freezed == package
-          ? _value.package
-          : package // ignore: cast_nullable_to_non_nullable
-              as ProgramModel?,
-      workoutsCompleted: freezed == workoutsCompleted
-          ? _value.workoutsCompleted
-          : workoutsCompleted // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionWorkoutCompleted>?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        date: freezed == date
+            ? _value.date
+            : date // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        progress: null == progress
+            ? _value.progress
+            : progress // ignore: cast_nullable_to_non_nullable
+                  as int,
+        isFreeTrial: null == isFreeTrial
+            ? _value.isFreeTrial
+            : isFreeTrial // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isActive: null == isActive
+            ? _value.isActive
+            : isActive // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        type: freezed == type
+            ? _value.type
+            : type // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        package: freezed == package
+            ? _value.package
+            : package // ignore: cast_nullable_to_non_nullable
+                  as ProgramModel?,
+        workoutsCompleted: freezed == workoutsCompleted
+            ? _value.workoutsCompleted
+            : workoutsCompleted // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionWorkoutCompleted>?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of SubscriptionModel
@@ -138,20 +143,22 @@ class _$SubscriptionModelCopyWithImpl<$Res, $Val extends SubscriptionModel>
 /// @nodoc
 abstract class _$$SubscriptionModelImplCopyWith<$Res>
     implements $SubscriptionModelCopyWith<$Res> {
-  factory _$$SubscriptionModelImplCopyWith(_$SubscriptionModelImpl value,
-          $Res Function(_$SubscriptionModelImpl) then) =
-      __$$SubscriptionModelImplCopyWithImpl<$Res>;
+  factory _$$SubscriptionModelImplCopyWith(
+    _$SubscriptionModelImpl value,
+    $Res Function(_$SubscriptionModelImpl) then,
+  ) = __$$SubscriptionModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String id,
-      String? date,
-      int progress,
-      bool isFreeTrial,
-      bool isActive,
-      String? type,
-      ProgramModel? package,
-      List<SubscriptionWorkoutCompleted>? workoutsCompleted});
+  $Res call({
+    @JsonKey(name: "_id") String id,
+    String? date,
+    int progress,
+    bool isFreeTrial,
+    bool isActive,
+    String? type,
+    ProgramModel? package,
+    List<SubscriptionWorkoutCompleted>? workoutsCompleted,
+  });
 
   @override
   $ProgramModelCopyWith<$Res>? get package;
@@ -161,9 +168,10 @@ abstract class _$$SubscriptionModelImplCopyWith<$Res>
 class __$$SubscriptionModelImplCopyWithImpl<$Res>
     extends _$SubscriptionModelCopyWithImpl<$Res, _$SubscriptionModelImpl>
     implements _$$SubscriptionModelImplCopyWith<$Res> {
-  __$$SubscriptionModelImplCopyWithImpl(_$SubscriptionModelImpl _value,
-      $Res Function(_$SubscriptionModelImpl) _then)
-      : super(_value, _then);
+  __$$SubscriptionModelImplCopyWithImpl(
+    _$SubscriptionModelImpl _value,
+    $Res Function(_$SubscriptionModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SubscriptionModel
   /// with the given fields replaced by the non-null parameter values.
@@ -179,57 +187,59 @@ class __$$SubscriptionModelImplCopyWithImpl<$Res>
     Object? package = freezed,
     Object? workoutsCompleted = freezed,
   }) {
-    return _then(_$SubscriptionModelImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as String?,
-      progress: null == progress
-          ? _value.progress
-          : progress // ignore: cast_nullable_to_non_nullable
-              as int,
-      isFreeTrial: null == isFreeTrial
-          ? _value.isFreeTrial
-          : isFreeTrial // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isActive: null == isActive
-          ? _value.isActive
-          : isActive // ignore: cast_nullable_to_non_nullable
-              as bool,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as String?,
-      package: freezed == package
-          ? _value.package
-          : package // ignore: cast_nullable_to_non_nullable
-              as ProgramModel?,
-      workoutsCompleted: freezed == workoutsCompleted
-          ? _value._workoutsCompleted
-          : workoutsCompleted // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionWorkoutCompleted>?,
-    ));
+    return _then(
+      _$SubscriptionModelImpl(
+        id: null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+        date: freezed == date
+            ? _value.date
+            : date // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        progress: null == progress
+            ? _value.progress
+            : progress // ignore: cast_nullable_to_non_nullable
+                  as int,
+        isFreeTrial: null == isFreeTrial
+            ? _value.isFreeTrial
+            : isFreeTrial // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isActive: null == isActive
+            ? _value.isActive
+            : isActive // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        type: freezed == type
+            ? _value.type
+            : type // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        package: freezed == package
+            ? _value.package
+            : package // ignore: cast_nullable_to_non_nullable
+                  as ProgramModel?,
+        workoutsCompleted: freezed == workoutsCompleted
+            ? _value._workoutsCompleted
+            : workoutsCompleted // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionWorkoutCompleted>?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$SubscriptionModelImpl extends _SubscriptionModel {
-  const _$SubscriptionModelImpl(
-      {@JsonKey(name: "_id") required this.id,
-      this.date,
-      this.progress = 0,
-      this.isFreeTrial = false,
-      this.isActive = false,
-      this.type,
-      this.package,
-      final List<SubscriptionWorkoutCompleted>? workoutsCompleted})
-      : _workoutsCompleted = workoutsCompleted,
-        super._();
+  const _$SubscriptionModelImpl({
+    @JsonKey(name: "_id") required this.id,
+    this.date,
+    this.progress = 0,
+    this.isFreeTrial = false,
+    this.isActive = false,
+    this.type,
+    this.package,
+    List<SubscriptionWorkoutCompleted>? workoutsCompleted,
+  }) : _workoutsCompleted = workoutsCompleted,
+       super._();
 
   factory _$SubscriptionModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$SubscriptionModelImplFromJson(json);
@@ -283,22 +293,25 @@ class _$SubscriptionModelImpl extends _SubscriptionModel {
                 other.isActive == isActive) &&
             (identical(other.type, type) || other.type == type) &&
             (identical(other.package, package) || other.package == package) &&
-            const DeepCollectionEquality()
-                .equals(other._workoutsCompleted, _workoutsCompleted));
+            const DeepCollectionEquality().equals(
+              other._workoutsCompleted,
+              _workoutsCompleted,
+            ));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      date,
-      progress,
-      isFreeTrial,
-      isActive,
-      type,
-      package,
-      const DeepCollectionEquality().hash(_workoutsCompleted));
+    runtimeType,
+    id,
+    date,
+    progress,
+    isFreeTrial,
+    isActive,
+    type,
+    package,
+    const DeepCollectionEquality().hash(_workoutsCompleted),
+  );
 
   /// Create a copy of SubscriptionModel
   /// with the given fields replaced by the non-null parameter values.
@@ -307,27 +320,27 @@ class _$SubscriptionModelImpl extends _SubscriptionModel {
   @pragma('vm:prefer-inline')
   _$$SubscriptionModelImplCopyWith<_$SubscriptionModelImpl> get copyWith =>
       __$$SubscriptionModelImplCopyWithImpl<_$SubscriptionModelImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$SubscriptionModelImplToJson(
-      this,
-    );
+    return _$$SubscriptionModelImplToJson(this);
   }
 }
 
 abstract class _SubscriptionModel extends SubscriptionModel {
-  const factory _SubscriptionModel(
-          {@JsonKey(name: "_id") required final String id,
-          final String? date,
-          final int progress,
-          final bool isFreeTrial,
-          final bool isActive,
-          final String? type,
-          final ProgramModel? package,
-          final List<SubscriptionWorkoutCompleted>? workoutsCompleted}) =
-      _$SubscriptionModelImpl;
+  const factory _SubscriptionModel({
+    @JsonKey(name: "_id") required String id,
+    String? date,
+    int progress,
+    bool isFreeTrial,
+    bool isActive,
+    String? type,
+    ProgramModel? package,
+    List<SubscriptionWorkoutCompleted>? workoutsCompleted,
+  }) = _$SubscriptionModelImpl;
   const _SubscriptionModel._() : super._();
 
   factory _SubscriptionModel.fromJson(Map<String, dynamic> json) =

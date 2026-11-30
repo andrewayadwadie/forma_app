@@ -1,6 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import '../../../core/constants/app_images.dart';
@@ -35,8 +35,10 @@ class _SplashScreenState extends State<SplashScreen> {
     if ((await TokenHandler.getUserToken() != null &&
         await getIt.get<SecureStorage>().getValue(StorageKeys.userId) !=
             null)) {
+      if (!mounted) return;
       context.router.replace(const BottomTabsRoute());
     } else {
+      if (!mounted) return;
       context.router.replace(const IntroRoute());
     }
   }
@@ -63,7 +65,8 @@ class _SplashScreenState extends State<SplashScreen> {
           left: -30.w,
           child: SvgPicture.asset(
             AppImages.splashVector2,
-            color: Colors.white54,
+            colorFilter:
+                const ColorFilter.mode(Colors.white54, BlendMode.srcIn),
           ),
         ),
         Positioned(
@@ -71,7 +74,8 @@ class _SplashScreenState extends State<SplashScreen> {
           right: -30.w,
           child: SvgPicture.asset(
             AppImages.splashVector1,
-            color: Colors.white54,
+            colorFilter:
+                const ColorFilter.mode(Colors.white54, BlendMode.srcIn),
           ),
         ),
         Positioned(

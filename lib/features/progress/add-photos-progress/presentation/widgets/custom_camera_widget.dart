@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:camera/camera.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constants/app_icons.dart';
@@ -17,7 +17,7 @@ class CustomCameraWidget extends StatefulWidget {
   const CustomCameraWidget({super.key});
 
   @override
-  _CustomCameraWidgetState createState() => _CustomCameraWidgetState();
+  State<CustomCameraWidget> createState() => _CustomCameraWidgetState();
 }
 
 class _CustomCameraWidgetState extends State<CustomCameraWidget> {
@@ -136,6 +136,7 @@ class _CustomCameraWidgetState extends State<CustomCameraWidget> {
                   onTap: () async {
                     if (_cameraController.value.isTakingPicture) return;
                     XFile image = await _cameraController.takePicture();
+                    if (!context.mounted) return;
                     context.read<AddPhotoProgressBloc>().add(
                         AddPhotoProgressEvent.selectImage(File(image.path)));
                   },

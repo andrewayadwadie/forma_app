@@ -12,7 +12,8 @@ part of 'register_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$RegisterEvent {
@@ -20,26 +21,24 @@ mixin _$RegisterEvent {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
     required TResult Function() register,
     required TResult Function() resetErrorState,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
     TResult? Function()? register,
     TResult? Function()? resetErrorState,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
@@ -50,56 +49,53 @@ mixin _$RegisterEvent {
     TResult Function()? register,
     TResult Function()? resetErrorState,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $RegisterEventCopyWith<$Res> {
   factory $RegisterEventCopyWith(
-          RegisterEvent value, $Res Function(RegisterEvent) then) =
-      _$RegisterEventCopyWithImpl<$Res, RegisterEvent>;
+    RegisterEvent value,
+    $Res Function(RegisterEvent) then,
+  ) = _$RegisterEventCopyWithImpl<$Res, RegisterEvent>;
 }
 
 /// @nodoc
@@ -119,8 +115,9 @@ class _$RegisterEventCopyWithImpl<$Res, $Val extends RegisterEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -128,8 +125,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$RegisterEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -159,7 +157,7 @@ class _$StartedImpl implements _Started {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -174,7 +172,7 @@ class _$StartedImpl implements _Started {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -208,11 +206,11 @@ class _$StartedImpl implements _Started {
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -225,10 +223,10 @@ class _$StartedImpl implements _Started {
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -241,10 +239,10 @@ class _$StartedImpl implements _Started {
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -263,8 +261,9 @@ abstract class _Started implements RegisterEvent {
 /// @nodoc
 abstract class _$$UpdateFieldsImplCopyWith<$Res> {
   factory _$$UpdateFieldsImplCopyWith(
-          _$UpdateFieldsImpl value, $Res Function(_$UpdateFieldsImpl) then) =
-      __$$UpdateFieldsImplCopyWithImpl<$Res>;
+    _$UpdateFieldsImpl value,
+    $Res Function(_$UpdateFieldsImpl) then,
+  ) = __$$UpdateFieldsImplCopyWithImpl<$Res>;
   @useResult
   $Res call({RegisterFields registerFields, String value});
 }
@@ -274,27 +273,27 @@ class __$$UpdateFieldsImplCopyWithImpl<$Res>
     extends _$RegisterEventCopyWithImpl<$Res, _$UpdateFieldsImpl>
     implements _$$UpdateFieldsImplCopyWith<$Res> {
   __$$UpdateFieldsImplCopyWithImpl(
-      _$UpdateFieldsImpl _value, $Res Function(_$UpdateFieldsImpl) _then)
-      : super(_value, _then);
+    _$UpdateFieldsImpl _value,
+    $Res Function(_$UpdateFieldsImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? registerFields = null,
-    Object? value = null,
-  }) {
-    return _then(_$UpdateFieldsImpl(
-      null == registerFields
-          ? _value.registerFields
-          : registerFields // ignore: cast_nullable_to_non_nullable
-              as RegisterFields,
-      null == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+  $Res call({Object? registerFields = null, Object? value = null}) {
+    return _then(
+      _$UpdateFieldsImpl(
+        null == registerFields
+            ? _value.registerFields
+            : registerFields // ignore: cast_nullable_to_non_nullable
+                  as RegisterFields,
+        null == value
+            ? _value.value
+            : value // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ),
+    );
   }
 }
 
@@ -339,7 +338,7 @@ class _$UpdateFieldsImpl implements _UpdateFields {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -354,7 +353,7 @@ class _$UpdateFieldsImpl implements _UpdateFields {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -388,11 +387,11 @@ class _$UpdateFieldsImpl implements _UpdateFields {
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -405,10 +404,10 @@ class _$UpdateFieldsImpl implements _UpdateFields {
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -421,10 +420,10 @@ class _$UpdateFieldsImpl implements _UpdateFields {
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -437,8 +436,7 @@ class _$UpdateFieldsImpl implements _UpdateFields {
 }
 
 abstract class _UpdateFields implements RegisterEvent {
-  const factory _UpdateFields(
-          final RegisterFields registerFields, final String value) =
+  const factory _UpdateFields(RegisterFields registerFields, String value) =
       _$UpdateFieldsImpl;
 
   RegisterFields get registerFields;
@@ -454,20 +452,20 @@ abstract class _UpdateFields implements RegisterEvent {
 /// @nodoc
 abstract class _$$ToggleReceivemarketingMessagesImplCopyWith<$Res> {
   factory _$$ToggleReceivemarketingMessagesImplCopyWith(
-          _$ToggleReceivemarketingMessagesImpl value,
-          $Res Function(_$ToggleReceivemarketingMessagesImpl) then) =
-      __$$ToggleReceivemarketingMessagesImplCopyWithImpl<$Res>;
+    _$ToggleReceivemarketingMessagesImpl value,
+    $Res Function(_$ToggleReceivemarketingMessagesImpl) then,
+  ) = __$$ToggleReceivemarketingMessagesImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$ToggleReceivemarketingMessagesImplCopyWithImpl<$Res>
-    extends _$RegisterEventCopyWithImpl<$Res,
-        _$ToggleReceivemarketingMessagesImpl>
+    extends
+        _$RegisterEventCopyWithImpl<$Res, _$ToggleReceivemarketingMessagesImpl>
     implements _$$ToggleReceivemarketingMessagesImplCopyWith<$Res> {
   __$$ToggleReceivemarketingMessagesImplCopyWithImpl(
-      _$ToggleReceivemarketingMessagesImpl _value,
-      $Res Function(_$ToggleReceivemarketingMessagesImpl) _then)
-      : super(_value, _then);
+    _$ToggleReceivemarketingMessagesImpl _value,
+    $Res Function(_$ToggleReceivemarketingMessagesImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -499,7 +497,7 @@ class _$ToggleReceivemarketingMessagesImpl
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -514,7 +512,7 @@ class _$ToggleReceivemarketingMessagesImpl
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -548,11 +546,11 @@ class _$ToggleReceivemarketingMessagesImpl
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -565,10 +563,10 @@ class _$ToggleReceivemarketingMessagesImpl
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -581,10 +579,10 @@ class _$ToggleReceivemarketingMessagesImpl
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -604,18 +602,19 @@ abstract class _ToggleReceivemarketingMessages implements RegisterEvent {
 /// @nodoc
 abstract class _$$ToggleVisiblePasswordImplCopyWith<$Res> {
   factory _$$ToggleVisiblePasswordImplCopyWith(
-          _$ToggleVisiblePasswordImpl value,
-          $Res Function(_$ToggleVisiblePasswordImpl) then) =
-      __$$ToggleVisiblePasswordImplCopyWithImpl<$Res>;
+    _$ToggleVisiblePasswordImpl value,
+    $Res Function(_$ToggleVisiblePasswordImpl) then,
+  ) = __$$ToggleVisiblePasswordImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$ToggleVisiblePasswordImplCopyWithImpl<$Res>
     extends _$RegisterEventCopyWithImpl<$Res, _$ToggleVisiblePasswordImpl>
     implements _$$ToggleVisiblePasswordImplCopyWith<$Res> {
-  __$$ToggleVisiblePasswordImplCopyWithImpl(_$ToggleVisiblePasswordImpl _value,
-      $Res Function(_$ToggleVisiblePasswordImpl) _then)
-      : super(_value, _then);
+  __$$ToggleVisiblePasswordImplCopyWithImpl(
+    _$ToggleVisiblePasswordImpl _value,
+    $Res Function(_$ToggleVisiblePasswordImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -646,7 +645,7 @@ class _$ToggleVisiblePasswordImpl implements _ToggleVisiblePassword {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -661,7 +660,7 @@ class _$ToggleVisiblePasswordImpl implements _ToggleVisiblePassword {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -695,11 +694,11 @@ class _$ToggleVisiblePasswordImpl implements _ToggleVisiblePassword {
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -712,10 +711,10 @@ class _$ToggleVisiblePasswordImpl implements _ToggleVisiblePassword {
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -728,10 +727,10 @@ class _$ToggleVisiblePasswordImpl implements _ToggleVisiblePassword {
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -750,20 +749,20 @@ abstract class _ToggleVisiblePassword implements RegisterEvent {
 /// @nodoc
 abstract class _$$ToggleConfirmVisiblePasswordImplCopyWith<$Res> {
   factory _$$ToggleConfirmVisiblePasswordImplCopyWith(
-          _$ToggleConfirmVisiblePasswordImpl value,
-          $Res Function(_$ToggleConfirmVisiblePasswordImpl) then) =
-      __$$ToggleConfirmVisiblePasswordImplCopyWithImpl<$Res>;
+    _$ToggleConfirmVisiblePasswordImpl value,
+    $Res Function(_$ToggleConfirmVisiblePasswordImpl) then,
+  ) = __$$ToggleConfirmVisiblePasswordImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
 class __$$ToggleConfirmVisiblePasswordImplCopyWithImpl<$Res>
-    extends _$RegisterEventCopyWithImpl<$Res,
-        _$ToggleConfirmVisiblePasswordImpl>
+    extends
+        _$RegisterEventCopyWithImpl<$Res, _$ToggleConfirmVisiblePasswordImpl>
     implements _$$ToggleConfirmVisiblePasswordImplCopyWith<$Res> {
   __$$ToggleConfirmVisiblePasswordImplCopyWithImpl(
-      _$ToggleConfirmVisiblePasswordImpl _value,
-      $Res Function(_$ToggleConfirmVisiblePasswordImpl) _then)
-      : super(_value, _then);
+    _$ToggleConfirmVisiblePasswordImpl _value,
+    $Res Function(_$ToggleConfirmVisiblePasswordImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -795,7 +794,7 @@ class _$ToggleConfirmVisiblePasswordImpl
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -810,7 +809,7 @@ class _$ToggleConfirmVisiblePasswordImpl
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -844,11 +843,11 @@ class _$ToggleConfirmVisiblePasswordImpl
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -861,10 +860,10 @@ class _$ToggleConfirmVisiblePasswordImpl
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -877,10 +876,10 @@ class _$ToggleConfirmVisiblePasswordImpl
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -900,8 +899,9 @@ abstract class _ToggleConfirmVisiblePassword implements RegisterEvent {
 /// @nodoc
 abstract class _$$RegisterImplCopyWith<$Res> {
   factory _$$RegisterImplCopyWith(
-          _$RegisterImpl value, $Res Function(_$RegisterImpl) then) =
-      __$$RegisterImplCopyWithImpl<$Res>;
+    _$RegisterImpl value,
+    $Res Function(_$RegisterImpl) then,
+  ) = __$$RegisterImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -909,8 +909,9 @@ class __$$RegisterImplCopyWithImpl<$Res>
     extends _$RegisterEventCopyWithImpl<$Res, _$RegisterImpl>
     implements _$$RegisterImplCopyWith<$Res> {
   __$$RegisterImplCopyWithImpl(
-      _$RegisterImpl _value, $Res Function(_$RegisterImpl) _then)
-      : super(_value, _then);
+    _$RegisterImpl _value,
+    $Res Function(_$RegisterImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -940,7 +941,7 @@ class _$RegisterImpl implements _Register {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -955,7 +956,7 @@ class _$RegisterImpl implements _Register {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -989,11 +990,11 @@ class _$RegisterImpl implements _Register {
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -1006,10 +1007,10 @@ class _$RegisterImpl implements _Register {
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -1022,10 +1023,10 @@ class _$RegisterImpl implements _Register {
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -1043,9 +1044,10 @@ abstract class _Register implements RegisterEvent {
 
 /// @nodoc
 abstract class _$$ResetErrorStateImplCopyWith<$Res> {
-  factory _$$ResetErrorStateImplCopyWith(_$ResetErrorStateImpl value,
-          $Res Function(_$ResetErrorStateImpl) then) =
-      __$$ResetErrorStateImplCopyWithImpl<$Res>;
+  factory _$$ResetErrorStateImplCopyWith(
+    _$ResetErrorStateImpl value,
+    $Res Function(_$ResetErrorStateImpl) then,
+  ) = __$$ResetErrorStateImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -1053,8 +1055,9 @@ class __$$ResetErrorStateImplCopyWithImpl<$Res>
     extends _$RegisterEventCopyWithImpl<$Res, _$ResetErrorStateImpl>
     implements _$$ResetErrorStateImplCopyWith<$Res> {
   __$$ResetErrorStateImplCopyWithImpl(
-      _$ResetErrorStateImpl _value, $Res Function(_$ResetErrorStateImpl) _then)
-      : super(_value, _then);
+    _$ResetErrorStateImpl _value,
+    $Res Function(_$ResetErrorStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -1084,7 +1087,7 @@ class _$ResetErrorStateImpl implements _ResetErrorState {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(RegisterFields registerFields, String value)
-        updateFields,
+    updateFields,
     required TResult Function() toggleReceivemarketingMessages,
     required TResult Function() toggleVisiblePassword,
     required TResult Function() toggleConfirmVisiblePassword,
@@ -1099,7 +1102,7 @@ class _$ResetErrorStateImpl implements _ResetErrorState {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(RegisterFields registerFields, String value)?
-        updateFields,
+    updateFields,
     TResult? Function()? toggleReceivemarketingMessages,
     TResult? Function()? toggleVisiblePassword,
     TResult? Function()? toggleConfirmVisiblePassword,
@@ -1133,11 +1136,11 @@ class _$ResetErrorStateImpl implements _ResetErrorState {
     required TResult Function(_Started value) started,
     required TResult Function(_UpdateFields value) updateFields,
     required TResult Function(_ToggleReceivemarketingMessages value)
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     required TResult Function(_ToggleVisiblePassword value)
-        toggleVisiblePassword,
+    toggleVisiblePassword,
     required TResult Function(_ToggleConfirmVisiblePassword value)
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     required TResult Function(_Register value) register,
     required TResult Function(_ResetErrorState value) resetErrorState,
   }) {
@@ -1150,10 +1153,10 @@ class _$ResetErrorStateImpl implements _ResetErrorState {
     TResult? Function(_Started value)? started,
     TResult? Function(_UpdateFields value)? updateFields,
     TResult? Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult? Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult? Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult? Function(_Register value)? register,
     TResult? Function(_ResetErrorState value)? resetErrorState,
   }) {
@@ -1166,10 +1169,10 @@ class _$ResetErrorStateImpl implements _ResetErrorState {
     TResult Function(_Started value)? started,
     TResult Function(_UpdateFields value)? updateFields,
     TResult Function(_ToggleReceivemarketingMessages value)?
-        toggleReceivemarketingMessages,
+    toggleReceivemarketingMessages,
     TResult Function(_ToggleVisiblePassword value)? toggleVisiblePassword,
     TResult Function(_ToggleConfirmVisiblePassword value)?
-        toggleConfirmVisiblePassword,
+    toggleConfirmVisiblePassword,
     TResult Function(_Register value)? register,
     TResult Function(_ResetErrorState value)? resetErrorState,
     required TResult orElse(),
@@ -1211,23 +1214,25 @@ mixin _$RegisterState {
 /// @nodoc
 abstract class $RegisterStateCopyWith<$Res> {
   factory $RegisterStateCopyWith(
-          RegisterState value, $Res Function(RegisterState) then) =
-      _$RegisterStateCopyWithImpl<$Res, RegisterState>;
+    RegisterState value,
+    $Res Function(RegisterState) then,
+  ) = _$RegisterStateCopyWithImpl<$Res, RegisterState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      int activeStep,
-      String? phoneNumber,
-      String? fullName,
-      String? email,
-      String? password,
-      String? confirmPassword,
-      String? referralCode,
-      String? errorMsg,
-      bool receivemarketingMessages,
-      bool isPasswordVisible,
-      bool isConfirmPasswordVisible,
-      UserModel? user});
+  $Res call({
+    RequestState requestState,
+    int activeStep,
+    String? phoneNumber,
+    String? fullName,
+    String? email,
+    String? password,
+    String? confirmPassword,
+    String? referralCode,
+    String? errorMsg,
+    bool receivemarketingMessages,
+    bool isPasswordVisible,
+    bool isConfirmPasswordVisible,
+    UserModel? user,
+  });
 
   $UserModelCopyWith<$Res>? get user;
 }
@@ -1261,60 +1266,62 @@ class _$RegisterStateCopyWithImpl<$Res, $Val extends RegisterState>
     Object? isConfirmPasswordVisible = null,
     Object? user = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      activeStep: null == activeStep
-          ? _value.activeStep
-          : activeStep // ignore: cast_nullable_to_non_nullable
-              as int,
-      phoneNumber: freezed == phoneNumber
-          ? _value.phoneNumber
-          : phoneNumber // ignore: cast_nullable_to_non_nullable
-              as String?,
-      fullName: freezed == fullName
-          ? _value.fullName
-          : fullName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      email: freezed == email
-          ? _value.email
-          : email // ignore: cast_nullable_to_non_nullable
-              as String?,
-      password: freezed == password
-          ? _value.password
-          : password // ignore: cast_nullable_to_non_nullable
-              as String?,
-      confirmPassword: freezed == confirmPassword
-          ? _value.confirmPassword
-          : confirmPassword // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralCode: freezed == referralCode
-          ? _value.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      receivemarketingMessages: null == receivemarketingMessages
-          ? _value.receivemarketingMessages
-          : receivemarketingMessages // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isPasswordVisible: null == isPasswordVisible
-          ? _value.isPasswordVisible
-          : isPasswordVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isConfirmPasswordVisible: null == isConfirmPasswordVisible
-          ? _value.isConfirmPasswordVisible
-          : isConfirmPasswordVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-      user: freezed == user
-          ? _value.user
-          : user // ignore: cast_nullable_to_non_nullable
-              as UserModel?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        activeStep: null == activeStep
+            ? _value.activeStep
+            : activeStep // ignore: cast_nullable_to_non_nullable
+                  as int,
+        phoneNumber: freezed == phoneNumber
+            ? _value.phoneNumber
+            : phoneNumber // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        fullName: freezed == fullName
+            ? _value.fullName
+            : fullName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        email: freezed == email
+            ? _value.email
+            : email // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        password: freezed == password
+            ? _value.password
+            : password // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        confirmPassword: freezed == confirmPassword
+            ? _value.confirmPassword
+            : confirmPassword // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        referralCode: freezed == referralCode
+            ? _value.referralCode
+            : referralCode // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        receivemarketingMessages: null == receivemarketingMessages
+            ? _value.receivemarketingMessages
+            : receivemarketingMessages // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isPasswordVisible: null == isPasswordVisible
+            ? _value.isPasswordVisible
+            : isPasswordVisible // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isConfirmPasswordVisible: null == isConfirmPasswordVisible
+            ? _value.isConfirmPasswordVisible
+            : isConfirmPasswordVisible // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        user: freezed == user
+            ? _value.user
+            : user // ignore: cast_nullable_to_non_nullable
+                  as UserModel?,
+      ) as $Val,
+    );
   }
 
   /// Create a copy of RegisterState
@@ -1336,24 +1343,26 @@ class _$RegisterStateCopyWithImpl<$Res, $Val extends RegisterState>
 abstract class _$$RegisterStateImplCopyWith<$Res>
     implements $RegisterStateCopyWith<$Res> {
   factory _$$RegisterStateImplCopyWith(
-          _$RegisterStateImpl value, $Res Function(_$RegisterStateImpl) then) =
-      __$$RegisterStateImplCopyWithImpl<$Res>;
+    _$RegisterStateImpl value,
+    $Res Function(_$RegisterStateImpl) then,
+  ) = __$$RegisterStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      int activeStep,
-      String? phoneNumber,
-      String? fullName,
-      String? email,
-      String? password,
-      String? confirmPassword,
-      String? referralCode,
-      String? errorMsg,
-      bool receivemarketingMessages,
-      bool isPasswordVisible,
-      bool isConfirmPasswordVisible,
-      UserModel? user});
+  $Res call({
+    RequestState requestState,
+    int activeStep,
+    String? phoneNumber,
+    String? fullName,
+    String? email,
+    String? password,
+    String? confirmPassword,
+    String? referralCode,
+    String? errorMsg,
+    bool receivemarketingMessages,
+    bool isPasswordVisible,
+    bool isConfirmPasswordVisible,
+    UserModel? user,
+  });
 
   @override
   $UserModelCopyWith<$Res>? get user;
@@ -1364,8 +1373,9 @@ class __$$RegisterStateImplCopyWithImpl<$Res>
     extends _$RegisterStateCopyWithImpl<$Res, _$RegisterStateImpl>
     implements _$$RegisterStateImplCopyWith<$Res> {
   __$$RegisterStateImplCopyWithImpl(
-      _$RegisterStateImpl _value, $Res Function(_$RegisterStateImpl) _then)
-      : super(_value, _then);
+    _$RegisterStateImpl _value,
+    $Res Function(_$RegisterStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of RegisterState
   /// with the given fields replaced by the non-null parameter values.
@@ -1386,80 +1396,83 @@ class __$$RegisterStateImplCopyWithImpl<$Res>
     Object? isConfirmPasswordVisible = null,
     Object? user = freezed,
   }) {
-    return _then(_$RegisterStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      activeStep: null == activeStep
-          ? _value.activeStep
-          : activeStep // ignore: cast_nullable_to_non_nullable
-              as int,
-      phoneNumber: freezed == phoneNumber
-          ? _value.phoneNumber
-          : phoneNumber // ignore: cast_nullable_to_non_nullable
-              as String?,
-      fullName: freezed == fullName
-          ? _value.fullName
-          : fullName // ignore: cast_nullable_to_non_nullable
-              as String?,
-      email: freezed == email
-          ? _value.email
-          : email // ignore: cast_nullable_to_non_nullable
-              as String?,
-      password: freezed == password
-          ? _value.password
-          : password // ignore: cast_nullable_to_non_nullable
-              as String?,
-      confirmPassword: freezed == confirmPassword
-          ? _value.confirmPassword
-          : confirmPassword // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralCode: freezed == referralCode
-          ? _value.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-      receivemarketingMessages: null == receivemarketingMessages
-          ? _value.receivemarketingMessages
-          : receivemarketingMessages // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isPasswordVisible: null == isPasswordVisible
-          ? _value.isPasswordVisible
-          : isPasswordVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-      isConfirmPasswordVisible: null == isConfirmPasswordVisible
-          ? _value.isConfirmPasswordVisible
-          : isConfirmPasswordVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-      user: freezed == user
-          ? _value.user
-          : user // ignore: cast_nullable_to_non_nullable
-              as UserModel?,
-    ));
+    return _then(
+      _$RegisterStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        activeStep: null == activeStep
+            ? _value.activeStep
+            : activeStep // ignore: cast_nullable_to_non_nullable
+                  as int,
+        phoneNumber: freezed == phoneNumber
+            ? _value.phoneNumber
+            : phoneNumber // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        fullName: freezed == fullName
+            ? _value.fullName
+            : fullName // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        email: freezed == email
+            ? _value.email
+            : email // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        password: freezed == password
+            ? _value.password
+            : password // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        confirmPassword: freezed == confirmPassword
+            ? _value.confirmPassword
+            : confirmPassword // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        referralCode: freezed == referralCode
+            ? _value.referralCode
+            : referralCode // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        receivemarketingMessages: null == receivemarketingMessages
+            ? _value.receivemarketingMessages
+            : receivemarketingMessages // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isPasswordVisible: null == isPasswordVisible
+            ? _value.isPasswordVisible
+            : isPasswordVisible // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        isConfirmPasswordVisible: null == isConfirmPasswordVisible
+            ? _value.isConfirmPasswordVisible
+            : isConfirmPasswordVisible // ignore: cast_nullable_to_non_nullable
+                  as bool,
+        user: freezed == user
+            ? _value.user
+            : user // ignore: cast_nullable_to_non_nullable
+                  as UserModel?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$RegisterStateImpl implements _RegisterState {
-  const _$RegisterStateImpl(
-      {this.requestState = RequestState.init,
-      this.activeStep = 1,
-      this.phoneNumber,
-      this.fullName,
-      this.email,
-      this.password,
-      this.confirmPassword,
-      this.referralCode,
-      this.errorMsg,
-      this.receivemarketingMessages = true,
-      this.isPasswordVisible = false,
-      this.isConfirmPasswordVisible = false,
-      this.user});
+  const _$RegisterStateImpl({
+    this.requestState = RequestState.init,
+    this.activeStep = 1,
+    this.phoneNumber,
+    this.fullName,
+    this.email,
+    this.password,
+    this.confirmPassword,
+    this.referralCode,
+    this.errorMsg,
+    this.receivemarketingMessages = true,
+    this.isPasswordVisible = false,
+    this.isConfirmPasswordVisible = false,
+    this.user,
+  });
 
   @override
   @JsonKey()
@@ -1521,32 +1534,37 @@ class _$RegisterStateImpl implements _RegisterState {
             (identical(other.errorMsg, errorMsg) ||
                 other.errorMsg == errorMsg) &&
             (identical(
-                    other.receivemarketingMessages, receivemarketingMessages) ||
+                  other.receivemarketingMessages,
+                  receivemarketingMessages,
+                ) ||
                 other.receivemarketingMessages == receivemarketingMessages) &&
             (identical(other.isPasswordVisible, isPasswordVisible) ||
                 other.isPasswordVisible == isPasswordVisible) &&
             (identical(
-                    other.isConfirmPasswordVisible, isConfirmPasswordVisible) ||
+                  other.isConfirmPasswordVisible,
+                  isConfirmPasswordVisible,
+                ) ||
                 other.isConfirmPasswordVisible == isConfirmPasswordVisible) &&
             (identical(other.user, user) || other.user == user));
   }
 
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      requestState,
-      activeStep,
-      phoneNumber,
-      fullName,
-      email,
-      password,
-      confirmPassword,
-      referralCode,
-      errorMsg,
-      receivemarketingMessages,
-      isPasswordVisible,
-      isConfirmPasswordVisible,
-      user);
+    runtimeType,
+    requestState,
+    activeStep,
+    phoneNumber,
+    fullName,
+    email,
+    password,
+    confirmPassword,
+    referralCode,
+    errorMsg,
+    receivemarketingMessages,
+    isPasswordVisible,
+    isConfirmPasswordVisible,
+    user,
+  );
 
   /// Create a copy of RegisterState
   /// with the given fields replaced by the non-null parameter values.
@@ -1558,20 +1576,21 @@ class _$RegisterStateImpl implements _RegisterState {
 }
 
 abstract class _RegisterState implements RegisterState {
-  const factory _RegisterState(
-      {final RequestState requestState,
-      final int activeStep,
-      final String? phoneNumber,
-      final String? fullName,
-      final String? email,
-      final String? password,
-      final String? confirmPassword,
-      final String? referralCode,
-      final String? errorMsg,
-      final bool receivemarketingMessages,
-      final bool isPasswordVisible,
-      final bool isConfirmPasswordVisible,
-      final UserModel? user}) = _$RegisterStateImpl;
+  const factory _RegisterState({
+    RequestState requestState,
+    int activeStep,
+    String? phoneNumber,
+    String? fullName,
+    String? email,
+    String? password,
+    String? confirmPassword,
+    String? referralCode,
+    String? errorMsg,
+    bool receivemarketingMessages,
+    bool isPasswordVisible,
+    bool isConfirmPasswordVisible,
+    UserModel? user,
+  }) = _$RegisterStateImpl;
 
   @override
   RequestState get requestState;

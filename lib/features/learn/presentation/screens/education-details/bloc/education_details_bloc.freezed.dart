@@ -12,54 +12,52 @@ part of 'education_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$EducationDetailsEvent {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $EducationDetailsEventCopyWith<$Res> {
-  factory $EducationDetailsEventCopyWith(EducationDetailsEvent value,
-          $Res Function(EducationDetailsEvent) then) =
-      _$EducationDetailsEventCopyWithImpl<$Res, EducationDetailsEvent>;
+  factory $EducationDetailsEventCopyWith(
+    EducationDetailsEvent value,
+    $Res Function(EducationDetailsEvent) then,
+  ) = _$EducationDetailsEventCopyWithImpl<$Res, EducationDetailsEvent>;
 }
 
 /// @nodoc
-class _$EducationDetailsEventCopyWithImpl<$Res,
-        $Val extends EducationDetailsEvent>
+class _$EducationDetailsEventCopyWithImpl<
+  $Res,
+  $Val extends EducationDetailsEvent
+>
     implements $EducationDetailsEventCopyWith<$Res> {
   _$EducationDetailsEventCopyWithImpl(this._value, this._then);
 
@@ -75,8 +73,9 @@ class _$EducationDetailsEventCopyWithImpl<$Res,
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -84,8 +83,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$EducationDetailsEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of EducationDetailsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -112,17 +112,13 @@ class _$StartedImpl implements _Started {
 
   @override
   @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() started,
-  }) {
+  TResult when<TResult extends Object?>({required TResult Function() started}) {
     return started();
   }
 
   @override
   @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? started,
-  }) {
+  TResult? whenOrNull<TResult extends Object?>({TResult? Function()? started}) {
     return started?.call();
   }
 
@@ -186,17 +182,23 @@ mixin _$EducationDetailsState {
 
 /// @nodoc
 abstract class $EducationDetailsStateCopyWith<$Res> {
-  factory $EducationDetailsStateCopyWith(EducationDetailsState value,
-          $Res Function(EducationDetailsState) then) =
-      _$EducationDetailsStateCopyWithImpl<$Res, EducationDetailsState>;
+  factory $EducationDetailsStateCopyWith(
+    EducationDetailsState value,
+    $Res Function(EducationDetailsState) then,
+  ) = _$EducationDetailsStateCopyWithImpl<$Res, EducationDetailsState>;
   @useResult
-  $Res call(
-      {RequestState requestState, List<ModuleModel> modules, String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    List<ModuleModel> modules,
+    String? errorMsg,
+  });
 }
 
 /// @nodoc
-class _$EducationDetailsStateCopyWithImpl<$Res,
-        $Val extends EducationDetailsState>
+class _$EducationDetailsStateCopyWithImpl<
+  $Res,
+  $Val extends EducationDetailsState
+>
     implements $EducationDetailsStateCopyWith<$Res> {
   _$EducationDetailsStateCopyWithImpl(this._value, this._then);
 
@@ -214,20 +216,22 @@ class _$EducationDetailsStateCopyWithImpl<$Res,
     Object? modules = null,
     Object? errorMsg = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      modules: null == modules
-          ? _value.modules
-          : modules // ignore: cast_nullable_to_non_nullable
-              as List<ModuleModel>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        modules: null == modules
+            ? _value.modules
+            : modules // ignore: cast_nullable_to_non_nullable
+                  as List<ModuleModel>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
@@ -235,12 +239,16 @@ class _$EducationDetailsStateCopyWithImpl<$Res,
 abstract class _$$InitialImplCopyWith<$Res>
     implements $EducationDetailsStateCopyWith<$Res> {
   factory _$$InitialImplCopyWith(
-          _$InitialImpl value, $Res Function(_$InitialImpl) then) =
-      __$$InitialImplCopyWithImpl<$Res>;
+    _$InitialImpl value,
+    $Res Function(_$InitialImpl) then,
+  ) = __$$InitialImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState, List<ModuleModel> modules, String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    List<ModuleModel> modules,
+    String? errorMsg,
+  });
 }
 
 /// @nodoc
@@ -248,8 +256,9 @@ class __$$InitialImplCopyWithImpl<$Res>
     extends _$EducationDetailsStateCopyWithImpl<$Res, _$InitialImpl>
     implements _$$InitialImplCopyWith<$Res> {
   __$$InitialImplCopyWithImpl(
-      _$InitialImpl _value, $Res Function(_$InitialImpl) _then)
-      : super(_value, _then);
+    _$InitialImpl _value,
+    $Res Function(_$InitialImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of EducationDetailsState
   /// with the given fields replaced by the non-null parameter values.
@@ -260,31 +269,33 @@ class __$$InitialImplCopyWithImpl<$Res>
     Object? modules = null,
     Object? errorMsg = freezed,
   }) {
-    return _then(_$InitialImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      modules: null == modules
-          ? _value._modules
-          : modules // ignore: cast_nullable_to_non_nullable
-              as List<ModuleModel>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$InitialImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        modules: null == modules
+            ? _value._modules
+            : modules // ignore: cast_nullable_to_non_nullable
+                  as List<ModuleModel>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$InitialImpl implements _Initial {
-  const _$InitialImpl(
-      {this.requestState = RequestState.init,
-      final List<ModuleModel> modules = const [],
-      this.errorMsg})
-      : _modules = modules;
+  const _$InitialImpl({
+    this.requestState = RequestState.init,
+    List<ModuleModel> modules = const [],
+    this.errorMsg,
+  }) : _modules = modules;
 
   @override
   @JsonKey()
@@ -319,8 +330,12 @@ class _$InitialImpl implements _Initial {
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, requestState,
-      const DeepCollectionEquality().hash(_modules), errorMsg);
+  int get hashCode => Object.hash(
+    runtimeType,
+    requestState,
+    const DeepCollectionEquality().hash(_modules),
+    errorMsg,
+  );
 
   /// Create a copy of EducationDetailsState
   /// with the given fields replaced by the non-null parameter values.
@@ -332,10 +347,11 @@ class _$InitialImpl implements _Initial {
 }
 
 abstract class _Initial implements EducationDetailsState {
-  const factory _Initial(
-      {final RequestState requestState,
-      final List<ModuleModel> modules,
-      final String? errorMsg}) = _$InitialImpl;
+  const factory _Initial({
+    RequestState requestState,
+    List<ModuleModel> modules,
+    String? errorMsg,
+  }) = _$InitialImpl;
 
   @override
   RequestState get requestState;

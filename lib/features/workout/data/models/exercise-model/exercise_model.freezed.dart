@@ -12,7 +12,8 @@ part of 'exercise_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 ExerciseModel _$ExerciseModelFromJson(Map<String, dynamic> json) {
   return _ExerciseModel.fromJson(json);
@@ -55,20 +56,22 @@ mixin _$ExerciseModel {
 /// @nodoc
 abstract class $ExerciseModelCopyWith<$Res> {
   factory $ExerciseModelCopyWith(
-          ExerciseModel value, $Res Function(ExerciseModel) then) =
-      _$ExerciseModelCopyWithImpl<$Res, ExerciseModel>;
+    ExerciseModel value,
+    $Res Function(ExerciseModel) then,
+  ) = _$ExerciseModelCopyWithImpl<$Res, ExerciseModel>;
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? name,
-      @HiveField(2) String? description,
-      @HiveField(3) String? video,
-      @HiveField(4) List<int> sets,
-      @HiveField(5) int? restInSeconds,
-      @HiveField(6) String? createdAt,
-      @HiveField(7) String? updatedAt,
-      @HiveField(8) String? image,
-      @HiveField(9) List<String> instructions});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? name,
+    @HiveField(2) String? description,
+    @HiveField(3) String? video,
+    @HiveField(4) List<int> sets,
+    @HiveField(5) int? restInSeconds,
+    @HiveField(6) String? createdAt,
+    @HiveField(7) String? updatedAt,
+    @HiveField(8) String? image,
+    @HiveField(9) List<String> instructions,
+  });
 }
 
 /// @nodoc
@@ -97,48 +100,50 @@ class _$ExerciseModelCopyWithImpl<$Res, $Val extends ExerciseModel>
     Object? image = freezed,
     Object? instructions = null,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      video: freezed == video
-          ? _value.video
-          : video // ignore: cast_nullable_to_non_nullable
-              as String?,
-      sets: null == sets
-          ? _value.sets
-          : sets // ignore: cast_nullable_to_non_nullable
-              as List<int>,
-      restInSeconds: freezed == restInSeconds
-          ? _value.restInSeconds
-          : restInSeconds // ignore: cast_nullable_to_non_nullable
-              as int?,
-      createdAt: freezed == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedAt: freezed == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      instructions: null == instructions
-          ? _value.instructions
-          : instructions // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        description: freezed == description
+            ? _value.description
+            : description // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        video: freezed == video
+            ? _value.video
+            : video // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        sets: null == sets
+            ? _value.sets
+            : sets // ignore: cast_nullable_to_non_nullable
+                  as List<int>,
+        restInSeconds: freezed == restInSeconds
+            ? _value.restInSeconds
+            : restInSeconds // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        createdAt: freezed == createdAt
+            ? _value.createdAt
+            : createdAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedAt: freezed == updatedAt
+            ? _value.updatedAt
+            : updatedAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        instructions: null == instructions
+            ? _value.instructions
+            : instructions // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+      ) as $Val,
+    );
   }
 }
 
@@ -146,21 +151,23 @@ class _$ExerciseModelCopyWithImpl<$Res, $Val extends ExerciseModel>
 abstract class _$$ExerciseModelImplCopyWith<$Res>
     implements $ExerciseModelCopyWith<$Res> {
   factory _$$ExerciseModelImplCopyWith(
-          _$ExerciseModelImpl value, $Res Function(_$ExerciseModelImpl) then) =
-      __$$ExerciseModelImplCopyWithImpl<$Res>;
+    _$ExerciseModelImpl value,
+    $Res Function(_$ExerciseModelImpl) then,
+  ) = __$$ExerciseModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@HiveField(0) @JsonKey(name: "_id") String? id,
-      @HiveField(1) String? name,
-      @HiveField(2) String? description,
-      @HiveField(3) String? video,
-      @HiveField(4) List<int> sets,
-      @HiveField(5) int? restInSeconds,
-      @HiveField(6) String? createdAt,
-      @HiveField(7) String? updatedAt,
-      @HiveField(8) String? image,
-      @HiveField(9) List<String> instructions});
+  $Res call({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? name,
+    @HiveField(2) String? description,
+    @HiveField(3) String? video,
+    @HiveField(4) List<int> sets,
+    @HiveField(5) int? restInSeconds,
+    @HiveField(6) String? createdAt,
+    @HiveField(7) String? updatedAt,
+    @HiveField(8) String? image,
+    @HiveField(9) List<String> instructions,
+  });
 }
 
 /// @nodoc
@@ -168,8 +175,9 @@ class __$$ExerciseModelImplCopyWithImpl<$Res>
     extends _$ExerciseModelCopyWithImpl<$Res, _$ExerciseModelImpl>
     implements _$$ExerciseModelImplCopyWith<$Res> {
   __$$ExerciseModelImplCopyWithImpl(
-      _$ExerciseModelImpl _value, $Res Function(_$ExerciseModelImpl) _then)
-      : super(_value, _then);
+    _$ExerciseModelImpl _value,
+    $Res Function(_$ExerciseModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of ExerciseModel
   /// with the given fields replaced by the non-null parameter values.
@@ -187,68 +195,70 @@ class __$$ExerciseModelImplCopyWithImpl<$Res>
     Object? image = freezed,
     Object? instructions = null,
   }) {
-    return _then(_$ExerciseModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      video: freezed == video
-          ? _value.video
-          : video // ignore: cast_nullable_to_non_nullable
-              as String?,
-      sets: null == sets
-          ? _value._sets
-          : sets // ignore: cast_nullable_to_non_nullable
-              as List<int>,
-      restInSeconds: freezed == restInSeconds
-          ? _value.restInSeconds
-          : restInSeconds // ignore: cast_nullable_to_non_nullable
-              as int?,
-      createdAt: freezed == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      updatedAt: freezed == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as String?,
-      image: freezed == image
-          ? _value.image
-          : image // ignore: cast_nullable_to_non_nullable
-              as String?,
-      instructions: null == instructions
-          ? _value._instructions
-          : instructions // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-    ));
+    return _then(
+      _$ExerciseModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        description: freezed == description
+            ? _value.description
+            : description // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        video: freezed == video
+            ? _value.video
+            : video // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        sets: null == sets
+            ? _value._sets
+            : sets // ignore: cast_nullable_to_non_nullable
+                  as List<int>,
+        restInSeconds: freezed == restInSeconds
+            ? _value.restInSeconds
+            : restInSeconds // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        createdAt: freezed == createdAt
+            ? _value.createdAt
+            : createdAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        updatedAt: freezed == updatedAt
+            ? _value.updatedAt
+            : updatedAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        image: freezed == image
+            ? _value.image
+            : image // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        instructions: null == instructions
+            ? _value._instructions
+            : instructions // ignore: cast_nullable_to_non_nullable
+                  as List<String>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$ExerciseModelImpl extends _ExerciseModel {
-  const _$ExerciseModelImpl(
-      {@HiveField(0) @JsonKey(name: "_id") this.id,
-      @HiveField(1) this.name,
-      @HiveField(2) this.description,
-      @HiveField(3) this.video,
-      @HiveField(4) final List<int> sets = const [],
-      @HiveField(5) this.restInSeconds,
-      @HiveField(6) this.createdAt = "created_at",
-      @HiveField(7) this.updatedAt = "updated_at",
-      @HiveField(8) this.image,
-      @HiveField(9) final List<String> instructions = const []})
-      : _sets = sets,
-        _instructions = instructions,
-        super._();
+  const _$ExerciseModelImpl({
+    @HiveField(0) @JsonKey(name: "_id") this.id,
+    @HiveField(1) this.name,
+    @HiveField(2) this.description,
+    @HiveField(3) this.video,
+    @HiveField(4) List<int> sets = const [],
+    @HiveField(5) this.restInSeconds,
+    @HiveField(6) this.createdAt = "created_at",
+    @HiveField(7) this.updatedAt = "updated_at",
+    @HiveField(8) this.image,
+    @HiveField(9) List<String> instructions = const [],
+  }) : _sets = sets,
+       _instructions = instructions,
+       super._();
 
   factory _$ExerciseModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$ExerciseModelImplFromJson(json);
@@ -323,24 +333,27 @@ class _$ExerciseModelImpl extends _ExerciseModel {
             (identical(other.updatedAt, updatedAt) ||
                 other.updatedAt == updatedAt) &&
             (identical(other.image, image) || other.image == image) &&
-            const DeepCollectionEquality()
-                .equals(other._instructions, _instructions));
+            const DeepCollectionEquality().equals(
+              other._instructions,
+              _instructions,
+            ));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      name,
-      description,
-      video,
-      const DeepCollectionEquality().hash(_sets),
-      restInSeconds,
-      createdAt,
-      updatedAt,
-      image,
-      const DeepCollectionEquality().hash(_instructions));
+    runtimeType,
+    id,
+    name,
+    description,
+    video,
+    const DeepCollectionEquality().hash(_sets),
+    restInSeconds,
+    createdAt,
+    updatedAt,
+    image,
+    const DeepCollectionEquality().hash(_instructions),
+  );
 
   /// Create a copy of ExerciseModel
   /// with the given fields replaced by the non-null parameter values.
@@ -352,24 +365,23 @@ class _$ExerciseModelImpl extends _ExerciseModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$ExerciseModelImplToJson(
-      this,
-    );
+    return _$$ExerciseModelImplToJson(this);
   }
 }
 
 abstract class _ExerciseModel extends ExerciseModel {
-  const factory _ExerciseModel(
-      {@HiveField(0) @JsonKey(name: "_id") final String? id,
-      @HiveField(1) final String? name,
-      @HiveField(2) final String? description,
-      @HiveField(3) final String? video,
-      @HiveField(4) final List<int> sets,
-      @HiveField(5) final int? restInSeconds,
-      @HiveField(6) final String? createdAt,
-      @HiveField(7) final String? updatedAt,
-      @HiveField(8) final String? image,
-      @HiveField(9) final List<String> instructions}) = _$ExerciseModelImpl;
+  const factory _ExerciseModel({
+    @HiveField(0) @JsonKey(name: "_id") String? id,
+    @HiveField(1) String? name,
+    @HiveField(2) String? description,
+    @HiveField(3) String? video,
+    @HiveField(4) List<int> sets,
+    @HiveField(5) int? restInSeconds,
+    @HiveField(6) String? createdAt,
+    @HiveField(7) String? updatedAt,
+    @HiveField(8) String? image,
+    @HiveField(9) List<String> instructions,
+  }) = _$ExerciseModelImpl;
   const _ExerciseModel._() : super._();
 
   factory _ExerciseModel.fromJson(Map<String, dynamic> json) =

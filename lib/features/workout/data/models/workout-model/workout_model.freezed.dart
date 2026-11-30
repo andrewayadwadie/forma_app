@@ -12,7 +12,8 @@ part of 'workout_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 WorkoutModel _$WorkoutModelFromJson(Map<String, dynamic> json) {
   return _WorkoutModel.fromJson(json);
@@ -35,8 +36,9 @@ mixin _$WorkoutModel {
 /// @nodoc
 abstract class $WorkoutModelCopyWith<$Res> {
   factory $WorkoutModelCopyWith(
-          WorkoutModel value, $Res Function(WorkoutModel) then) =
-      _$WorkoutModelCopyWithImpl<$Res, WorkoutModel>;
+    WorkoutModel value,
+    $Res Function(WorkoutModel) then,
+  ) = _$WorkoutModelCopyWithImpl<$Res, WorkoutModel>;
   @useResult
   $Res call({List<WeekModel> weeks});
 }
@@ -55,15 +57,15 @@ class _$WorkoutModelCopyWithImpl<$Res, $Val extends WorkoutModel>
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? weeks = null,
-  }) {
-    return _then(_value.copyWith(
-      weeks: null == weeks
-          ? _value.weeks
-          : weeks // ignore: cast_nullable_to_non_nullable
-              as List<WeekModel>,
-    ) as $Val);
+  $Res call({Object? weeks = null}) {
+    return _then(
+      _value.copyWith(
+        weeks: null == weeks
+            ? _value.weeks
+            : weeks // ignore: cast_nullable_to_non_nullable
+                  as List<WeekModel>,
+      ) as $Val,
+    );
   }
 }
 
@@ -71,8 +73,9 @@ class _$WorkoutModelCopyWithImpl<$Res, $Val extends WorkoutModel>
 abstract class _$$WorkoutModelImplCopyWith<$Res>
     implements $WorkoutModelCopyWith<$Res> {
   factory _$$WorkoutModelImplCopyWith(
-          _$WorkoutModelImpl value, $Res Function(_$WorkoutModelImpl) then) =
-      __$$WorkoutModelImplCopyWithImpl<$Res>;
+    _$WorkoutModelImpl value,
+    $Res Function(_$WorkoutModelImpl) then,
+  ) = __$$WorkoutModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<WeekModel> weeks});
@@ -83,31 +86,32 @@ class __$$WorkoutModelImplCopyWithImpl<$Res>
     extends _$WorkoutModelCopyWithImpl<$Res, _$WorkoutModelImpl>
     implements _$$WorkoutModelImplCopyWith<$Res> {
   __$$WorkoutModelImplCopyWithImpl(
-      _$WorkoutModelImpl _value, $Res Function(_$WorkoutModelImpl) _then)
-      : super(_value, _then);
+    _$WorkoutModelImpl _value,
+    $Res Function(_$WorkoutModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WorkoutModel
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? weeks = null,
-  }) {
-    return _then(_$WorkoutModelImpl(
-      weeks: null == weeks
-          ? _value._weeks
-          : weeks // ignore: cast_nullable_to_non_nullable
-              as List<WeekModel>,
-    ));
+  $Res call({Object? weeks = null}) {
+    return _then(
+      _$WorkoutModelImpl(
+        weeks: null == weeks
+            ? _value._weeks
+            : weeks // ignore: cast_nullable_to_non_nullable
+                  as List<WeekModel>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$WorkoutModelImpl extends _WorkoutModel {
-  const _$WorkoutModelImpl({final List<WeekModel> weeks = const []})
-      : _weeks = weeks,
-        super._();
+  const _$WorkoutModelImpl({List<WeekModel> weeks = const []})
+    : _weeks = weeks,
+      super._();
 
   factory _$WorkoutModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$WorkoutModelImplFromJson(json);
@@ -149,15 +153,12 @@ class _$WorkoutModelImpl extends _WorkoutModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$WorkoutModelImplToJson(
-      this,
-    );
+    return _$$WorkoutModelImplToJson(this);
   }
 }
 
 abstract class _WorkoutModel extends WorkoutModel {
-  const factory _WorkoutModel({final List<WeekModel> weeks}) =
-      _$WorkoutModelImpl;
+  const factory _WorkoutModel({List<WeekModel> weeks}) = _$WorkoutModelImpl;
   const _WorkoutModel._() : super._();
 
   factory _WorkoutModel.fromJson(Map<String, dynamic> json) =
@@ -200,8 +201,11 @@ abstract class $WeekModelCopyWith<$Res> {
   factory $WeekModelCopyWith(WeekModel value, $Res Function(WeekModel) then) =
       _$WeekModelCopyWithImpl<$Res, WeekModel>;
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String? id, int? number, List<DayModel> days});
+  $Res call({
+    @JsonKey(name: "_id") String? id,
+    int? number,
+    List<DayModel> days,
+  });
 }
 
 /// @nodoc
@@ -223,20 +227,22 @@ class _$WeekModelCopyWithImpl<$Res, $Val extends WeekModel>
     Object? number = freezed,
     Object? days = null,
   }) {
-    return _then(_value.copyWith(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      number: freezed == number
-          ? _value.number
-          : number // ignore: cast_nullable_to_non_nullable
-              as int?,
-      days: null == days
-          ? _value.days
-          : days // ignore: cast_nullable_to_non_nullable
-              as List<DayModel>,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        number: freezed == number
+            ? _value.number
+            : number // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        days: null == days
+            ? _value.days
+            : days // ignore: cast_nullable_to_non_nullable
+                  as List<DayModel>,
+      ) as $Val,
+    );
   }
 }
 
@@ -244,12 +250,16 @@ class _$WeekModelCopyWithImpl<$Res, $Val extends WeekModel>
 abstract class _$$WeekModelImplCopyWith<$Res>
     implements $WeekModelCopyWith<$Res> {
   factory _$$WeekModelImplCopyWith(
-          _$WeekModelImpl value, $Res Function(_$WeekModelImpl) then) =
-      __$$WeekModelImplCopyWithImpl<$Res>;
+    _$WeekModelImpl value,
+    $Res Function(_$WeekModelImpl) then,
+  ) = __$$WeekModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {@JsonKey(name: "_id") String? id, int? number, List<DayModel> days});
+  $Res call({
+    @JsonKey(name: "_id") String? id,
+    int? number,
+    List<DayModel> days,
+  });
 }
 
 /// @nodoc
@@ -257,8 +267,9 @@ class __$$WeekModelImplCopyWithImpl<$Res>
     extends _$WeekModelCopyWithImpl<$Res, _$WeekModelImpl>
     implements _$$WeekModelImplCopyWith<$Res> {
   __$$WeekModelImplCopyWithImpl(
-      _$WeekModelImpl _value, $Res Function(_$WeekModelImpl) _then)
-      : super(_value, _then);
+    _$WeekModelImpl _value,
+    $Res Function(_$WeekModelImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of WeekModel
   /// with the given fields replaced by the non-null parameter values.
@@ -269,32 +280,34 @@ class __$$WeekModelImplCopyWithImpl<$Res>
     Object? number = freezed,
     Object? days = null,
   }) {
-    return _then(_$WeekModelImpl(
-      id: freezed == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String?,
-      number: freezed == number
-          ? _value.number
-          : number // ignore: cast_nullable_to_non_nullable
-              as int?,
-      days: null == days
-          ? _value._days
-          : days // ignore: cast_nullable_to_non_nullable
-              as List<DayModel>,
-    ));
+    return _then(
+      _$WeekModelImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        number: freezed == number
+            ? _value.number
+            : number // ignore: cast_nullable_to_non_nullable
+                  as int?,
+        days: null == days
+            ? _value._days
+            : days // ignore: cast_nullable_to_non_nullable
+                  as List<DayModel>,
+      ),
+    );
   }
 }
 
 /// @nodoc
 @JsonSerializable()
 class _$WeekModelImpl extends _WeekModel {
-  const _$WeekModelImpl(
-      {@JsonKey(name: "_id") this.id,
-      this.number,
-      final List<DayModel> days = const []})
-      : _days = days,
-        super._();
+  const _$WeekModelImpl({
+    @JsonKey(name: "_id") this.id,
+    this.number,
+    List<DayModel> days = const [],
+  }) : _days = days,
+       super._();
 
   factory _$WeekModelImpl.fromJson(Map<String, dynamic> json) =>
       _$$WeekModelImplFromJson(json);
@@ -331,7 +344,11 @@ class _$WeekModelImpl extends _WeekModel {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
-      runtimeType, id, number, const DeepCollectionEquality().hash(_days));
+    runtimeType,
+    id,
+    number,
+    const DeepCollectionEquality().hash(_days),
+  );
 
   /// Create a copy of WeekModel
   /// with the given fields replaced by the non-null parameter values.
@@ -343,17 +360,16 @@ class _$WeekModelImpl extends _WeekModel {
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$WeekModelImplToJson(
-      this,
-    );
+    return _$$WeekModelImplToJson(this);
   }
 }
 
 abstract class _WeekModel extends WeekModel {
-  const factory _WeekModel(
-      {@JsonKey(name: "_id") final String? id,
-      final int? number,
-      final List<DayModel> days}) = _$WeekModelImpl;
+  const factory _WeekModel({
+    @JsonKey(name: "_id") String? id,
+    int? number,
+    List<DayModel> days,
+  }) = _$WeekModelImpl;
   const _WeekModel._() : super._();
 
   factory _WeekModel.fromJson(Map<String, dynamic> json) =

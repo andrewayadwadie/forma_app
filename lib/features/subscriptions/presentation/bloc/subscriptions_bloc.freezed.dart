@@ -12,7 +12,8 @@ part of 'subscriptions_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+  'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models',
+);
 
 /// @nodoc
 mixin _$SubscriptionsEvent {
@@ -20,47 +21,42 @@ mixin _$SubscriptionsEvent {
   TResult when<TResult extends Object?>({
     required TResult Function() started,
     required TResult Function(String id) subscribeToPackage,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? started,
     TResult? Function(String id)? subscribeToPackage,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? started,
     TResult Function(String id)? subscribeToPackage,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(_Started value) started,
     required TResult Function(_SubscribeToPackage value) subscribeToPackage,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_Started value)? started,
     TResult? Function(_SubscribeToPackage value)? subscribeToPackage,
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_Started value)? started,
     TResult Function(_SubscribeToPackage value)? subscribeToPackage,
     required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+  }) => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 abstract class $SubscriptionsEventCopyWith<$Res> {
   factory $SubscriptionsEventCopyWith(
-          SubscriptionsEvent value, $Res Function(SubscriptionsEvent) then) =
-      _$SubscriptionsEventCopyWithImpl<$Res, SubscriptionsEvent>;
+    SubscriptionsEvent value,
+    $Res Function(SubscriptionsEvent) then,
+  ) = _$SubscriptionsEventCopyWithImpl<$Res, SubscriptionsEvent>;
 }
 
 /// @nodoc
@@ -80,8 +76,9 @@ class _$SubscriptionsEventCopyWithImpl<$Res, $Val extends SubscriptionsEvent>
 /// @nodoc
 abstract class _$$StartedImplCopyWith<$Res> {
   factory _$$StartedImplCopyWith(
-          _$StartedImpl value, $Res Function(_$StartedImpl) then) =
-      __$$StartedImplCopyWithImpl<$Res>;
+    _$StartedImpl value,
+    $Res Function(_$StartedImpl) then,
+  ) = __$$StartedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
@@ -89,8 +86,9 @@ class __$$StartedImplCopyWithImpl<$Res>
     extends _$SubscriptionsEventCopyWithImpl<$Res, _$StartedImpl>
     implements _$$StartedImplCopyWith<$Res> {
   __$$StartedImplCopyWithImpl(
-      _$StartedImpl _value, $Res Function(_$StartedImpl) _then)
-      : super(_value, _then);
+    _$StartedImpl _value,
+    $Res Function(_$StartedImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SubscriptionsEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -184,9 +182,10 @@ abstract class _Started implements SubscriptionsEvent {
 
 /// @nodoc
 abstract class _$$SubscribeToPackageImplCopyWith<$Res> {
-  factory _$$SubscribeToPackageImplCopyWith(_$SubscribeToPackageImpl value,
-          $Res Function(_$SubscribeToPackageImpl) then) =
-      __$$SubscribeToPackageImplCopyWithImpl<$Res>;
+  factory _$$SubscribeToPackageImplCopyWith(
+    _$SubscribeToPackageImpl value,
+    $Res Function(_$SubscribeToPackageImpl) then,
+  ) = __$$SubscribeToPackageImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String id});
 }
@@ -195,23 +194,24 @@ abstract class _$$SubscribeToPackageImplCopyWith<$Res> {
 class __$$SubscribeToPackageImplCopyWithImpl<$Res>
     extends _$SubscriptionsEventCopyWithImpl<$Res, _$SubscribeToPackageImpl>
     implements _$$SubscribeToPackageImplCopyWith<$Res> {
-  __$$SubscribeToPackageImplCopyWithImpl(_$SubscribeToPackageImpl _value,
-      $Res Function(_$SubscribeToPackageImpl) _then)
-      : super(_value, _then);
+  __$$SubscribeToPackageImplCopyWithImpl(
+    _$SubscribeToPackageImpl _value,
+    $Res Function(_$SubscribeToPackageImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SubscriptionsEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$SubscribeToPackageImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
+  $Res call({Object? id = null}) {
+    return _then(
+      _$SubscribeToPackageImpl(
+        null == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String,
+      ),
+    );
   }
 }
 
@@ -246,7 +246,9 @@ class _$SubscribeToPackageImpl implements _SubscribeToPackage {
   @pragma('vm:prefer-inline')
   _$$SubscribeToPackageImplCopyWith<_$SubscribeToPackageImpl> get copyWith =>
       __$$SubscribeToPackageImplCopyWithImpl<_$SubscribeToPackageImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 
   @override
   @optionalTypeArgs
@@ -312,7 +314,7 @@ class _$SubscribeToPackageImpl implements _SubscribeToPackage {
 }
 
 abstract class _SubscribeToPackage implements SubscriptionsEvent {
-  const factory _SubscribeToPackage(final String id) = _$SubscribeToPackageImpl;
+  const factory _SubscribeToPackage(String id) = _$SubscribeToPackageImpl;
 
   String get id;
 
@@ -340,13 +342,15 @@ mixin _$SubscriptionsState {
 /// @nodoc
 abstract class $SubscriptionsStateCopyWith<$Res> {
   factory $SubscriptionsStateCopyWith(
-          SubscriptionsState value, $Res Function(SubscriptionsState) then) =
-      _$SubscriptionsStateCopyWithImpl<$Res, SubscriptionsState>;
+    SubscriptionsState value,
+    $Res Function(SubscriptionsState) then,
+  ) = _$SubscriptionsStateCopyWithImpl<$Res, SubscriptionsState>;
   @useResult
-  $Res call(
-      {RequestState requestState,
-      List<SubscriptionModel> subscriptions,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    List<SubscriptionModel> subscriptions,
+    String? errorMsg,
+  });
 }
 
 /// @nodoc
@@ -368,44 +372,49 @@ class _$SubscriptionsStateCopyWithImpl<$Res, $Val extends SubscriptionsState>
     Object? subscriptions = null,
     Object? errorMsg = freezed,
   }) {
-    return _then(_value.copyWith(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      subscriptions: null == subscriptions
-          ? _value.subscriptions
-          : subscriptions // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionModel>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
+    return _then(
+      _value.copyWith(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        subscriptions: null == subscriptions
+            ? _value.subscriptions
+            : subscriptions // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionModel>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ) as $Val,
+    );
   }
 }
 
 /// @nodoc
 abstract class _$$SubscriptionsStateImplCopyWith<$Res>
     implements $SubscriptionsStateCopyWith<$Res> {
-  factory _$$SubscriptionsStateImplCopyWith(_$SubscriptionsStateImpl value,
-          $Res Function(_$SubscriptionsStateImpl) then) =
-      __$$SubscriptionsStateImplCopyWithImpl<$Res>;
+  factory _$$SubscriptionsStateImplCopyWith(
+    _$SubscriptionsStateImpl value,
+    $Res Function(_$SubscriptionsStateImpl) then,
+  ) = __$$SubscriptionsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call(
-      {RequestState requestState,
-      List<SubscriptionModel> subscriptions,
-      String? errorMsg});
+  $Res call({
+    RequestState requestState,
+    List<SubscriptionModel> subscriptions,
+    String? errorMsg,
+  });
 }
 
 /// @nodoc
 class __$$SubscriptionsStateImplCopyWithImpl<$Res>
     extends _$SubscriptionsStateCopyWithImpl<$Res, _$SubscriptionsStateImpl>
     implements _$$SubscriptionsStateImplCopyWith<$Res> {
-  __$$SubscriptionsStateImplCopyWithImpl(_$SubscriptionsStateImpl _value,
-      $Res Function(_$SubscriptionsStateImpl) _then)
-      : super(_value, _then);
+  __$$SubscriptionsStateImplCopyWithImpl(
+    _$SubscriptionsStateImpl _value,
+    $Res Function(_$SubscriptionsStateImpl) _then,
+  ) : super(_value, _then);
 
   /// Create a copy of SubscriptionsState
   /// with the given fields replaced by the non-null parameter values.
@@ -416,31 +425,33 @@ class __$$SubscriptionsStateImplCopyWithImpl<$Res>
     Object? subscriptions = null,
     Object? errorMsg = freezed,
   }) {
-    return _then(_$SubscriptionsStateImpl(
-      requestState: null == requestState
-          ? _value.requestState
-          : requestState // ignore: cast_nullable_to_non_nullable
-              as RequestState,
-      subscriptions: null == subscriptions
-          ? _value._subscriptions
-          : subscriptions // ignore: cast_nullable_to_non_nullable
-              as List<SubscriptionModel>,
-      errorMsg: freezed == errorMsg
-          ? _value.errorMsg
-          : errorMsg // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
+    return _then(
+      _$SubscriptionsStateImpl(
+        requestState: null == requestState
+            ? _value.requestState
+            : requestState // ignore: cast_nullable_to_non_nullable
+                  as RequestState,
+        subscriptions: null == subscriptions
+            ? _value._subscriptions
+            : subscriptions // ignore: cast_nullable_to_non_nullable
+                  as List<SubscriptionModel>,
+        errorMsg: freezed == errorMsg
+            ? _value.errorMsg
+            : errorMsg // ignore: cast_nullable_to_non_nullable
+                  as String?,
+      ),
+    );
   }
 }
 
 /// @nodoc
 
 class _$SubscriptionsStateImpl implements _SubscriptionsState {
-  const _$SubscriptionsStateImpl(
-      {this.requestState = RequestState.init,
-      final List<SubscriptionModel> subscriptions = const [],
-      this.errorMsg})
-      : _subscriptions = subscriptions;
+  const _$SubscriptionsStateImpl({
+    this.requestState = RequestState.init,
+    List<SubscriptionModel> subscriptions = const [],
+    this.errorMsg,
+  }) : _subscriptions = subscriptions;
 
   @override
   @JsonKey()
@@ -469,15 +480,21 @@ class _$SubscriptionsStateImpl implements _SubscriptionsState {
             other is _$SubscriptionsStateImpl &&
             (identical(other.requestState, requestState) ||
                 other.requestState == requestState) &&
-            const DeepCollectionEquality()
-                .equals(other._subscriptions, _subscriptions) &&
+            const DeepCollectionEquality().equals(
+              other._subscriptions,
+              _subscriptions,
+            ) &&
             (identical(other.errorMsg, errorMsg) ||
                 other.errorMsg == errorMsg));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, requestState,
-      const DeepCollectionEquality().hash(_subscriptions), errorMsg);
+  int get hashCode => Object.hash(
+    runtimeType,
+    requestState,
+    const DeepCollectionEquality().hash(_subscriptions),
+    errorMsg,
+  );
 
   /// Create a copy of SubscriptionsState
   /// with the given fields replaced by the non-null parameter values.
@@ -486,14 +503,17 @@ class _$SubscriptionsStateImpl implements _SubscriptionsState {
   @pragma('vm:prefer-inline')
   _$$SubscriptionsStateImplCopyWith<_$SubscriptionsStateImpl> get copyWith =>
       __$$SubscriptionsStateImplCopyWithImpl<_$SubscriptionsStateImpl>(
-          this, _$identity);
+        this,
+        _$identity,
+      );
 }
 
 abstract class _SubscriptionsState implements SubscriptionsState {
-  const factory _SubscriptionsState(
-      {final RequestState requestState,
-      final List<SubscriptionModel> subscriptions,
-      final String? errorMsg}) = _$SubscriptionsStateImpl;
+  const factory _SubscriptionsState({
+    RequestState requestState,
+    List<SubscriptionModel> subscriptions,
+    String? errorMsg,
+  }) = _$SubscriptionsStateImpl;
 
   @override
   RequestState get requestState;

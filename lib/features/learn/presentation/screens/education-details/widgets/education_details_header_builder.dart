@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../../../core/constants/app_images.dart';
 import '../../../../../../core/shared_widgets/text/app_text.dart';
 import '../../../../../../core/shared_widgets/text/app_text_style_enum.dart';

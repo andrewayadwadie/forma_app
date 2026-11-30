@@ -1,5 +1,5 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../core/constants/app_icons.dart';
 
@@ -64,35 +64,33 @@ class _AppNavBarState extends State<AppNavBar> {
         children: List.generate(items.length, (index) {
           return GestureDetector(
             onTap: () {},
-            child: Container(
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.center,
-                children: [
-                  IconWidget(
-                    iconConfig: IconConfig(
-                      name: icon(index),
-                      width: items[index].title == null ? 50.w : 30.w,
-                      height: items[index].title == null ? 50.w : 30.w,
-                      isCircle: true,
-                      color: iconColor(index),
-                      iconType: items[index].iconType,
-                      onTap: () => widget.onTap(index),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                IconWidget(
+                  iconConfig: IconConfig(
+                    name: icon(index),
+                    width: items[index].title == null ? 50.w : 30.w,
+                    height: items[index].title == null ? 50.w : 30.w,
+                    isCircle: true,
+                    color: iconColor(index),
+                    iconType: items[index].iconType,
+                    onTap: () => widget.onTap(index),
+                  ),
+                ),
+                if (items[index].title != null)
+                  Container(
+                    margin: EdgeInsets.only(top: 5),
+                    child: AppText.full(
+                      title: tr(items[index].title),
+                      maxLines: 1,
+                      style: widget.activeIndex != index
+                          ? AppTextStyle.interNavGaryColorW600F10
+                          : AppTextStyle.interPrimaryW800F10,
                     ),
                   ),
-                  if (items[index].title != null)
-                    Container(
-                      margin: EdgeInsets.only(top: 5),
-                      child: AppText.full(
-                        title: tr(items[index].title),
-                        maxLines: 1,
-                        style: widget.activeIndex != index
-                            ? AppTextStyle.interNavGaryColorW600F10
-                            : AppTextStyle.interPrimaryW800F10,
-                      ),
-                    ),
-                ],
-              ),
+              ],
             ),
           );
         }),
